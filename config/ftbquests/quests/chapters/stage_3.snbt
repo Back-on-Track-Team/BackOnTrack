@@ -3,10 +3,13 @@
 	default_quest_shape: "diamond"
 	filename: "stage_3"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:explosive_mechanism"
+	icon: {
+		id: "kubejs:explosive_mechanism"
+	}
 	id: "2DCD66B83A8CE709"
 	images: [{
 		height: 3.0d
+		id: "2BC5BA1C3A38D463"
 		image: "kubejs:textures/images/chapter3.png"
 		rotation: 0.0d
 		width: 18.0d
@@ -18,21 +21,17 @@
 	quests: [
 		{
 			dependencies: ["466B6AA648B23C3A"]
-			description: [
-				"This chapter comprehends a full petrochemical processing plant, unlike the last chapters, this one is raw, brutal automation, employing many complex processing methods and ingredients."
-				""
-				"Good Luck. May the Omnissiah have mercy upon your machinations."
-			]
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
-			icon: "create:precision_mechanism"
+			icon: {
+				id: "create:precision_mechanism"
+			}
 			id: "278B95FF7159DCFC"
 			rewards: [{
 				id: "2412D3542AA08321"
 				item: {
-					Count: 1
+					count: 1
 					id: "naturescompass:naturescompass"
-					tag: { }
 				}
 				type: "item"
 			}]
@@ -40,7 +39,6 @@
 			size: 2.0d
 			tasks: [{
 				id: "09AE46E3C89127E0"
-				title: "Chapter 3 Start!"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -54,44 +52,49 @@
 				"25A4B65AB272EB74"
 				"47FDABBF3680A2B4"
 			]
-			description: ["Assemble the final mechanism."]
-			icon: "kubejs:explosive_mechanism"
+			icon: {
+				id: "kubejs:explosive_mechanism"
+			}
 			id: "5FFB68365F2E821B"
-			subtitle: "Contraption 45"
 			tasks: [
 				{
 					consume_items: false
 					id: "24DDB51FF9CF57A7"
-					item: "kubejs:explosive_mechanism"
+					item: { count: 1, id: "kubejs:explosive_mechanism" }
 					type: "item"
 				}
 				{
 					id: "5D38A6D45AC1EDDD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Volatile Deploying"
 			x: 0.0d
 			y: 17.5d
 		}
 		{
 			dependencies: ["5FFB68365F2E821B"]
-			description: ["This new branch of technology will allow for compact power generation and pointless wars with your friends!"]
-			icon: "kubejs:explosive_machine"
+			icon: {
+				id: "kubejs:explosive_machine"
+			}
 			id: "6E7750CE254894B4"
 			rewards: [
 				{
 					count: 8
 					id: "64E2DFCF8473CE09"
-					item: "alloyed:steel_ingot"
+					item: {
+						count: 1
+						id: "alloyed:steel_ingot"
+					}
 					random_bonus: 8
 					type: "item"
 				}
 				{
 					count: 8
 					id: "21243B7088A4C9D4"
-					item: "kubejs:explosive_mechanism"
+					item: {
+						count: 1
+						id: "kubejs:explosive_mechanism"
+					}
 					random_bonus: 8
 					type: "item"
 				}
@@ -100,28 +103,28 @@
 			size: 2.0d
 			tasks: [
 				{
-					id: "7A194578829237BE"
-					title: "Automated"
-					type: "checkmark"
-				}
-				{
 					id: "3AA5F4C0D4B722EF"
-					item: "kubejs:explosive_machine"
+					item: { count: 1, id: "kubejs:explosive_machine" }
 					type: "item"
 				}
+				{
+					id: "7A194578829237BE"
+					type: "checkmark"
+				}
 			]
-			title: "Chapter 3 Complete!"
 			x: 0.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["5A045E7A94C03FC0"]
 			hide_dependency_lines: true
-			icon: "kubejs:steel_ring"
+			icon: {
+				id: "kubejs:steel_ring"
+			}
 			id: "47FDABBF3680A2B4"
 			tasks: [{
 				id: "085F416C9C7F07DD"
-				item: "kubejs:steel_ring"
+				item: { count: 1, id: "kubejs:steel_ring" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -129,20 +132,19 @@
 		}
 		{
 			dependencies: ["278B95FF7159DCFC"]
-			description: ["Niter, also known as saltpeter or potassium nitrate, can be unrealistically taken from dirt and make most of the gunpowder."]
 			hide_dependency_lines: true
-			icon: "thermal:niter_dust"
+			icon: {
+				id: "ftbmaterials:niter_dust"
+			}
 			id: "7B86CDFAEE2EAD0D"
-			subtitle: "Contraption 34-2"
 			tasks: [
 				{
 					id: "5659ACE410EC99BD"
-					item: "thermal:niter_dust"
+					item: { count: 1, id: "ftbmaterials:niter_dust" }
 					type: "item"
 				}
 				{
 					id: "66F586C5A5CDAADB"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -151,148 +153,119 @@
 		}
 		{
 			dependencies: ["278B95FF7159DCFC"]
-			description: [
-				"The quest for oil starts in searching of biomes where oil is abundant, these are: &6Desert&r, &6Swamp&r and &6Ocean&r."
-				""
-				"To start pumping petroleum out of the ground you must first place your pumpjack, which is explained in it's ponder scene."
-			]
-			icon: "petrochem:pumpjack_arm"
+			icon: {
+				id: "petrochem:pumpjack_arm"
+			}
 			id: "0CFE8B23F35DEA3D"
 			tasks: [
 				{
 					id: "795CF4E3458495FD"
-					item: "petrochem:pumpjack_crank"
+					item: { count: 1, id: "petrochem:pumpjack_crank" }
 					type: "item"
 				}
 				{
 					id: "6DE515661E1DFD83"
-					item: "petrochem:pumpjack_arm"
+					item: { count: 1, id: "petrochem:pumpjack_arm" }
 					type: "item"
 				}
 				{
 					id: "15A8D9D5037C613A"
-					item: "petrochem:pumpjack_well"
+					item: { count: 1, id: "petrochem:pumpjack_well" }
 					type: "item"
 				}
 			]
-			title: "Pumpjacking"
 			x: 0.0d
 			y: -5.0d
 		}
 		{
 			dependencies: ["43E048AFA6F466E1"]
-			description: [
-				"Oil distillation will take place on the largest processing machinery available to us, the &6distillation columns&r, and there shall be &63&r of them."
-				""
-				"All of them share the same assembling rules: firstly a &6steel tank&r of size 2x2 or larger must be placed, then under it, one &6distillation controller&r, and lastly, one and only one &6output&r per &llayer&r."
-				""
-				"Each type has unique requirements:"
-				""
-				"&6Flash&r > 500mb of steam per recipe"
-				""
-				"&6Atmospheric&r > size 3x3 and constant heat"
-				""
-				"&6Vacuum&r > constant depletion of air and heat"
-				""
-				"Additionally, redstone activated outputs will enable a discard mode, it is recommended only for testing, as you will need &lall&r of them."
-			]
-			icon: "petrochem:distillation_controller"
+			icon: {
+				id: "petrochem:distillation_controller"
+			}
 			id: "38D3FEF4C99B1ABB"
 			tasks: [
 				{
 					consume_items: false
 					id: "62558AF18EB266A5"
-					item: "petrochem:steel_fluid_tank"
+					item: { count: 1, id: "petrochem:steel_fluid_tank" }
 					type: "item"
 				}
 				{
 					id: "6984B75B06F74F79"
-					item: "petrochem:distillation_output"
+					item: { count: 1, id: "petrochem:distillation_output" }
 					type: "item"
 				}
 				{
 					id: "458B80065DCFDF5A"
-					item: "petrochem:distillation_controller"
+					item: { count: 1, id: "petrochem:distillation_controller" }
 					type: "item"
 				}
 				{
 					id: "5BA8901B4FE63617"
-					item: "create:blaze_burner"
+					item: { count: 1, id: "create:blaze_burner" }
 					type: "item"
 				}
 			]
-			title: "Distilling 101"
 			x: -1.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["0CFE8B23F35DEA3D"]
-			description: ["Petroleum is not a singular thing, it is composed by inumerous hydrocarbons and impurities. The sole purpose of a refinery is to separate, purify and combine these different hydrocarbons to create useful products."]
-			icon: "petrochem:petroleum_bucket"
+			icon: {
+				id: "petrochem:petroleum_bucket"
+			}
 			id: "2818BBF1D378AE10"
 			tasks: [
 				{
 					id: "09898BDCF2E0A2AF"
-					item: "petrochem:petroleum_bucket"
+					item: { count: 1, id: "petrochem:petroleum_bucket" }
 					type: "item"
 				}
 				{
 					id: "1834D6B65DB3BB48"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Black Gold"
 			x: 0.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["2818BBF1D378AE10"]
-			description: [
-				"The foremost of steps in petroleum processing is mixing with water to create a brine."
-				""
-				"This brine will remove the salt and other impurities contained within the extracted fluid."
-			]
-			icon: "petrochem:oil_brine_bucket"
+			icon: {
+				id: "petrochem:oil_brine_bucket"
+			}
 			id: "452D63BA2C394011"
 			tasks: [
 				{
 					id: "3EBE39D9B9209F84"
-					item: "petrochem:oil_brine_bucket"
+					item: { count: 1, id: "petrochem:oil_brine_bucket" }
 					type: "item"
 				}
 				{
 					id: "0E36D3BF28EB2DDE"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Decantation"
 			x: 1.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["452D63BA2C394011"]
-			description: [
-				"Use an electrolyzer to remove the last of impurities, resulting in a clean oil ready for distillation."
-				""
-				"The removed salt shall be used for creating caustic soda later."
-			]
-			icon: "petrochem:desalted_oil_bucket"
+			icon: {
+				id: "petrochem:desalted_oil_bucket"
+			}
 			id: "43E048AFA6F466E1"
 			tasks: [
 				{
 					id: "45761AE4A1A0B83A"
-					item: "petrochem:desalted_oil_bucket"
+					item: { count: 1, id: "petrochem:desalted_oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "464682D9092A6B1D"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Desalting"
 			x: 0.0d
 			y: -0.5d
 		}
@@ -301,7 +274,7 @@
 			id: "2119DA65C6BD68A6"
 			tasks: [{
 				id: "6CBE90B138F783F5"
-				item: "petrochem:salt_dust"
+				item: { count: 1, id: "petrochem:salt_dust" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -309,43 +282,41 @@
 		}
 		{
 			dependencies: ["278B95FF7159DCFC"]
-			description: ["Your usual 2x2 pool of water will suffice."]
-			icon: "minecraft:water_bucket"
+			icon: {
+				id: "minecraft:water_bucket"
+			}
 			id: "26D006529D8FFA58"
 			tasks: [
 				{
 					id: "2A99D21901D15FE2"
-					item: "minecraft:water_bucket"
+					item: { count: 1, id: "minecraft:water_bucket" }
 					type: "item"
 				}
 				{
 					id: "7BD0C634EC365E05"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Water Source"
 			x: 4.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["26D006529D8FFA58"]
-			description: ["How gases do not escape the basin remains a mystery, but it is better to not think too much about it."]
-			icon: "petrochem:steam_bucket"
+			icon: {
+				id: "petrochem:steam_bucket"
+			}
 			id: "5A2809890BB83531"
 			tasks: [
 				{
 					id: "390754F00173786B"
-					item: "petrochem:steam_bucket"
+					item: { count: 1, id: "petrochem:steam_bucket" }
 					type: "item"
 				}
 				{
 					id: "5CADBAF7CAD2B3B7"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Basin Boiler"
 			x: 1.5d
 			y: 1.0d
 		}
@@ -355,80 +326,71 @@
 				"38D3FEF4C99B1ABB"
 				"5A2809890BB83531"
 			]
-			description: [
-				"The pre-flash drum uses flash distillation to remove the lightest fractions of petroleum before the main atmospheric distillation."
-				""
-				"Flash distillation separates fluids by pressure rather than heat, therefore, insert steam into the controller along with desalted petroleum."
-				""
-				"Bear in mind that pipes will not connect to the steel tanks in distillation mode, use this for your advantage."
-			]
-			icon: "createdeco:decal_electrical"
+			icon: {
+				id: "createdeco:decal_electrical"
+			}
 			id: "73A8CFEC89D668E6"
 			tasks: [{
 				id: "0182ABFFCE9556DD"
-				title: "Done"
 				type: "checkmark"
 			}]
-			title: "Pre-Flash Drum"
 			x: 0.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["73A8CFEC89D668E6"]
-			description: ["Volatile gas is the top fraction of the flash distillation, it comprises various volatile gases that can be further separated."]
-			icon: "petrochem:volatile_gas_bucket"
+			icon: {
+				id: "petrochem:volatile_gas_bucket"
+			}
 			id: "07E50BF01054A38D"
 			tasks: [
 				{
 					id: "56FD0C9C84E76BCE"
-					item: "petrochem:volatile_gas_bucket"
+					item: { count: 1, id: "petrochem:volatile_gas_bucket" }
 					type: "item"
 				}
 				{
 					id: "26E9D6D0DE6132D4"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Volatile Gas"
 			x: 3.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["73A8CFEC89D668E6"]
-			description: ["Light naphta is the middle fraction of flash distillation, it can be processed into plastic via steam cracking."]
-			icon: "petrochem:light_naphta_bucket"
+			icon: {
+				id: "petrochem:light_naphta_bucket"
+			}
 			id: "1ED7A4DB4BB88EFA"
 			tasks: [
 				{
 					id: "3347590F1AFE56C1"
-					item: "petrochem:light_naphta_bucket"
+					item: { count: 1, id: "petrochem:light_naphta_bucket" }
 					type: "item"
 				}
 				{
 					id: "5786D1CDCFC7CF8C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Light Naphta"
 			x: 1.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["73A8CFEC89D668E6"]
-			description: ["Oil is the bottom fraction of flash distillation, without the volatile compounds after flash distillation it can proceed into the atmospheric distillation column."]
-			icon: "petrochem:oil_bucket"
+			icon: {
+				id: "petrochem:oil_bucket"
+			}
 			id: "5CFDD5124A7BD459"
 			tasks: [
 				{
 					id: "1752412DF7D482FC"
-					item: "petrochem:oil_bucket"
+					item: { count: 1, id: "petrochem:oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "5F34323D1457ADF6"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -437,32 +399,31 @@
 		}
 		{
 			dependencies: ["5CFDD5124A7BD459"]
-			description: ["The atmospheric distillation column is the second and most complex of the columns, in here, distillation happens close to atmospheric pressure, hence the name."]
-			icon: "createdeco:decal_fire"
+			icon: {
+				id: "createdeco:decal_fire"
+			}
 			id: "0FE736B821F10C12"
 			tasks: [{
 				id: "009197105F43EE59"
-				title: "Done"
 				type: "checkmark"
 			}]
-			title: "Atmospheric Distillation"
 			x: 0.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["0FE736B821F10C12"]
-			description: ["Heavy naphta is the top fraction out of the atmospheric distillation. It's direct line goes into gasoline mixing."]
-			icon: "petrochem:heavy_naphta_bucket"
+			icon: {
+				id: "petrochem:heavy_naphta_bucket"
+			}
 			id: "1C75B1AD37CE675B"
 			tasks: [
 				{
 					id: "0C4193301DF318F2"
-					item: "petrochem:heavy_naphta_bucket"
+					item: { count: 1, id: "petrochem:heavy_naphta_bucket" }
 					type: "item"
 				}
 				{
 					id: "44B8CD98C0AB6C2C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -471,18 +432,18 @@
 		}
 		{
 			dependencies: ["0FE736B821F10C12"]
-			description: ["Kerosene is the fifth fraction out of the atmospheric distillation. It is the root of the line that will eventually become rocket fuel."]
-			icon: "petrochem:kerosene_bucket"
+			icon: {
+				id: "petrochem:kerosene_bucket"
+			}
 			id: "355106FF4D98BE69"
 			tasks: [
 				{
 					id: "4042676503F7C5A8"
-					item: "petrochem:kerosene_bucket"
+					item: { count: 1, id: "petrochem:kerosene_bucket" }
 					type: "item"
 				}
 				{
 					id: "46BF3E7A823B8BA3"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -491,18 +452,18 @@
 		}
 		{
 			dependencies: ["0FE736B821F10C12"]
-			description: ["The fourth fraction out of the atmospheric distillation, the lighter counterpart of diesel only requires desulfurization before it becomes a final product."]
-			icon: "petrochem:light_diesel_bucket"
+			icon: {
+				id: "petrochem:light_diesel_bucket"
+			}
 			id: "3DAAEDFDF2426170"
 			tasks: [
 				{
 					id: "28E38F5115135F2A"
-					item: "petrochem:light_diesel_bucket"
+					item: { count: 1, id: "petrochem:light_diesel_bucket" }
 					type: "item"
 				}
 				{
 					id: "58AA56590DC1A62C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -511,18 +472,18 @@
 		}
 		{
 			dependencies: ["0FE736B821F10C12"]
-			description: ["The third fraction out of the atmospheric distillation and heavier counterpart of diesel, requires more processing to become refined diesel, however it is more abundant."]
-			icon: "petrochem:heavy_diesel_bucket"
+			icon: {
+				id: "petrochem:heavy_diesel_bucket"
+			}
 			id: "244C9692EAE6F9B0"
 			tasks: [
 				{
 					id: "72B761CA45C683DB"
-					item: "petrochem:heavy_diesel_bucket"
+					item: { count: 1, id: "petrochem:heavy_diesel_bucket" }
 					type: "item"
 				}
 				{
 					id: "525A455E88DF8747"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -531,18 +492,18 @@
 		}
 		{
 			dependencies: ["0FE736B821F10C12"]
-			description: ["Light Gas Oil is the second fraction out of atmospheric distillation, it can be processed into fuel oil, naphta or a compound for the gasoline mixture."]
-			icon: "petrochem:light_gas_oil_bucket"
+			icon: {
+				id: "petrochem:light_gas_oil_bucket"
+			}
 			id: "1468DA27F29539CF"
 			tasks: [
 				{
 					id: "04AFFD09C8358FEE"
-					item: "petrochem:light_gas_oil_bucket"
+					item: { count: 1, id: "petrochem:light_gas_oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "585BE608CC065057"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -551,18 +512,18 @@
 		}
 		{
 			dependencies: ["0FE736B821F10C12"]
-			description: ["Oil residue is the bottom fraction out of the atmospheric distillation. Residue does not mean it's waste! It still contains useful heavy hydrocarbons."]
-			icon: "petrochem:oil_residue_bucket"
+			icon: {
+				id: "petrochem:oil_residue_bucket"
+			}
 			id: "0D53DFB84F3D956C"
 			tasks: [
 				{
 					id: "31FB278527B3B430"
-					item: "petrochem:oil_residue_bucket"
+					item: { count: 1, id: "petrochem:oil_residue_bucket" }
 					type: "item"
 				}
 				{
 					id: "59B9A83ADF0ACCB8"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -574,22 +535,21 @@
 				"1C75B1AD37CE675B"
 				"0D91C9ED4A2FF848"
 			]
-			description: ["Less sulfur also means better fuel performance."]
-			icon: "petrochem:desulfurized_heavy_naphta_bucket"
+			icon: {
+				id: "petrochem:desulfurized_heavy_naphta_bucket"
+			}
 			id: "74F2578D520DAC49"
 			tasks: [
 				{
 					id: "70919B0ECBDC6443"
-					item: "petrochem:desulfurized_heavy_naphta_bucket"
+					item: { count: 1, id: "petrochem:desulfurized_heavy_naphta_bucket" }
 					type: "item"
 				}
 				{
 					id: "4162F391CBC5028A"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Desulfurizer #4"
 			x: 2.5d
 			y: 9.5d
 		}
@@ -598,22 +558,21 @@
 				"355106FF4D98BE69"
 				"0D91C9ED4A2FF848"
 			]
-			description: ["Removing sulfur is crucial as it could poison catalysts and damage machinery further in the refinery."]
-			icon: "petrochem:desulfurized_kerosene_bucket"
+			icon: {
+				id: "petrochem:desulfurized_kerosene_bucket"
+			}
 			id: "6EA090187D648228"
 			tasks: [
 				{
 					id: "782D32E79DF34B0E"
-					item: "petrochem:desulfurized_kerosene_bucket"
+					item: { count: 1, id: "petrochem:desulfurized_kerosene_bucket" }
 					type: "item"
 				}
 				{
 					id: "11818E20FA9EE362"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Desulfurizer #3"
 			x: 1.5d
 			y: 9.5d
 		}
@@ -622,22 +581,21 @@
 				"244C9692EAE6F9B0"
 				"0D91C9ED4A2FF848"
 			]
-			description: ["&6Hydrodesulfurization&r uses hydrogen to remove sulfur from the oil derivates."]
-			icon: "petrochem:desulfurized_heavy_diesel_bucket"
+			icon: {
+				id: "petrochem:desulfurized_heavy_diesel_bucket"
+			}
 			id: "430842B51826CA04"
 			tasks: [
 				{
 					id: "02CFCE371C0FBA91"
-					item: "petrochem:desulfurized_heavy_diesel_bucket"
+					item: { count: 1, id: "petrochem:desulfurized_heavy_diesel_bucket" }
 					type: "item"
 				}
 				{
 					id: "6C7CD4361F998FC6"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Desulfurizer #1"
 			x: -0.5d
 			y: 9.5d
 		}
@@ -646,22 +604,21 @@
 				"3DAAEDFDF2426170"
 				"0D91C9ED4A2FF848"
 			]
-			description: ["Hydrogen steals sulfur atoms from within the molecules and produces hydrogen sulfide, which can be filtered out."]
-			icon: "petrochem:light_gas_oil_bucket"
+			icon: {
+				id: "petrochem:light_gas_oil_bucket"
+			}
 			id: "353CE5CECBA969D5"
 			tasks: [
 				{
 					id: "550228621DEE2C02"
-					item: "petrochem:light_gas_oil_bucket"
+					item: { count: 1, id: "petrochem:light_gas_oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "7B0827D7F90DEE9D"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Desulfurizer #2"
 			x: 0.5d
 			y: 9.5d
 		}
@@ -673,77 +630,72 @@
 				"430842B51826CA04"
 			]
 			dependency_requirement: "one_completed"
-			description: ["The resulting creation of hydrogen sulfide can also be processed."]
-			icon: "petrochem:hydrogen_sulfide_bucket"
+			icon: {
+				id: "petrochem:hydrogen_sulfide_bucket"
+			}
 			id: "4420D96ADEEBFBCA"
 			tasks: [
 				{
 					id: "67DB04C0077F4426"
-					item: "petrochem:hydrogen_sulfide_bucket"
+					item: { count: 1, id: "petrochem:hydrogen_sulfide_bucket" }
 					type: "item"
 				}
 				{
 					id: "2D717898A9E99AC0"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Sulfurized"
 			x: 4.0d
 			y: 11.5d
 		}
 		{
 			dependencies: ["26D006529D8FFA58"]
-			description: ["Use electrolysis of water to bootstrap the hydrodesulfurization machinery and furthermore realize cracking of heavy compounds."]
-			icon: "petrochem:hydrogen_bucket"
+			icon: {
+				id: "petrochem:hydrogen_bucket"
+			}
 			id: "0D91C9ED4A2FF848"
 			tasks: [
 				{
 					id: "1E64361EF1BF6C34"
-					item: "petrochem:hydrogen_bucket"
+					item: { count: 1, id: "petrochem:hydrogen_bucket" }
 					type: "item"
 				}
 				{
 					id: "64DA2B088AC5F579"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Hydrogenerator"
 			x: 4.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["26D006529D8FFA58"]
-			description: ["For the time being, oxygen is just a byproduct, it will be useful once you become spacefaring."]
 			id: "15D8D756C0B3042B"
 			tasks: [{
 				id: "79FE467A108942FB"
-				item: "petrochem:oxygen_bucket"
+				item: { count: 1, id: "petrochem:oxygen_bucket" }
 				type: "item"
 			}]
-			title: "Oxygen"
 			x: 7.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["4420D96ADEEBFBCA"]
-			description: ["Electrolyze the hydrogen sulfide to get not only sulfur, but all of your hydrogen back, you may use it as a closed cycle."]
-			icon: "petrochem:sulfur_dust"
+			icon: {
+				id: "petrochem:sulfur_dust"
+			}
 			id: "29F5671E02A8EE7B"
 			tasks: [
 				{
 					id: "3AF014C128877D81"
-					item: "petrochem:sulfur_dust"
+					item: { count: 1, id: "petrochem:sulfur_dust" }
 					type: "item"
 				}
 				{
 					id: "4748953AE79EB5B7"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Sulfur Recovery"
 			x: 5.0d
 			y: 10.5d
 		}
@@ -753,39 +705,32 @@
 				"0D91C9ED4A2FF848"
 				"15B352A338EF21AB"
 			]
-			description: [
-				"Heavy diesel requires one extra step into becoming refined diesel, that is &6Hydrocracking&r. "
-				""
-				"Cracking is essentially breaking heavy hydrocarbons into light hydrocarbons, in this case, with the aid of hydrogen and a catalyst."
-			]
-			icon: "kubejs:desulfurized_light_diesel_bucket"
+			icon: {
+				id: "petrochem:diesel_bucket"
+			}
 			id: "6F268CBBD5B358B9"
 			tasks: [
 				{
 					id: "362124A7B9AFD91B"
-					item: "kubejs:desulfurized_light_diesel_bucket"
+					item: { count: 1, id: "petrochem:diesel_bucket" }
 					type: "item"
 				}
 				{
 					id: "784F7FB5192D5C78"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Diesel Hydrocracking"
 			x: -1.0d
 			y: 11.5d
 		}
 		{
 			dependencies: ["278B95FF7159DCFC"]
-			description: ["Mystery inbounds the rose quartz, the almost mythical origin of redstone grants it unusual use as a powerful catalyst for cracking hydrocarbons."]
 			id: "15B352A338EF21AB"
 			tasks: [{
 				id: "29A08B1AFD6D8082"
-				item: "create:polished_rose_quartz"
+				item: { count: 1, id: "create:polished_rose_quartz" }
 				type: "item"
 			}]
-			title: "Powerful Catalyst"
 			x: -2.0d
 			y: 9.5d
 		}
@@ -795,59 +740,51 @@
 				"1468DA27F29539CF"
 				"411B0335C287CFC3"
 			]
-			description: [
-				"Hydrotreating unlike hydrodesulfurization does not allow recovery of the spent hydrogen."
-				""
-				"This gas oil can be processed into either alkylate for gasoline mixing or fuel oil + heavy naphta."
-				""
-				"&6Tip: process alkylate with priority, if gasoline mixing becomes full, process fuel oil + naphta.&r"
-			]
-			icon: "petrochem:hydrotreated_gas_oil_bucket"
+			icon: {
+				id: "petrochem:hydrotreated_gas_oil_bucket"
+			}
 			id: "186B8DF57B64DE26"
 			tasks: [
 				{
 					id: "62A691A92C6068B5"
-					item: "petrochem:hydrotreated_gas_oil_bucket"
+					item: { count: 1, id: "petrochem:hydrotreated_gas_oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "4BD6DBBD2DF166D3"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Hydrotreating"
 			x: -3.5d
 			y: 9.5d
 		}
 		{
 			dependencies: ["0D53DFB84F3D956C"]
-			description: ["The vacuum distillation column is the last of the three and yields the heaviest of fractions that still remain."]
-			icon: "createdeco:decal_fluid"
+			icon: {
+				id: "createdeco:decal_fluid"
+			}
 			id: "3CA957A5A3CAF116"
 			tasks: [{
 				id: "05DDA1591DC9692C"
-				title: "Done"
 				type: "checkmark"
 			}]
-			title: "Vacuum Distillation"
 			x: -4.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["3CA957A5A3CAF116"]
-			description: ["Top fraction out of the vacuum distillation, also yielded by atmospheric distillation, combine both outputs."]
-			icon: "petrochem:light_gas_oil_bucket"
+			icon: {
+				id: "petrochem:light_gas_oil_bucket"
+			}
 			id: "411B0335C287CFC3"
 			tasks: [
 				{
 					id: "3E656508DFF61DCA"
-					item: "petrochem:light_gas_oil_bucket"
+					item: { count: 1, id: "petrochem:light_gas_oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "6A7E0B666C691376"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -856,18 +793,18 @@
 		}
 		{
 			dependencies: ["3CA957A5A3CAF116"]
-			description: ["Middle fraction out of vacuum distillation, heavier counterpart of gas oil."]
-			icon: "petrochem:heavy_gas_oil_bucket"
+			icon: {
+				id: "petrochem:heavy_gas_oil_bucket"
+			}
 			id: "1863497D889F2DFF"
 			tasks: [
 				{
 					id: "5FB4992323644041"
-					item: "petrochem:heavy_gas_oil_bucket"
+					item: { count: 1, id: "petrochem:heavy_gas_oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "6CBF0FE31DFEC5A0"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -876,18 +813,18 @@
 		}
 		{
 			dependencies: ["3CA957A5A3CAF116"]
-			description: ["The absolute heaviest fraction of all. Use to obtain petcoke, lubricant and asphalt."]
-			icon: "petrochem:heavy_oil_residue_bucket"
+			icon: {
+				id: "petrochem:heavy_oil_residue_bucket"
+			}
 			id: "2A370869BB75F731"
 			tasks: [
 				{
 					id: "00F505BFDB644105"
-					item: "petrochem:heavy_oil_residue_bucket"
+					item: { count: 1, id: "petrochem:heavy_oil_residue_bucket" }
 					type: "item"
 				}
 				{
 					id: "5715E5391FDF63BC"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -899,26 +836,21 @@
 				"26D006529D8FFA58"
 				"2119DA65C6BD68A6"
 			]
-			description: [
-				"Electrolyzing water with salt creates a reaction results into caustic soda and chlorine, don't try at home!"
-				""
-				"Caustic soda will be used in what is called merox treatment afterwards."
-			]
-			icon: "petrochem:caustic_soda"
+			icon: {
+				id: "petrochem:caustic_soda"
+			}
 			id: "235AE2B176E8A098"
 			tasks: [
 				{
 					id: "6A70E043F386FF01"
-					item: "petrochem:caustic_soda"
+					item: { count: 1, id: "petrochem:caustic_soda" }
 					type: "item"
 				}
 				{
 					id: "209ECBC32AC466E8"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Caustics"
 			x: 7.0d
 			y: 3.0d
 		}
@@ -927,11 +859,10 @@
 				"26D006529D8FFA58"
 				"2119DA65C6BD68A6"
 			]
-			description: ["Like oxygen, chlorine is just a byproduct for now."]
 			id: "24926AB3ABCEA658"
 			tasks: [{
 				id: "60B0C55708360038"
-				item: "petrochem:chlorine_bucket"
+				item: { count: 1, id: "petrochem:chlorine_bucket" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -942,26 +873,21 @@
 				"6EA090187D648228"
 				"235AE2B176E8A098"
 			]
-			description: [
-				"Mercaptan oxidation (Merox) is a process used to remove mercaptans from kerosene and lighter fractions."
-				""
-				"Both hydrodesulfurization and merox are required to meet RP-1 fuel standards."
-			]
-			icon: "ad_astra:fuel_bucket"
+			icon: {
+				id: "ad_astra:fuel_bucket"
+			}
 			id: "0048C37666C22096"
 			tasks: [
 				{
 					id: "3527C500C755A1D8"
-					item: "ad_astra:fuel_bucket"
+					item: { count: 1, id: "ad_astra:fuel_bucket" }
 					type: "item"
 				}
 				{
 					id: "3587DFBFD7C31290"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Merox Treatment"
 			x: 1.5d
 			y: 12.5d
 		}
@@ -970,51 +896,41 @@
 				"5A2809890BB83531"
 				"1ED7A4DB4BB88EFA"
 			]
-			description: [
-				"Use steam as an agent to perform &6thermocracking&r, cracking with heat."
-				""
-				"Cracking is essentially breaking heavy hydrocarbons into light hydrocarbons, in this case, with the aid of steam's heat."
-			]
-			icon: "petrochem:ethylene_bucket"
+			icon: {
+				id: "petrochem:ethylene_bucket"
+			}
 			id: "1E778CBA535D4BAD"
 			tasks: [
 				{
 					id: "529E12756170683F"
-					item: "petrochem:ethylene_bucket"
+					item: { count: 1, id: "petrochem:ethylene_bucket" }
 					type: "item"
 				}
 				{
 					id: "7820064ECCCB74C6"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Thermocracking"
 			x: 3.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["1E778CBA535D4BAD"]
-			description: [
-				"Further process ethylene into polyethylene exposing it to air for polimerization."
-				""
-				"Plastic is not useful as of now, but it will be a key material in later chapters."
-			]
-			icon: "petrochem:plastic_bucket"
+			icon: {
+				id: "petrochem:plastic_bucket"
+			}
 			id: "1EBD6FDC37D14475"
 			tasks: [
 				{
 					id: "557CDA215797982D"
-					item: "petrochem:plastic_bucket"
+					item: { count: 1, id: "petrochem:plastic_bucket" }
 					type: "item"
 				}
 				{
 					id: "0625E7C98C2281C0"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Polimerization"
 			x: 3.0d
 			y: 5.0d
 		}
@@ -1023,22 +939,21 @@
 				"235AE2B176E8A098"
 				"07E50BF01054A38D"
 			]
-			description: ["Propane is the more abundant fraction in volatile gas, not only a lpg ingredient but can be used as a solvent."]
-			icon: "petrochem:propane_bucket"
+			icon: {
+				id: "petrochem:propane_bucket"
+			}
 			id: "39AC380C7D738E22"
 			tasks: [
 				{
 					id: "53DE80135F02FF6D"
-					item: "petrochem:propane_bucket"
+					item: { count: 1, id: "petrochem:propane_bucket" }
 					type: "item"
 				}
 				{
 					id: "61A44338C020C2CD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Propane"
 			x: 7.0d
 			y: 5.5d
 		}
@@ -1047,22 +962,21 @@
 				"235AE2B176E8A098"
 				"07E50BF01054A38D"
 			]
-			description: ["Butane is the lesser abundant fraction in volatile gas, it is an ingredient in LPG."]
-			icon: "petrochem:butane_bucket"
+			icon: {
+				id: "petrochem:butane_bucket"
+			}
 			id: "6C86FC851C35282E"
 			tasks: [
 				{
 					id: "4FA67E13E14766FF"
-					item: "petrochem:butane_bucket"
+					item: { count: 1, id: "petrochem:butane_bucket" }
 					type: "item"
 				}
 				{
 					id: "3F229170BA8C6DCE"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Butane"
 			x: 8.0d
 			y: 4.5d
 		}
@@ -1071,22 +985,21 @@
 				"39AC380C7D738E22"
 				"6C86FC851C35282E"
 			]
-			description: ["Mix both gases into lpg."]
-			icon: "petrochem:lpg_bucket"
+			icon: {
+				id: "petrochem:lpg_bucket"
+			}
 			id: "0C02D0487FF69610"
 			tasks: [
 				{
 					id: "1D52636F4FEE411E"
-					item: "petrochem:lpg_bucket"
+					item: { count: 1, id: "petrochem:lpg_bucket" }
 					type: "item"
 				}
 				{
 					id: "4D88228713B76EC4"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "LPG mixer"
 			x: 8.5d
 			y: 6.0d
 		}
@@ -1095,53 +1008,53 @@
 				"15B352A338EF21AB"
 				"1863497D889F2DFF"
 			]
-			description: ["Gasoline is not a singular fraction of petroleum, it is a mixture of many compounds to achieve best fuel performance."]
-			icon: "petrochem:hydrocracked_gasoline_bucket"
+			icon: {
+				id: "petrochem:hydrocracked_gasoline_bucket"
+			}
 			id: "7920C5415DCC4A11"
 			tasks: [
 				{
 					id: "12EB8E7302B99C01"
-					item: "petrochem:hydrocracked_gasoline_bucket"
+					item: { count: 1, id: "petrochem:hydrocracked_gasoline_bucket" }
 					type: "item"
 				}
 				{
 					id: "57859D03F79815B2"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Hydrocracked Gasoline"
 			x: -5.5d
 			y: 11.5d
 		}
 		{
 			dependencies: ["2A370869BB75F731"]
-			description: ["Pressing the heavy oil residue yields petroleum coke, replacing a previously unautomatable ingredient in steel."]
-			icon: "petrochem:petroleum_coke"
+			icon: {
+				id: "petrochem:petroleum_coke"
+			}
 			id: "7F5AB6D3CF3BC396"
 			tasks: [
 				{
 					id: "0B4D67833EFA0916"
-					item: "petrochem:petroleum_coke"
+					item: { count: 1, id: "petrochem:petroleum_coke" }
 					type: "item"
 				}
 				{
 					id: "036BD6F297FC5973"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Delayed Coking"
 			x: -8.5d
 			y: 7.5d
 		}
 		{
 			dependencies: ["2A370869BB75F731"]
-			description: ["Fuel Oil is the heaviest of usable fuels."]
+			icon: {
+				id: "petrochem:fuel_oil_bucket"
+			}
 			id: "3E2D9DA955AF65AE"
 			tasks: [{
 				id: "3E051B73B6D5601E"
-				item: "petrochem:fuel_oil_bucket"
+				item: { count: 1, id: "petrochem:fuel_oil_bucket" }
 				type: "item"
 			}]
 			x: -7.5d
@@ -1152,22 +1065,21 @@
 				"1863497D889F2DFF"
 				"15B352A338EF21AB"
 			]
-			description: ["Hydrocracking of heavy gas oil yields heavy diesel which can be combined with the one produced by atmospheric distillation."]
-			icon: "petrochem:heavy_diesel_bucket"
+			icon: {
+				id: "petrochem:heavy_diesel_bucket"
+			}
 			id: "33E7EA737D314B9B"
 			tasks: [
 				{
 					id: "51707F23886526EF"
-					item: "petrochem:heavy_diesel_bucket"
+					item: { count: 1, id: "petrochem:heavy_diesel_bucket" }
 					type: "item"
 				}
 				{
 					id: "5908497949517A8E"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Hydrocracked Heavy Diesel"
 			x: -6.5d
 			y: 11.5d
 		}
@@ -1176,26 +1088,21 @@
 				"15B352A338EF21AB"
 				"186B8DF57B64DE26"
 			]
-			description: [
-				"Perform what is known as &6Fluid Catalytic Cracking&r or FCC for short. "
-				""
-				"This cracking type requires only a catalyst to be performed."
-			]
-			icon: "petrochem:fuel_oil_bucket"
+			icon: {
+				id: "petrochem:fuel_oil_bucket"
+			}
 			id: "23502789C3459F54"
 			tasks: [
 				{
 					id: "1DF13C79D9346D24"
-					item: "petrochem:fuel_oil_bucket"
+					item: { count: 1, id: "petrochem:fuel_oil_bucket" }
 					type: "item"
 				}
 				{
 					id: "32B87628F2969EB8"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Fuel Oil (FCC)"
 			x: -3.5d
 			y: 11.5d
 		}
@@ -1204,22 +1111,21 @@
 				"15B352A338EF21AB"
 				"186B8DF57B64DE26"
 			]
-			description: ["FCC on hydrotreated gas oil also yields heavy naphta which can be combined with the one produced by atmospheric distillation."]
-			icon: "petrochem:heavy_naphta_bucket"
+			icon: {
+				id: "petrochem:heavy_naphta_bucket"
+			}
 			id: "3C0BBBF1231B6218"
 			tasks: [
 				{
 					id: "364C96F7680F181D"
-					item: "petrochem:heavy_naphta_bucket"
+					item: { count: 1, id: "petrochem:heavy_naphta_bucket" }
 					type: "item"
 				}
 				{
 					id: "0348DD36052C8B1D"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Heavy Naphta (FCC)"
 			x: -2.5d
 			y: 11.5d
 		}
@@ -1228,14 +1134,15 @@
 				"3CBF462BA375A832"
 				"186B8DF57B64DE26"
 			]
-			description: ["Hydrotreated gas oil shall be primarily used in &6Alkylation&r, a process which transforms iso-butane and other hydrocarbons into a key component of high quality gasoline."]
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "181C011F97355031"
 			tasks: [{
 				id: "07CE4ED526F054E1"
-				item: "kubejs:alkylate_bucket"
+				item: { components: { "ftbquests:missing_item": "kubejs:alkylate_bucket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			title: "Alkylation"
 			x: -4.5d
 			y: 14.0d
 		}
@@ -1244,23 +1151,22 @@
 				"278B95FF7159DCFC"
 				"29F5671E02A8EE7B"
 			]
-			description: ["Use the recovered sulfur to create sulfuric acid by mixing it with water and a catalyst, in this case gold."]
 			hide_dependency_lines: true
-			icon: "petrochem:sulfuric_acid_bucket"
+			icon: {
+				id: "petrochem:sulfuric_acid_bucket"
+			}
 			id: "3CBF462BA375A832"
 			tasks: [
 				{
 					id: "680AA9DD4ECBEBAF"
-					item: "petrochem:sulfuric_acid_bucket"
+					item: { count: 1, id: "petrochem:sulfuric_acid_bucket" }
 					type: "item"
 				}
 				{
 					id: "2638B6CA90CD2E08"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Sulfuric Productions"
 			x: -4.5d
 			y: 9.5d
 		}
@@ -1269,22 +1175,21 @@
 				"74F2578D520DAC49"
 				"7920C5415DCC4A11"
 			]
-			description: ["Hydrocracked gasoline combined with desulfurized heavy naphta results in a raw form of gasoline."]
-			icon: "petrochem:untreated_gasoline_bucket"
+			icon: {
+				id: "petrochem:untreated_gasoline_bucket"
+			}
 			id: "00E3C26B33FD7C6C"
 			tasks: [
 				{
 					id: "65651F593DBD8108"
-					item: "petrochem:untreated_gasoline_bucket"
+					item: { count: 1, id: "petrochem:untreated_gasoline_bucket" }
 					type: "item"
 				}
 				{
 					id: "3AB336044FFD3A43"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Untreated Gasoline"
 			x: 0.0d
 			y: 13.0d
 		}
@@ -1293,22 +1198,21 @@
 				"181C011F97355031"
 				"00E3C26B33FD7C6C"
 			]
-			description: ["The last key component is alkylate, which finally transforms the raw untreated gasoline into high quality refined gasoline."]
-			icon: "petrochem:gasoline_bucket"
+			icon: {
+				id: "petrochem:gasoline_bucket"
+			}
 			id: "25A4B65AB272EB74"
 			tasks: [
 				{
 					id: "6D1D28254BD7FE25"
-					item: "petrochem:gasoline_bucket"
+					item: { count: 1, id: "petrochem:gasoline_bucket" }
 					type: "item"
 				}
 				{
 					id: "74D50E2FA488DA46"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Refined Gasoline"
 			x: 0.0d
 			y: 15.5d
 		}
@@ -1317,16 +1221,15 @@
 				"278B95FF7159DCFC"
 				"39AC380C7D738E22"
 			]
-			description: ["Redirect a propane line to this section for de-asphalting."]
 			hide_dependency_lines: true
-			icon: "petrochem:propane_bucket"
+			icon: {
+				id: "petrochem:propane_bucket"
+			}
 			id: "788484AEA85F4978"
 			tasks: [{
 				id: "74E775A8523D106C"
-				title: "Done"
 				type: "checkmark"
 			}]
-			title: "Propane Solvent"
 			x: -6.5d
 			y: 8.5d
 		}
@@ -1335,18 +1238,12 @@
 				"3E2D9DA955AF65AE"
 				"788484AEA85F4978"
 			]
-			description: [
-				"&6De-asphalting&r with propane can remove the asphalt content from the fuel oil."
-				""
-				"The asphalt block can be used to create high-speed roads."
-			]
 			id: "5B16B822B33975D7"
 			tasks: [{
 				id: "7940EEB6F7E650F3"
-				item: "petrochem:asphalt"
+				item: { count: 1, id: "petrochem:asphalt" }
 				type: "item"
 			}]
-			title: "De-asphalting"
 			x: -7.5d
 			y: 10.5d
 		}
@@ -1355,14 +1252,12 @@
 				"3E2D9DA955AF65AE"
 				"788484AEA85F4978"
 			]
-			description: ["What is left from de-asphalting can be used as lubricant."]
 			id: "30A8F6C9F592308F"
 			tasks: [{
 				id: "24909EE282B546CD"
-				item: "petrochem:lubricant_bucket"
+				item: { count: 1, id: "petrochem:lubricant_bucket" }
 				type: "item"
 			}]
-			title: "Lubrication"
 			x: -8.5d
 			y: 10.5d
 		}
@@ -1376,10 +1271,9 @@
 			id: "53708965E1F0A88E"
 			tasks: [{
 				id: "24DF94556C418CEB"
-				item: "petrochem:diesel_bucket"
+				item: { count: 1, id: "petrochem:diesel_bucket" }
 				type: "item"
 			}]
-			title: "Refined Diesel"
 			x: -1.5d
 			y: 16.0d
 		}
@@ -1389,7 +1283,7 @@
 			id: "4507B3C7E43DC447"
 			tasks: [{
 				id: "3E54B8D416C1079A"
-				item: "petrochem:lubricant_bucket"
+				item: { count: 1, id: "petrochem:lubricant_bucket" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -1401,7 +1295,7 @@
 			id: "06BD2FC52B826516"
 			tasks: [{
 				id: "4ACFED56D132FADA"
-				item: "petrochem:lpg_bucket"
+				item: { count: 1, id: "petrochem:lpg_bucket" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -1409,37 +1303,22 @@
 		}
 		{
 			dependencies: ["278B95FF7159DCFC"]
-			description: ["Redirect some iron from chapter 2 for steel alloying."]
 			icon: {
-				Count: 1
-				id: "tconstruct:copper_can"
-				tag: {
-					fluid: "tconstruct:molten_iron"
-				}
+				id: "hephaestus:molten_iron_bucket"
 			}
 			id: "177DFD1C358441BD"
-			subtitle: "Contraption 18-4"
 			tasks: [
 				{
 					consume_items: false
 					id: "48F6B0AB6A93AD30"
-					item: {
-						Count: 1
-						id: "tconstruct:copper_can"
-						tag: {
-							fluid: "tconstruct:molten_iron"
-						}
-					}
-					title: "Copper Can (Molten Iron)"
+					item: { count: 1, id: "hephaestus:molten_iron_bucket" }
 					type: "item"
 				}
 				{
 					id: "4814BD5027E5FD29"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Get Melted Again"
 			x: -9.5d
 			y: 6.0d
 		}
@@ -1448,61 +1327,44 @@
 				"7F5AB6D3CF3BC396"
 				"177DFD1C358441BD"
 			]
-			description: ["Lastly alloy iron and coke to obtain the steel alloy."]
 			icon: {
-				Count: 1
-				id: "tconstruct:copper_can"
-				tag: {
-					fluid: "createbigcannons:molten_steel"
-				}
+				id: "hephaestus:molten_steel_bucket"
 			}
 			id: "7429AB56C82CB25C"
-			subtitle: "Contraption 18-4"
 			tasks: [
 				{
 					consume_items: false
 					id: "7D6D26490D623465"
-					item: {
-						Count: 1
-						id: "tconstruct:copper_can"
-						tag: {
-							fluid: "createbigcannons:molten_steel"
-						}
-					}
-					title: "Copper Can (Molten Iron)"
+					item: { count: 1, id: "hephaestus:molten_steel_bucket" }
 					type: "item"
 				}
 				{
 					id: "37B148236DC436A2"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Get Alloyed"
 			x: -10.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["7429AB56C82CB25C"]
-			description: ["Pour the steel onto a cast to create the base for the next mechanism."]
-			icon: "kubejs:steel_ring"
+			icon: {
+				id: "kubejs:steel_ring"
+			}
 			id: "5A045E7A94C03FC0"
 			tasks: [
 				{
 					id: "4E2337E01347FCA5"
-					item: "kubejs:steel_ring"
+					item: { count: 1, id: "kubejs:steel_ring" }
 					type: "item"
 				}
 				{
 					id: "4185F38DD73A6FE2"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Steel Ringing"
 			x: -10.0d
 			y: 10.0d
 		}
 	]
-	title: "&f3&r Astounding Explosions"
 }

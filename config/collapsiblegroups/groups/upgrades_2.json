@@ -1,0 +1,272 @@
+{
+  "id": "upgrades_2",
+  "name": {
+    "translate": "collapsible_groups.group.upgrades_2",
+    "fallback": "upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chipped/tinkering_table_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chipped/alchemy_bench_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chipped/mason_table_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chipped/loom_table_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chipped/carpenters_table_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chipped/glassblower_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chipped/botanist_workbench_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:upgrade_base"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_alchemy_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:alchemy_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:survival_infinity_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:infinity_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_hopper_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:hopper_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:compression_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:xp_pump_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_pump_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:pump_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_jukebox_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:jukebox_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_omega_tier"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_5_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_5_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_3_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_5_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_4_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_3_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_2_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_5_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_4_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_3_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_5"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_upgrade_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stonecutter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:crafting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:auto_blasting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:blasting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:auto_smoking_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:smoking_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:auto_smelting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:smelting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_void_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:void_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_compacting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:compacting_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_feeding_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:feeding_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_filter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:filter_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:advanced_pickup_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:pickup_upgrade"
+      }
+    ]
+  }
+}

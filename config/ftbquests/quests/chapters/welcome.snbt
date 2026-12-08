@@ -3,10 +3,13 @@
 	default_quest_shape: ""
 	filename: "welcome"
 	group: ""
-	icon: "create:sturdy_sheet"
+	icon: {
+		id: "create:sturdy_sheet"
+	}
 	id: "2EE5FBD9BD7C0265"
 	images: [{
 		height: 8.0d
+		id: "2FB0560352E36401"
 		image: "kubejs:textures/images/bh_cbot_logo.png"
 		rotation: 0.0d
 		width: 9.0d
@@ -17,13 +20,17 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Seeking to go beyond what was possible, we have reached something above..."]
 			disable_toast: true
-			icon: "minecraft:deepslate_diamond_ore"
+			icon: {
+				id: "minecraft:deepslate_diamond_ore"
+			}
 			id: "09356B3BEF298E06"
 			rewards: [{
 				id: "4EB83339E6433B74"
-				item: "minecraft:diamond"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
 				type: "item"
 			}]
 			shape: "diamond"
@@ -32,39 +39,14 @@
 				id: "7670232EEE67FE29"
 				type: "checkmark"
 			}]
-			title: "New Horizons"
 			x: 0.0d
 			y: -5.0d
 		}
 		{
 			dependencies: ["1F5C05BC686C75B7"]
-			description: [
-				"We would like to give thanks to our first content creators:"
-				""
-				"&6Nofaxu&r - first showcase video"
-				"&6Danrique&r \\& &6MitinhoPlayer&r - first gameplay series"
-			]
 			hide_until_deps_complete: true
 			icon: {
-				Count: 1
 				id: "minecraft:player_head"
-				tag: {
-					SkullOwner: {
-						Id: [I;
-							400082790
-							1615417215
-							-1145013298
-							92019149
-						]
-						Name: "Nofaxu"
-						Properties: {
-							textures: [{
-								Signature: "LZAW7wH4Z2haYSQLmycocwk/UJF5eRZCP3lgPURjJWSszZCsVoR6DZYWasrCP+gBUQtsBrAl38eeXJkIaSmz+WUHUMpUZ7OVrh6Q4NNAwuBtTkvIL7FsCWwHNbMXg2dYUuUs9YTaYXy0dI55Ga9agH5cListkMn+vtT048C5EUKxs9jSSN9WhRrw+pbiPaPnFlTWd6v7LYWQ7Ls33Z1vwcx6Enc45nN+Wm8w6KiJd7c5YxZQv2Ts7+NgDr7QivUcQz9MMPEoIQpQj+JvGdmrmW2Vxf7bBF4s00c1L5J87bDAkgVlUVJlnE+YazTcl0LoxDwAfDFjuzxnWvQKpUh69pZEgOGebyfUWCW95yPxG1lz/m96diM/uhOftW/Kw8eS7TAUc0ANkXUslL83SePVMUtFaOZttQDq7Wl+gwDJ3OWTZpMMIZzZzioOGxhwirjYQpCTa/Fydmf2yG34M0I5sKcWyXMwAtsjXQ5h8v/KtLnPIqPrYEU3LJwBN2mziZGdgGt8qrtTlJV/7h7vS/nUQG9V0QavlGcovuun8EcYzOxQ2jSx5dQ7hPXBWI6aO2MDEdj+VJFkc+aLI42N5vLRjYeP6AR7adOjJ5wfoeg9ItAtbQM2RQrZKClCyjZAIIYD68ioR5U9QAc0jvg9t7rrORyms4qq7of6NQX/kQpUsf8="
-								Value: "ewogICJ0aW1lc3RhbXAiIDogMTY3Nzg4NjMwNTYzNiwKICAicHJvZmlsZUlkIiA6ICIxN2Q4Yzc2NjYwNDk0ZjdmYmJjMDdiY2UwNTdjMTljZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb2ZheHUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTBmNjlmZDU0ZGIwYWJmODkyNDcyNjEyZThhZjYxYTkwY2I4ZGY5OGE5NTMyMzFjMWMyMGE1ZDdmNzZlZjhjYSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjlhNzY1Mzc2NDc5ODlmOWEwYjZkMDAxZTMyMGRhYzU5MWMzNTllOWU2MWEzMWY0Y2UxMWM4OGYyMDdmMGFkNCIKICAgIH0KICB9Cn0="
-							}]
-						}
-					}
-				}
 			}
 			id: "21DDF52D9468E44B"
 			optional: true
@@ -72,25 +54,24 @@
 				{
 					id: "5E25579BE5AA493F"
 					item: {
-						Count: 1
-						id: "minecraft:player_head"
-						tag: {
-							SkullOwner: {
-								Id: [I;
+						components: {
+							"minecraft:profile": {
+								id: [I;
 									400082790
 									1615417215
 									-1145013298
 									92019149
 								]
-								Name: "Nofaxu"
-								Properties: {
-									textures: [{
-										Signature: "LZAW7wH4Z2haYSQLmycocwk/UJF5eRZCP3lgPURjJWSszZCsVoR6DZYWasrCP+gBUQtsBrAl38eeXJkIaSmz+WUHUMpUZ7OVrh6Q4NNAwuBtTkvIL7FsCWwHNbMXg2dYUuUs9YTaYXy0dI55Ga9agH5cListkMn+vtT048C5EUKxs9jSSN9WhRrw+pbiPaPnFlTWd6v7LYWQ7Ls33Z1vwcx6Enc45nN+Wm8w6KiJd7c5YxZQv2Ts7+NgDr7QivUcQz9MMPEoIQpQj+JvGdmrmW2Vxf7bBF4s00c1L5J87bDAkgVlUVJlnE+YazTcl0LoxDwAfDFjuzxnWvQKpUh69pZEgOGebyfUWCW95yPxG1lz/m96diM/uhOftW/Kw8eS7TAUc0ANkXUslL83SePVMUtFaOZttQDq7Wl+gwDJ3OWTZpMMIZzZzioOGxhwirjYQpCTa/Fydmf2yG34M0I5sKcWyXMwAtsjXQ5h8v/KtLnPIqPrYEU3LJwBN2mziZGdgGt8qrtTlJV/7h7vS/nUQG9V0QavlGcovuun8EcYzOxQ2jSx5dQ7hPXBWI6aO2MDEdj+VJFkc+aLI42N5vLRjYeP6AR7adOjJ5wfoeg9ItAtbQM2RQrZKClCyjZAIIYD68ioR5U9QAc0jvg9t7rrORyms4qq7of6NQX/kQpUsf8="
-										Value: "ewogICJ0aW1lc3RhbXAiIDogMTY3Nzg4NjMwNTYzNiwKICAicHJvZmlsZUlkIiA6ICIxN2Q4Yzc2NjYwNDk0ZjdmYmJjMDdiY2UwNTdjMTljZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb2ZheHUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTBmNjlmZDU0ZGIwYWJmODkyNDcyNjEyZThhZjYxYTkwY2I4ZGY5OGE5NTMyMzFjMWMyMGE1ZDdmNzZlZjhjYSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjlhNzY1Mzc2NDc5ODlmOWEwYjZkMDAxZTMyMGRhYzU5MWMzNTllOWU2MWEzMWY0Y2UxMWM4OGYyMDdmMGFkNCIKICAgIH0KICB9Cn0="
-									}]
-								}
+								name: "Nofaxu"
+								properties: [{
+									name: "textures"
+									signature: "K8XNnBwDehHJjROmkCh0CxjD5sXKW9uAxCK+/k7QJek/w059GGr6jXHalkypqRpQkCLZzD+3Rj1qz0YAqoaCpH0VCDEgKifUhbccNOWSZSV3qbXm0TIzvbQlFMohE1kfTACCHTVV/m6YqMYEJSjJ/cV5mqGKK1OqrdMXYM0bKc0FOQnry24u0+J8WZTq09tnF6rXNinBmYY6ystfCZrZQfFxnhCkc1ICpmEKwt5xj7V/SHOtQBcwPSt0IuInNGmSuwpEFOkUqoTHANVkH6rvpTrl1ZPwqbOCgvN5sOhUr0G8kIZWU4cW8MdgXQjcA0k81Fvo6XGAfBYfyuyfVvt8bJUwAlx7ozEdXpgdVFcBsuYKP/sr+W8ooSFdmZaCEGCZBPLdtqLS4pv3+7BnTj9Tg5jWOPm+GTNOWyyaIRaiVvMAg3ZBUJXGYGrJNI5TRayBeNK1ejJpWTtENg7C6TtrykKAMlNQCfLnDTWokpEipqfoH5i/Ub+z8HBcEPPNWh+ST3qiBOPnD5gyrhuzjOVQx+NUKVS1YTC3PQiaPMlRadJ/SFR+Dqdwwe0dk/hZtLKAoNtAG+kZgLiorXiy00DYvWsP3JihQeeMbVfE6LLwKw+B8/2BFU106MXbJr6QYd7eTSHNO3Nkam96y1N5+2vIElilfE2MUWN8WNS+3EyQ2IY="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTc5MTQyNTY2MDQ4MCwKICAicHJvZmlsZUlkIiA6ICIxN2Q4Yzc2NjYwNDk0ZjdmYmJjMDdiY2UwNTdjMTljZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb2ZheHUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTBmNjlmZDU0ZGIwYWJmODkyNDcyNjEyZThhZjYxYTkwY2I4ZGY5OGE5NTMyMzFjMWMyMGE1ZDdmNzZlZjhjYSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjlhNzY1Mzc2NDc5ODlmOWEwYjZkMDAxZTMyMGRhYzU5MWMzNTllOWU2MWEzMWY0Y2UxMWM4OGYyMDdmMGFkNCIKICAgIH0KICB9Cn0="
+								}]
 							}
 						}
+						count: 1
+						id: "minecraft:player_head"
 					}
 					team_reward: false
 					type: "item"
@@ -98,25 +79,24 @@
 				{
 					id: "132ADF5DB05DD6F1"
 					item: {
-						Count: 1
-						id: "minecraft:player_head"
-						tag: {
-							SkullOwner: {
-								Id: [I;
+						components: {
+							"minecraft:profile": {
+								id: [I;
 									-1936482930
 									1579503564
 									-1132550338
 									-302041537
 								]
-								Name: "Danrique"
-								Properties: {
-									textures: [{
-										Signature: "HgK68BgIXFam6XtDD5GFfjZ5D7nrKWcrCMHSKjcyRYy/rb3V+GXMVlIf4OfN32JLNN9dIwCfvcPOAmVGyUOBu5y6kEc5syARSr5q+7G7oeh4uPBpvCMdKdTeng7615r5nhJtruxBLZjTedrKAkvtXGxeoaj3iywY37xXG+Hid9zxc8f1D8a2+iqAzPJ6Oq792PrNBUdiFRSAdzuWbHwCnOQh0GMUfMv+vhzNyWDx9pzNRwfK3GGf4DvyuPDmALbNIqmWac8Asuie1nUiAOyskZ3xuaL5JwHb5Ht7FvBCCNz6JaMDmRxwEL7QUWDhw1yM13o59I8yHJ0LDgbuf6YK6mp8Wh5Z4+2Qmw8l9V3FE5oU/nGDYbV1U2w8VnYS8RGn94mMM5Iu2IDaz1cxsTy8NxPk59KzyRJGuFx5hytlyY1F+hjBSIeV0kdZgbRPlZnzv+e2d2ZdoDOdoFttg8Ow7M3HnaEjigJe9nr5qZKVAy3V1YmlEQUgN+VeDjC86DVilgWT1DIAvRC65kgBTGHPtpsJTqH+RRmsoiPu/SkrdQbkirkiUsPF7WD4roVRwelv925q2tN8ix/onp2Z77yoyOnnczSq/gysgiZ9URyZF+tRX8ra6SbpEN4s0oETDxFIIPcSxakC3ZnRp3Za29Sb4wOx/BlW7PzavUYe9kUQNfE="
-										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc0MTExMjQ0ODE4MCwKICAicHJvZmlsZUlkIiA6ICI4YzkzOWQ4ZTVlMjU0ZmNjYmM3ZWE3M2VlZGZmMzYzZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYW5yaXF1ZSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85YTVjOTI4YzhjYzdmZTAxOTJmZDU0YjQyMzkxMDk0OTBhMzM4YWE1MjQ2NmViZDVkYTQ5MTFkYTQ4YTYzNTQ2IgogICAgfQogIH0KfQ=="
-									}]
-								}
+								name: "Danrique"
+								properties: [{
+									name: "textures"
+									signature: "SBW0Vu3TRGbyxr5x20QHDiIlGdQlyTMH3SfXfs6mcp/Xe0HaaqGjVVFWDJ964ohYN434bNOxB4JEIiTjdDMmgpTSl9ld8ij/Iz28RGlynRvjAdtaqo2m732P9FxaownS1O1neP4GJHPBZWzzO88BvDxN8/A+47B8OIKrTBxvSx8XTrKCX5TgD5/VajYCav3sodoyNrT3eU0qfA1DqLDXqCax6i+UL2jKX4RXRz9iW3cqYRhQVQ9FRvHBlWjCtjLDkIBgn6OAhbgCdVk3MyfnQjEdIN0wznRZTeVUiWIFVwVWCB/j+yu3XbcFPaO+iq05qpaIBHl/BAyTwUUAcvRHLGlGLhyQv8xWYe8FFNo7o2Cww/u5Bl4BW2xJp57BpuCKLWYXOvXbiCYfGKULVuZ/Drk8XUp7Mg7mczDbdouI8810iNOgw/pr8nme9guW1NjHO0lCXfTXDJ8UZm4ODemsbc0VqISD5CCAIlbeUtIbbzRcReib7Rti7b5KmVoHctFt9MfOELBg8p868+3HIdmTs9fTxoD4ryq0qGkyMe8TVx2unEvv7Pim4ti+zrfpfwkLYG11eEbnQ+2BazL9IZcZKtq+NgVWMnIYCHTP/jtHjU9geOgdsmwAwu8u5Tj9Om3SLuHXnsV8M0z5MprcOnDBZk16iKe41mqJoN3FdMvg7aE="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTc5MTQyNTY2MjUxMSwKICAicHJvZmlsZUlkIiA6ICI4YzkzOWQ4ZTVlMjU0ZmNjYmM3ZWE3M2VlZGZmMzYzZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYW5yaXF1ZSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hZjJkMWE4Yjg0ZTJjNWNjM2I4Yzk0YjE4YWMzMGE3ZmVhMjc3MjIxM2IxZDNlOTI2Njc2ODBkZGE2ZDVkOGZjIgogICAgfQogIH0KfQ=="
+								}]
 							}
 						}
+						count: 1
+						id: "minecraft:player_head"
 					}
 					team_reward: false
 					type: "item"
@@ -124,36 +104,28 @@
 				{
 					id: "07DFEAB71DD470A1"
 					item: {
-						Count: 1
-						id: "minecraft:player_head"
-						tag: {
-							SkullOwner: {
-								Id: [I;
+						components: {
+							"minecraft:profile": {
+								id: [I;
 									375784614
 									-108572719
 									-1199736988
 									-2089290051
 								]
-								Name: "MitinhoPlayer"
-								Properties: {
-									textures: [{
-										Signature: "ApYkfR5Nn5qsPIBDJ1UoP4GpWzD17bq+t4VTonwtIfmNRIGM/ieLOhTx5I0OhRgTclFZ0WqNsiGS9LQCMENNg4zJQoAEHzTzbErvXlAw6bM+W/n6wgY6QycQ+jOGwzIk7mPG6dR3/MnvISeP6bQtbk3WEX30P+Vt8eAVDlyERr7ChHJhoHiKrl69H9IzfXSH97DJ+J3wpfZIM5BAKCMsKwkCbwqizqcVpwhzp36YRym30T2sXPtBzdsoqZ24gwAeY7vUJQGST3Rl6SNl5HXYievRduln/TcYpLYBxLwgfWLiriB3M5bWwLhkyyw0iiNMvdU3hJlYN7aPQdx+VS348LGNVvyJixbAT2kYms0pfw8p3DuYJH2i3zQVnqyWSnSpf5xKTrAyvQjkz/UmVDUAG18ZhhWpckDNkdcJZ0mR2oMV9OLOPfFUNPICMCJChQ8TN6m761FwxcVLX/2/6rYd59ZH6tYp9042bAtaszNf92qxmzelgl8d/xNE2Bwme9i4U3eFbTvF9Y5I5ZwiXXX6nUrT0gJYJJwlhJTZjVAkRvHYGTtSVYQsIsn3DFmr75QGI/69R6QNMOqgRaJiW49AmYjvszWElE+RhyO3QDvX+NlwBEhyoZp2XIt+DOSkgsc82UvDZtBXoxLuNF15bk815A6aWfnX5xm95xuZULGnhBA="
-										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc0MTExNjYzMTk4MSwKICAicHJvZmlsZUlkIiA6ICIxNjY2MDRhNmY5ODc0ZmQxYjg3ZDc3NjQ4Mzc3ZjZiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaXRpbmhvUGxheWVyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI0NmI2NDczMTk4NDdiMGNhMzA2MmUwZmZhZDRlZjRjYThiYzhhNDA4YTQ2NGY3NDkxM2ZiMmFmNzBkOTUwYmIiCiAgICB9CiAgfQp9"
-									}]
-								}
+								name: "MitinhoPlayer"
 							}
 						}
+						count: 1
+						id: "minecraft:player_head"
 					}
 					team_reward: false
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
-					icon: "aquaculture:tackle_box"
 					id: "19250715BAD5C34E"
 					table_id: 5221089518311498847L
 					team_reward: false
-					title: "Purple"
 					type: "loot"
 				}
 			]
@@ -161,22 +133,24 @@
 			size: 1.5d
 			tasks: [{
 				id: "73DEF6FF2FA988EF"
-				title: "I Want Heads"
 				type: "checkmark"
 			}]
-			title: "Special Thanks"
 			x: 3.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["09356B3BEF298E06"]
-			description: ["This started as a simple project for ourselves, but soon it became what it is, I hope you like it!"]
 			hide_until_deps_complete: true
-			icon: "create:wrench"
+			icon: {
+				id: "create:wrench"
+			}
 			id: "3737357C6BBF79F3"
 			rewards: [{
 				id: "42BEC9367C4C41BB"
-				item: "create:wrench"
+				item: {
+					count: 1
+					id: "create:wrench"
+				}
 				team_reward: false
 				type: "item"
 			}]
@@ -186,24 +160,23 @@
 				id: "6B480CFF20E2B8F2"
 				type: "checkmark"
 			}]
-			title: "What is this?"
 			x: 0.0d
 			y: -2.25d
 		}
 		{
 			dependencies: ["3737357C6BBF79F3"]
-			description: [
-				"Built on the same principles, we have turned the sandbox upside down:    "
-				""
-				"The &6Progression&r demands &5Automation&r, if you don't want eternal grinding it's better to start automating..."
-			]
 			hide_until_deps_complete: true
-			icon: "minecraft:andesite"
+			icon: {
+				id: "minecraft:andesite"
+			}
 			id: "1F5C05BC686C75B7"
 			rewards: [{
 				count: 4
 				id: "4C9A4951D47CE9D3"
-				item: "kubejs:andesite_blend"
+				item: {
+					count: 1
+					id: "kubejs:andesite_blend"
+				}
 				random_bonus: 2
 				team_reward: false
 				type: "item"
@@ -214,23 +187,23 @@
 				id: "38099B0180742ADA"
 				type: "checkmark"
 			}]
-			title: "Firstly"
 			x: 1.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1F5C05BC686C75B7"]
-			description: [
-				"The questing is fully optional, but it will help you in a number of tasks:"
-				"&cOrganizing Production&r and &2Trading&r"
-			]
 			hide_until_deps_complete: true
-			icon: "create:andesite_alloy"
+			icon: {
+				id: "create:andesite_alloy"
+			}
 			id: "5E6A1F7FDEEB3053"
 			rewards: [{
 				count: 5
 				id: "46ABC266496D67EC"
-				item: "create:andesite_alloy"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
 				random_bonus: 3
 				team_reward: false
 				type: "item"
@@ -241,20 +214,23 @@
 				id: "4F176EBDA33A01CB"
 				type: "checkmark"
 			}]
-			title: "Secondly"
 			x: 0.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["5E6A1F7FDEEB3053"]
-			description: ["Don't demolish your old factories, they'll be put into test in the final delivery, every step of the process is linked to the last one, so you will want to restructure your foundations as as you get new &6*shiny technology*"]
 			hide_until_deps_complete: true
-			icon: "create:cogwheel"
+			icon: {
+				id: "create:cogwheel"
+			}
 			id: "7A7E7AF244BF2259"
 			rewards: [{
 				count: 3
 				id: "4AA3F5786473671C"
-				item: "create:cogwheel"
+				item: {
+					count: 1
+					id: "create:cogwheel"
+				}
 				team_reward: false
 				type: "item"
 			}]
@@ -264,29 +240,22 @@
 				id: "43B46986A987BCDB"
 				type: "checkmark"
 			}]
-			title: "Thirdly"
 			x: -1.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["7A7E7AF244BF2259"]
-			description: [
-				"&6Engineer's Magazine&r - Find many ways to earn that bread for your industrial needs! From hole digging to interstellar bounties."
-				""
-				"&6Gadget Shop&r - You can buy anything from &9Cool Gadgets&r to &2Useful Kits&r, 100% sure you'll find something useful, the &5 Early Helpers&f will help you a lot in the early game."
-				""
-				"&6Shipments&r - You will find ways to spend your money there too, but this time for automated money burning, the items range from &agrass&r to &bdiamonds"
-				""
-				"&6Ores and You&r - Guides you through ore processing"
-				""
-				"&6Factory Guide&r - This is the real questing, this will guide you on the journey from start to end."
-			]
 			hide_until_deps_complete: true
-			icon: "computercraft:printed_book"
+			icon: {
+				id: "minecraft:book"
+			}
 			id: "1E8052CB531F278B"
 			rewards: [{
 				id: "137712A52617E5B3"
-				item: "minecraft:writable_book"
+				item: {
+					count: 1
+					id: "minecraft:writable_book"
+				}
 				team_reward: false
 				type: "item"
 			}]
@@ -296,27 +265,27 @@
 				id: "1448FB5D16785C8A"
 				type: "checkmark"
 			}]
-			title: "Content Overview"
 			x: 0.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["1E8052CB531F278B"]
-			description: [
-				"Just one last note:"
-				""
-				"The modpack is in constant improvement, always check the latest updates for &5new features&f and &6bug fixes&f, also don't forget our &bDiscord Server&f for some interaction! "
-				""
-				"I hope you enjoy! Happy engineering!"
-			]
 			hide_until_deps_complete: true
-			icon: "thermal:diamond_gear"
+			icon: {
+				id: "ftbmaterials:diamond_gear"
+			}
 			id: "64F3352725385210"
 			rewards: [
 				{
 					count: 3
 					id: "40C039DDFFD080E4"
-					item: "thermal:silver_coin"
+					item: {
+						components: {
+							"ftbquests:missing_item": "thermal:silver_coin"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
 					random_bonus: 2
 					team_reward: false
 					type: "item"
@@ -324,7 +293,10 @@
 				{
 					count: 16
 					id: "2090157ED68F8897"
-					item: "minecraft:bread"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
 					type: "item"
 				}
 			]
@@ -334,10 +306,8 @@
 				id: "22E9E0C00395673B"
 				type: "checkmark"
 			}]
-			title: "Time to go..."
 			x: 0.0d
 			y: 6.5d
 		}
 	]
-	title: "Welcome"
 }

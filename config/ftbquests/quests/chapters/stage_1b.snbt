@@ -3,10 +3,13 @@
 	default_quest_shape: "diamond"
 	filename: "stage_1b"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:pressure_mechanism"
+	icon: {
+		id: "kubejs:pressure_mechanism"
+	}
 	id: "35F794DA429832B5"
 	images: [{
 		height: 2.0d
+		id: "6F756AF43CA6FFC2"
 		image: "kubejs:textures/images/chapter1.png"
 		rotation: 0.0d
 		width: 10.0d
@@ -18,25 +21,14 @@
 	quests: [
 		{
 			dependencies: ["0F9010F488CF3B40"]
-			description: [
-				"The raw material used in rubber production comes from &ltrees&r."
-				""
-				"Find or plant trees in a suitable arrangement for extraction.\\nDifferent tree types have different output rates, or even produce different fluids!"
-			]
-			icon: "minecraft:spruce_log"
+			icon: {
+				id: "minecraft:oak_log"
+			}
 			id: "21F77703B8346D68"
-			subtitle: "Contraption 8-1"
 			tasks: [
 				{
-					id: "5700C7D76B18F42B"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "minecraft:logs"
-						}
-					}
-					title: "Any #minecraft:logs"
+					id: "2FDD5AFD194E3578"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
@@ -49,14 +41,14 @@
 		}
 		{
 			dependencies: ["21F77703B8346D68"]
-			description: ["Craft a few &6Sappers&r and place them near the trees, then power them using cogwheels."]
-			icon: "gearbox:sapper"
+			icon: {
+				id: "rubberworks:sapper"
+			}
 			id: "015B5B986DF08EAC"
-			subtitle: "Contraption 8-2"
 			tasks: [
 				{
-					id: "55CA8CF04FF04651"
-					item: "gearbox:sapper"
+					id: "607444168425CB30"
+					item: { count: 1, id: "rubberworks:sapper" }
 					type: "item"
 				}
 				{
@@ -64,20 +56,19 @@
 					type: "checkmark"
 				}
 			]
-			title: "Sap Gaming"
 			x: -3.5d
 			y: 1.75d
 		}
 		{
 			dependencies: ["015B5B986DF08EAC"]
-			description: ["The newly extracted resin can now be processed."]
-			icon: "thermal:resin_bucket"
+			icon: {
+				id: "rubberworks:resin_bucket"
+			}
 			id: "7EEC92FEA597272F"
-			subtitle: "Contraption 8-3"
 			tasks: [
 				{
 					id: "5803A2282F29333F"
-					item: "thermal:resin_bucket"
+					item: { count: 1, id: "rubberworks:resin_bucket" }
 					type: "item"
 				}
 				{
@@ -90,14 +81,14 @@
 		}
 		{
 			dependencies: ["7EEC92FEA597272F"]
-			description: ["Craft and place a &6Compressor&r. Use pipes to insert resin and a campfire underneath, lastly power using the shaft on the side, use a depot, belt or chute to extract the output."]
-			icon: "gearbox:compressor"
+			icon: {
+				id: "rubberworks:compressor"
+			}
 			id: "5322ABEEF5DC2312"
-			subtitle: "Contraption 8-4"
 			tasks: [
 				{
 					id: "00F73BF07E955FDA"
-					item: "gearbox:compressor"
+					item: { count: 1, id: "rubberworks:compressor" }
 					type: "item"
 				}
 				{
@@ -110,14 +101,14 @@
 		}
 		{
 			dependencies: ["5322ABEEF5DC2312"]
-			description: ["The rubber is now ready to be used!"]
-			icon: "thermal:cured_rubber"
+			icon: {
+				id: "rubberworks:rubber"
+			}
 			id: "44F131FCAEC5E551"
-			subtitle: "Contraption 8-5"
 			tasks: [
 				{
-					id: "5B4F5B75C32DC3C2"
-					item: "thermal:cured_rubber"
+					id: "3211D2F2ACC26C73"
+					item: { count: 1, id: "rubberworks:rubber" }
 					type: "item"
 				}
 				{
@@ -130,13 +121,14 @@
 		}
 		{
 			dependencies: ["44F131FCAEC5E551"]
-			description: ["The final step is to convert &6Rotation Mechanisms&r into &dPressure Mechanisms&r. This may be done manually for now, later with autocrafters, this can be fully automated."]
-			icon: "kubejs:pressure_mechanism"
+			icon: {
+				id: "kubejs:pressure_mechanism"
+			}
 			id: "7299A14015C4B195"
 			tasks: [
 				{
 					id: "563B515FAA417CCC"
-					item: "kubejs:pressure_mechanism"
+					item: { count: 1, id: "kubejs:pressure_mechanism" }
 					type: "item"
 				}
 				{
@@ -149,28 +141,38 @@
 		}
 		{
 			dependencies: ["7299A14015C4B195"]
-			description: ["Congratulations! You have just finished the Secondary Chapter 1A! You now have plenty of material for fluid machinery."]
-			icon: "kubejs:copper_machine"
+			icon: {
+				id: "kubejs:copper_machine"
+			}
 			id: "4DA3164A6CED529B"
 			rewards: [
 				{
 					count: 10
 					id: "17010638F6C82EF4"
-					item: "minecraft:copper_ingot"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
 					random_bonus: 5
 					type: "item"
 				}
 				{
 					count: 16
 					id: "000B2DED88953AAF"
-					item: "kubejs:pressure_mechanism"
+					item: {
+						count: 1
+						id: "kubejs:pressure_mechanism"
+					}
 					random_bonus: 8
 					type: "item"
 				}
 				{
 					count: 5
 					id: "4FB550F5A1EC30B0"
-					item: "create:fluid_tank"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
 					random_bonus: 3
 					type: "item"
 				}
@@ -179,7 +181,7 @@
 			tasks: [
 				{
 					id: "58624400EBC9FFC4"
-					item: "kubejs:copper_machine"
+					item: { count: 1, id: "kubejs:copper_machine" }
 					type: "item"
 				}
 				{
@@ -192,13 +194,10 @@
 		}
 		{
 			dependencies: ["7D872F933F45809B"]
-			description: [
-				"&lSecondary Chapters&r are &omostly optional&r regarding their automation, but items automated in these may be required for building main line factories."
-				""
-				"In practice they are small chapters, breaks between major chapters. You can automate them a few moments."
-			]
 			hide_until_deps_complete: true
-			icon: "create:clipboard"
+			icon: {
+				id: "create:clipboard"
+			}
 			id: "0F9010F488CF3B40"
 			shape: "diamond"
 			size: 1.5d
@@ -206,10 +205,8 @@
 				id: "43630C8FD565DB99"
 				type: "checkmark"
 			}]
-			title: "Secondary Chapters"
 			x: -4.75d
 			y: -2.0d
 		}
 	]
-	title: "&f1a&r Sap Gaming"
 }

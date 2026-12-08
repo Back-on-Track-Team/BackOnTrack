@@ -4,15 +4,12 @@
 	filename: "metallurgy"
 	group: ""
 	icon: {
-		Count: 1
 		id: "alloyed:steel_pickaxe"
-		tag: {
-			Damage: 0
-		}
 	}
 	id: "7DAAA44A9D7C457A"
 	images: [{
 		height: 2.0d
+		id: "0B2E3B60DF360028"
 		image: "kubejs:textures/images/ores_and_you.png"
 		rotation: 0.0d
 		width: 14.0d
@@ -24,59 +21,66 @@
 	quests: [
 		{
 			dependencies: ["64F3352725385210"]
-			description: ["Refining ores in this modpack may be &eunusual&f, this questline will give you an oversight on the diverse ways to refine your ores."]
 			icon: {
-				Count: 1
 				id: "alloyed:steel_pickaxe"
-				tag: {
-					Damage: 0
-				}
 			}
 			id: "5E29260086D6D44C"
 			shape: "diamond"
 			size: 2.0d
 			tasks: [{
 				id: "0DB4E4B4A41445F8"
-				title: "Aknowleged"
 				type: "checkmark"
 			}]
-			title: "Ores And You"
 			x: -0.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["7FF09369AE5B37A0"]
-			icon: "minecraft:campfire"
+			icon: {
+				id: "minecraft:campfire"
+			}
 			id: "6ACF361A63D8457E"
-			tasks: [{
-				id: "70DB323DBA8DD3FE"
-				type: "checkmark"
-			}]
-			title: "Campfire"
+			tasks: [
+				{
+					id: "57FDEDEE818EB387"
+					item: { count: 1, id: "minecraft:campfire" }
+					type: "item"
+				}
+				{
+					id: "70DB323DBA8DD3FE"
+					type: "checkmark"
+				}
+			]
 			x: -4.5d
 			y: 11.0d
 		}
 		{
 			dependencies: ["7FF09369AE5B37A0"]
-			icon: "gearbox:kiln"
+			icon: {
+				id: "gearbox:kiln"
+			}
 			id: "49E19D125A9BAE9D"
-			tasks: [{
-				id: "2AB498B7CF5E8DFD"
-				type: "checkmark"
-			}]
-			title: "Kinetic Oven"
+			tasks: [
+				{
+					id: "77B56E02602017E0"
+					item: { count: 1, id: "gearbox:kiln" }
+					type: "item"
+				}
+				{
+					id: "2AB498B7CF5E8DFD"
+					type: "checkmark"
+				}
+			]
 			x: -3.0d
 			y: 11.0d
 		}
 		{
 			dependencies: ["243EDD63E8A57AD1"]
-			icon: "thermal:machine_pulverizer"
 			id: "3D6FE15E726F0543"
 			tasks: [{
 				id: "32A35AF9BFFADF2A"
 				type: "checkmark"
 			}]
-			title: "Pulverizer (3x)"
 			x: 0.5d
 			y: 2.5d
 		}
@@ -84,13 +88,21 @@
 			dependencies: ["5E29260086D6D44C"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
-			icon: "minecraft:raw_iron"
+			icon: {
+				id: "minecraft:raw_iron"
+			}
 			id: "7FF09369AE5B37A0"
-			tasks: [{
-				id: "0D3CF7D3E761F1FF"
-				type: "checkmark"
-			}]
-			title: "1x Raw Ore"
+			tasks: [
+				{
+					id: "0D53E4840378DFA3"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					id: "0D3CF7D3E761F1FF"
+					type: "checkmark"
+				}
+			]
 			x: -3.0d
 			y: 8.5d
 		}
@@ -100,13 +112,22 @@
 				"49E19D125A9BAE9D"
 			]
 			dependency_requirement: "one_completed"
-			icon: "minecraft:iron_nugget"
+			icon: {
+				id: "minecraft:iron_nugget"
+			}
 			id: "21803FA20BA88A59"
-			tasks: [{
-				id: "010949E225598A79"
-				type: "checkmark"
-			}]
-			title: "3x Nugget"
+			tasks: [
+				{
+					count: 3L
+					id: "5A28659F257543BC"
+					item: { count: 1, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+				{
+					id: "010949E225598A79"
+					type: "checkmark"
+				}
+			]
 			x: -3.0d
 			y: 12.5d
 		}
@@ -121,22 +142,29 @@
 			id: "1319C5AADC62CCB2"
 			tasks: [{
 				id: "4F8F8A893DAA9AD3"
-				item: "thermal:iron_dust"
+				item: { count: 1, id: "ftbmaterials:iron_dust" }
 				type: "item"
 			}]
-			title: "Dust Ore"
 			x: -0.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["29FCF65A35E4EAF8"]
-			icon: "gearbox:kiln"
+			icon: {
+				id: "gearbox:kiln"
+			}
 			id: "70BBDAF3644B10ED"
-			tasks: [{
-				id: "42389B5FA32BF17D"
-				type: "checkmark"
-			}]
-			title: "Kinetic Oven"
+			tasks: [
+				{
+					id: "37FCBA87474CB122"
+					item: { count: 1, id: "gearbox:kiln" }
+					type: "item"
+				}
+				{
+					id: "42389B5FA32BF17D"
+					type: "checkmark"
+				}
+			]
 			x: 0.0d
 			y: 11.0d
 		}
@@ -144,12 +172,14 @@
 			dependencies: ["5E29260086D6D44C"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
-			icon: "create:crushed_raw_iron"
+			icon: {
+				id: "create:crushed_raw_iron"
+			}
 			id: "29FCF65A35E4EAF8"
 			tasks: [
 				{
 					id: "394B9F043702AB50"
-					item: "create:crushed_raw_iron"
+					item: { count: 1, id: "create:crushed_raw_iron" }
 					type: "item"
 				}
 				{
@@ -157,92 +187,122 @@
 					type: "checkmark"
 				}
 			]
-			title: "1x Crushed Raw Ore"
 			x: 0.0d
 			y: 8.5d
 		}
 		{
 			dependencies: ["70BBDAF3644B10ED"]
-			icon: "minecraft:iron_nugget"
+			icon: {
+				id: "minecraft:iron_nugget"
+			}
 			id: "5C045FD5A602F0A6"
-			tasks: [{
-				id: "25531A0061705B3E"
-				type: "checkmark"
-			}]
-			title: "6x Nugget"
+			tasks: [
+				{
+					count: 6L
+					id: "427642E45FF8D45C"
+					item: { count: 1, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+				{
+					id: "25531A0061705B3E"
+					type: "checkmark"
+				}
+			]
 			x: 0.0d
 			y: 12.5d
 		}
 		{
 			dependencies: ["6F71D92945FAC16E"]
-			icon: "gearbox:kiln"
+			icon: {
+				id: "gearbox:kiln"
+			}
 			id: "7D39082B4300E6F4"
-			tasks: [{
-				id: "5E0EDAD90D93ECD1"
-				type: "checkmark"
-			}]
-			title: "Kinetic Oven"
+			tasks: [
+				{
+					id: "28F9957F5815D142"
+					item: { count: 1, id: "gearbox:kiln" }
+					type: "item"
+				}
+				{
+					id: "5E0EDAD90D93ECD1"
+					type: "checkmark"
+				}
+			]
 			x: 1.5d
 			y: 11.0d
 		}
 		{
 			dependencies: ["7D39082B4300E6F4"]
-			icon: "minecraft:iron_ingot"
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
 			id: "75DE779C3E9E8E81"
-			tasks: [{
-				id: "01D44BB1C3FE63BF"
-				type: "checkmark"
-			}]
-			title: "1x Ingot"
+			tasks: [
+				{
+					id: "47C6FE465F0A6A9D"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "01D44BB1C3FE63BF"
+					type: "checkmark"
+				}
+			]
 			x: 1.5d
 			y: 12.5d
 		}
 		{
 			dependencies: ["7C6435C9ACEFA985"]
 			hide_details_until_startable: false
-			icon: "minecraft:iron_ingot"
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
 			id: "085F65B18F65DCCE"
 			tasks: [{
 				id: "29AC59845B8D4598"
 				type: "checkmark"
 			}]
-			title: "1x Ingot"
 			x: 3.5d
 			y: 12.5d
 		}
 		{
 			dependencies: ["6F71D92945FAC16E"]
-			icon: "thermal:machine_smelter"
 			id: "7C6435C9ACEFA985"
 			tasks: [{
 				id: "373D2A7953D488E3"
 				type: "checkmark"
 			}]
-			title: "Induction Smelter"
 			x: 3.5d
 			y: 11.0d
 		}
 		{
 			dependencies: ["7FF09369AE5B37A0"]
-			icon: "thermal:machine_smelter"
 			id: "75CCE64B8BFBCF69"
 			tasks: [{
 				id: "08B7BBEE9B3AD6BF"
 				type: "checkmark"
 			}]
-			title: "Induction Smelter"
 			x: -1.5d
 			y: 11.0d
 		}
 		{
 			dependencies: ["75CCE64B8BFBCF69"]
-			icon: "minecraft:iron_nugget"
+			icon: {
+				id: "minecraft:iron_nugget"
+			}
 			id: "28B72E3D9D4529F3"
-			tasks: [{
-				id: "2202035693047218"
-				type: "checkmark"
-			}]
-			title: "9x Nugget"
+			tasks: [
+				{
+					count: 9L
+					id: "0FC9D72AAB0C9776"
+					item: { count: 1, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+				{
+					id: "2202035693047218"
+					type: "checkmark"
+				}
+			]
 			x: -1.5d
 			y: 12.5d
 		}
@@ -250,12 +310,14 @@
 			dependencies: ["5E29260086D6D44C"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
-			icon: "thermal:iron_dust"
+			icon: {
+				id: "ftbmaterials:iron_dust"
+			}
 			id: "6F71D92945FAC16E"
 			tasks: [
 				{
 					id: "6FBA323D2B83FE17"
-					item: "thermal:iron_dust"
+					item: { count: 1, id: "ftbmaterials:iron_dust" }
 					type: "item"
 				}
 				{
@@ -263,19 +325,27 @@
 					type: "checkmark"
 				}
 			]
-			title: "1x Ore Dust"
 			x: 2.5d
 			y: 8.5d
 		}
 		{
 			dependencies: ["243EDD63E8A57AD1"]
-			icon: "create:crushing_wheel"
+			icon: {
+				id: "create:crushing_wheel"
+			}
 			id: "529357DE6DF80BD9"
-			tasks: [{
-				id: "4731AAAEB309EFD6"
-				type: "checkmark"
-			}]
-			title: "Crushing Wheels (2x)"
+			tasks: [
+				{
+					count: 2L
+					id: "7A0B87CE27857FD3"
+					item: { count: 1, id: "create:crushing_wheel" }
+					type: "item"
+				}
+				{
+					id: "4731AAAEB309EFD6"
+					type: "checkmark"
+				}
+			]
 			x: -0.5d
 			y: 2.5d
 		}
@@ -287,13 +357,14 @@
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: false
 			hide_until_deps_visible: false
-			icon: "create:crushed_raw_iron"
+			icon: {
+				id: "create:crushed_raw_iron"
+			}
 			id: "31808D6898561F68"
 			tasks: [{
 				id: "24F16A323D03906A"
 				type: "checkmark"
 			}]
-			title: "Crushed Ore"
 			x: 0.0d
 			y: 4.0d
 		}
@@ -301,64 +372,94 @@
 			dependencies: ["5E29260086D6D44C"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
-			icon: "minecraft:raw_iron"
+			icon: {
+				id: "minecraft:raw_iron"
+			}
 			id: "243EDD63E8A57AD1"
-			tasks: [{
-				id: "5653961FB5769A55"
-				type: "checkmark"
-			}]
-			title: "Raw Ore"
+			tasks: [
+				{
+					id: "3907E9A8AC7ED178"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5653961FB5769A55"
+					type: "checkmark"
+				}
+			]
 			x: -0.5d
 			y: 1.0d
 		}
 		{
 			dependencies: ["243EDD63E8A57AD1"]
-			icon: "create:millstone"
+			icon: {
+				id: "create:millstone"
+			}
 			id: "52DCF15145DE4732"
-			tasks: [{
-				id: "74DA60FA21DF3770"
-				type: "checkmark"
-			}]
-			title: "Millstone (1.2x)"
+			tasks: [
+				{
+					id: "2E5955F83EB8F39D"
+					item: { count: 1, id: "create:millstone" }
+					type: "item"
+				}
+				{
+					id: "74DA60FA21DF3770"
+					type: "checkmark"
+				}
+			]
 			x: -2.0d
 			y: 5.5d
 		}
 		{
 			dependencies: ["31808D6898561F68"]
-			icon: "create:crushing_wheel"
+			icon: {
+				id: "create:crushing_wheel"
+			}
 			id: "61FC04DA75F6C60D"
-			tasks: [{
-				id: "0ED4FC41C416373A"
-				type: "checkmark"
-			}]
-			title: "Crushing Wheels (1.25x)"
+			tasks: [
+				{
+					count: 2L
+					id: "69AA21CD06AE28B4"
+					item: { count: 1, id: "create:crushing_wheel" }
+					type: "item"
+				}
+				{
+					id: "0ED4FC41C416373A"
+					type: "checkmark"
+				}
+			]
 			x: -1.0d
 			y: 5.5d
 		}
 		{
 			dependencies: ["31808D6898561F68"]
-			icon: "thermal:machine_pulverizer"
 			id: "3BB0A5E2F4767E03"
 			tasks: [{
 				id: "0A480839A46731A5"
 				type: "checkmark"
 			}]
-			title: "Pulverizer (3x)"
 			x: 1.0d
 			y: 5.5d
 		}
 		{
 			dependencies: ["31808D6898561F68"]
-			icon: "create:millstone"
+			icon: {
+				id: "create:millstone"
+			}
 			id: "46559AB32614BDC2"
-			tasks: [{
-				id: "03F4B8FED411CD38"
-				type: "checkmark"
-			}]
-			title: "Millstone (1.5x)"
+			tasks: [
+				{
+					id: "22A7DFBFEC7AF971"
+					item: { count: 1, id: "create:millstone" }
+					type: "item"
+				}
+				{
+					id: "03F4B8FED411CD38"
+					type: "checkmark"
+				}
+			]
 			x: 0.0d
 			y: 5.5d
 		}
 	]
-	title: "&a Ores and You"
 }

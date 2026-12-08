@@ -1,4 +1,6 @@
 {
+    // The version of the config file. Do not change this unless you know what you are doing.
+    "rconfig:version": 0,
     // Allow players to set custom flag images for their rockets.
     "allowFlagImages": true,
     // Allow rockets to be launched from any dimension, even if it's not considered a planet.
@@ -25,29 +27,49 @@
     "disableGravity": false,
     // An Air Vortex is created when an oxygenated structure breaks its seal, causing every entity inside to rapidly get sucked out. This setting disables that.
     "disableAirVortexes": false,
-    "cryoFreezer": {
-        // Type: Long
-        "ironTierMaxEnergyInOut": 100,
-        // Type: Long
-        "steelTierMaxEnergyInOut": 150,
-        // Type: Long
-        "deshTierMaxEnergyInOut": 250,
-        // Type: Long
-        "ostrumTierMaxEnergyInOut": 500,
-        // Type: Long
-        "ironTierEnergyCapacity": 10000,
-        // Type: Long
-        "steelTierEnergyCapacity": 20000,
-        // Type: Long
-        "deshTierEnergyCapacity": 50000,
-        // Type: Long
-        "ostrumTierEnergyCapacity": 100000,
-        // Type: Long
-        "steelTierFluidCapacity": 1000,
-        // Type: Long
-        "deshTierFluidCapacity": 5000,
-        // Type: Long
-        "ostrumTierFluidCapacity": 10000,
+    /*
+     * The amount of MBs of fuel needed to launch a rocket
+     * Type: Integer
+     */
+    "launchFuelCost": 3000,
+    /*
+     * The amount of MBs of efficient fuel (like cryo fuel) needed to launch a rocket
+     * Type: Integer
+     */
+    "launchEfficientFuelCost": 1000,
+    "config.ad_astra.machines": {
+        "ironTier": {
+            // Type: Long
+            "maxEnergyInOut": 100,
+            // Type: Long
+            "energyCapacity": 10000,
+            // Type: Long
+            "fluidCapacity": 0
+        },
+        "steelTier": {
+            // Type: Long
+            "maxEnergyInOut": 150,
+            // Type: Long
+            "energyCapacity": 20000,
+            // Type: Long
+            "fluidCapacity": 3000
+        },
+        "deshTier": {
+            // Type: Long
+            "maxEnergyInOut": 250,
+            // Type: Long
+            "energyCapacity": 50000,
+            // Type: Long
+            "fluidCapacity": 5000
+        },
+        "ostrumTier": {
+            // Type: Long
+            "maxEnergyInOut": 500,
+            // Type: Long
+            "energyCapacity": 100000,
+            // Type: Long
+            "fluidCapacity": 10000
+        },
         // Type: Long
         "coalGeneratorEnergyGenerationPerTick": 20,
         // Type: Long

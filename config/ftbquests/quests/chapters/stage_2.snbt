@@ -3,10 +3,13 @@
 	default_quest_shape: ""
 	filename: "stage_2"
 	group: "6F42926B3F0C534A"
-	icon: "create:precision_mechanism"
+	icon: {
+		id: "create:precision_mechanism"
+	}
 	id: "3CEC7BECE6B40994"
 	images: [{
 		height: 3.0d
+		id: "084BB52CF8E0D9FF"
 		image: "kubejs:textures/images/chapter2.png"
 		rotation: 0.0d
 		width: 15.0d
@@ -18,19 +21,17 @@
 	quests: [
 		{
 			dependencies: ["28C41C062843C2CA"]
-			description: [
-				"The next target of your machinations will be the Electron Tube, deploying it among other ingredients over the rotation mechanism will propel you into the next tier of engineering."
-				""
-				"This is the first large scale production line in the progression, so be ware of even greater upcoming challenges."
-				""
-				"Happy Engineering!"
-			]
 			hide_until_deps_complete: true
-			icon: "kubejs:rotation_mechanism"
+			icon: {
+				id: "kubejs:rotation_mechanism"
+			}
 			id: "727B43FD95C4A512"
 			rewards: [{
 				id: "05FBDFB7D5A9B322"
-				item: "create:builders_tea"
+				item: {
+					count: 1
+					id: "create:builders_tea"
+				}
 				type: "item"
 			}]
 			size: 2.0d
@@ -38,151 +39,110 @@
 				id: "2B249158FB9D453B"
 				type: "checkmark"
 			}]
-			title: "Chapter 2 Start!"
 			x: 0.0d
 			y: -6.0d
-		}
-		{
-			dependencies: ["53735DC4231AB566"]
-			description: ["Route the nuggets into your High-Temperature melting equipment. A &6Melter&r from Tinkers' Construct, for example."]
-			icon: {
-				Count: 1
-				id: "tconstruct:copper_can"
-				tag: {
-					fluid: "tconstruct:molten_iron"
-				}
-			}
-			id: "2167272204B6627B"
-			subtitle: "Contraption 18-4"
-			tasks: [
-				{
-					consume_items: false
-					id: "611F921F94FAE142"
-					item: {
-						Count: 1
-						id: "tconstruct:copper_can"
-						tag: {
-							fluid: "tconstruct:molten_iron"
-						}
-					}
-					title: "Copper Can (Molten Iron)"
-					type: "item"
-				}
-				{
-					id: "75C982848F2CEA85"
-					title: "Automated"
-					type: "checkmark"
-				}
-			]
-			title: "Get Melted"
-			x: 1.0d
-			y: 6.5d
 		}
 		{
 			dependencies: [
 				"06B061C0EE94BC90"
 				"7A4CA5CF1CEFE8CA"
 			]
-			description: ["Insert the red gem carefully with a &6Deployer&r to create this funny tube that's incredibly useful."]
-			icon: "create:electron_tube"
+			icon: {
+				id: "create:electron_tube"
+			}
 			id: "5351AF6CA73CB8E0"
-			subtitle: "Contraption 19-3"
 			tasks: [
 				{
 					consume_items: false
 					id: "163B1579092E6BD3"
-					item: "create:electron_tube"
+					item: { count: 1, id: "create:electron_tube" }
 					type: "item"
 				}
 				{
 					id: "1D7C84803766FD04"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Precision Insert"
 			x: -1.0d
 			y: 10.5d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: [
-				"Known in the business as the 'Iron Generator', you will now be creating metal from Cobblestone."
-				""
-				"Start with a few &6Mechanical Extruders&r that will provide the necessary cobblestone."
-			]
 			hide_dependency_lines: true
-			icon: "minecraft:cobblestone"
+			icon: {
+				id: "minecraft:cobblestone"
+			}
 			id: "0E46C1FCE5AEB1DF"
-			subtitle: "Contraption 18-1"
 			tasks: [
 				{
 					consume_items: false
 					id: "7E68B8C4958FB0B5"
-					item: "minecraft:cobblestone"
+					item: { count: 1, id: "minecraft:cobblestone" }
 					type: "item"
 				}
 				{
 					id: "5E676D2CC5975AEA"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Iron for Days"
-			x: 4.5d
-			y: 3.5d
+			x: 3.5d
+			y: 4.0d
 		}
 		{
 			dependencies: [
 				"5351AF6CA73CB8E0"
 				"6B5785E94F8F0EE1"
 			]
-			description: ["Bringing together the Tubes and Rotation Mechanisms using a row of &6Deployers&r and a &6Mechanizing Press&r concludes your second Assembly Line."]
-			icon: "create:precision_mechanism"
+			icon: {
+				id: "create:precision_mechanism"
+			}
 			id: "19715EBCBBA1B4AD"
-			subtitle: "Contraption 21"
 			tasks: [
 				{
 					consume_items: false
 					id: "4DF52040884AB28D"
-					item: "create:precision_mechanism"
+					item: { count: 1, id: "create:precision_mechanism" }
 					type: "item"
 				}
 				{
 					id: "002032AE65148DBD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Keep on Deploying"
 			x: 0.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["19715EBCBBA1B4AD"]
-			description: [
-				"Congrats! Now you have a passive supply of Precision Mechanisms. Think of all the options you have access to!"
-				""
-				"After cleaning up and briefly scanning for bottlenecks, go ahead and check back with the Overview section."
-			]
-			icon: "kubejs:brass_machine"
+			icon: {
+				id: "kubejs:brass_machine"
+			}
 			id: "7FC4D1E69377271D"
 			rewards: [
 				{
 					count: 16
 					id: "54E81DC78E539FDD"
-					item: "create:precision_mechanism"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
 					type: "item"
 				}
 				{
 					id: "7A797A069B28AE89"
-					item: "ae2:certus_quartz_crystal"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
 					random_bonus: 4
 					type: "item"
 				}
 				{
 					id: "11BF1DF6EF76569B"
-					item: "create:brass_ingot"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
 					random_bonus: 4
 					type: "item"
 				}
@@ -193,211 +153,170 @@
 				{
 					consume_items: false
 					id: "4C32A887DA89A75C"
-					item: "kubejs:brass_machine"
+					item: { count: 1, id: "kubejs:brass_machine" }
 					type: "item"
 				}
 				{
 					id: "2650AD3F94ECF2A7"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Chapter 2 Complete!"
 			x: 0.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["0E46C1FCE5AEB1DF"]
-			description: ["The Cobblestone first needs to be milled down into Gravel with a &6Millstone&r."]
-			icon: "minecraft:gravel"
+			icon: {
+				id: "minecraft:gravel"
+			}
 			id: "1139F2E4E6FCFE29"
-			subtitle: "Contraption 18-2"
 			tasks: [
 				{
 					consume_items: false
 					id: "517441AE19EF30E2"
-					item: "minecraft:gravel"
+					item: { count: 1, id: "minecraft:gravel" }
 					type: "item"
 				}
 				{
 					id: "63F3877902E01590"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "De-Chunkify"
-			x: 3.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["1139F2E4E6FCFE29"]
-			description: ["Washing the Gravel with an &6Encased Fan&r leaves you with Iron Nuggets and Flint."]
-			icon: "minecraft:iron_nugget"
-			id: "53735DC4231AB566"
-			subtitle: "Contraption 18-3"
-			tasks: [
-				{
-					consume_items: false
-					id: "591D709D1E4EE97A"
-					item: "minecraft:iron_nugget"
-					type: "item"
-				}
-				{
-					id: "64B405696E96FFCD"
-					title: "Automated"
-					type: "checkmark"
-				}
-			]
-			title: "Ferric Traces"
 			x: 2.0d
 			y: 5.0d
 		}
 		{
+			dependencies: ["1139F2E4E6FCFE29"]
+			icon: {
+				id: "minecraft:iron_nugget"
+			}
+			id: "53735DC4231AB566"
+			tasks: [
+				{
+					consume_items: false
+					id: "591D709D1E4EE97A"
+					item: { count: 1, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+				{
+					id: "64B405696E96FFCD"
+					type: "checkmark"
+				}
+			]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
 			dependencies: ["4309AFCC879D1385"]
-			description: ["Done! The crystal is finally &oredy&r to go."]
-			icon: "create:polished_rose_quartz"
+			icon: {
+				id: "create:polished_rose_quartz"
+			}
 			id: "06B061C0EE94BC90"
-			subtitle: "Contraption 17-4"
 			tasks: [
 				{
 					consume_items: false
 					id: "0AD0021818A0BB33"
-					item: "create:polished_rose_quartz"
+					item: { count: 1, id: "create:polished_rose_quartz" }
 					type: "item"
 				}
 				{
 					id: "0F6DB8FCC5C16A94"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Grown and Redy"
 			x: -1.5d
 			y: 9.0d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: [
-				"Not part of the Mechanism Chain, yet very important for creating relevant machines."
-				""
-				"Using Melters, Fluid Pipes and a Mechanical Mixer, you can create a couple of different metal alloys. Brass is one of them."
-				""
-				"Pumping the Molten Alloy into a Casting Table or Basin will Solidify it into usable Ingots."
-				""
-				"For less hassles with manual effort, it is recommended to set up Ingot-to-Ingot semi-automation for creating Alloys using the setup above."
-			]
 			hide_dependency_lines: false
-			icon: "create:brass_ingot"
+			icon: {
+				id: "create:brass_ingot"
+			}
 			id: "174E3A810535CAAC"
 			shape: "diamond"
-			subtitle: "Contraption 10"
 			tasks: [{
 				id: "4418A795B9FB076D"
 				type: "checkmark"
 			}]
-			title: "The Alloy Mixer"
 			x: 2.0d
 			y: -6.0d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: [
-				"The meteor compound known as skystone possesses many strange but useful properties, one of which allows it to create redstone in an industrial scale, which will be required for our next pursuit: the &l&celectron tubes&r"
-				""
-				"To acquire said compound by fully automated means, we must first find ancient deposits where the largest meteors have been long ago buried under hundreds of blocks of sediment, those will always have an indicator on the surface composed of certus quartz and flowers."
-				""
-				"As for the extraction operation, a core drill shall be used to drill out skystone from the deposit below as opposed to regular mining operations."
-				""
-				"{image:kubejs:textures/images/thing.png width:160 height:100 align:1}"
-				"    &aCircles indicating a deposit below"
-			]
 			hide_dependency_lines: true
-			icon: "ae2:sky_stone_block"
+			icon: {
+				id: "gearbox:core_drill"
+			}
 			id: "0F59BB288184ECF5"
-			subtitle: "Contraption 12"
 			tasks: [
 				{
 					consume_items: false
 					id: "623EF09A5BA6164B"
-					item: "gearbox:core_drill"
+					item: { count: 1, id: "gearbox:core_drill" }
 					type: "item"
 				}
 				{
 					count: 128L
 					id: "4BAEDA7D7E5F2E7D"
-					item: { Count: 128, id: "gearbox:core_tube" }
+					item: { count: 1, id: "gearbox:core_tube" }
 					type: "item"
 				}
 				{
 					id: "38ABAE686606C105"
-					title: "automated"
 					type: "checkmark"
 				}
 			]
-			title: "Sky Stone Infinite"
 			x: -1.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: [
-				"Your factory may be thousands of blocks away from the nearest sky stone deposit."
-				""
-				"The only way to easily transfer items through huge distances is by train, which will need some amount of brass, sturdy sheets and iron."
-				""
-				"Complete &6Chapter 1B&r to produce the machinery needed for a transport network."
-			]
-			icon: "create:track"
+			icon: {
+				id: "create:track"
+			}
 			id: "6DD4379FE9AE1B6F"
 			rewards: [
 				{
 					auto: "disabled"
 					command: "/c ponder create:track_station"
-					icon: "create:track_station"
 					id: "166BD7C2C0610CD3"
 					team_reward: false
-					title: "Ponder Stations"
 					type: "command"
 				}
 				{
 					auto: "disabled"
 					command: "/c ponder create:track"
-					icon: "create:track"
 					id: "2DCEE1519D04F95E"
 					team_reward: false
-					title: "Ponder Tracks"
 					type: "command"
 				}
 			]
 			tasks: [{
 				id: "3288FFB5F1D9311B"
-				title: "aknowleged"
 				type: "checkmark"
 			}]
-			title: "Train Network"
 			x: -2.0d
 			y: -6.0d
 		}
 		{
 			dependencies: ["0F59BB288184ECF5"]
-			description: ["Skystone is hard, the first step is breaking it down into more manageable chunks with a &6Millstone"]
-			icon: "kubejs:impure_sky_chunks"
+			icon: {
+				id: "kubejs:impure_sky_chunks"
+			}
 			id: "10AB342600434E1F"
-			subtitle: "Contrapition 14-1"
 			tasks: [
 				{
 					consume_items: false
 					id: "3BFE2D25975EBF27"
-					item: "kubejs:impure_sky_chunks"
+					item: { count: 1, id: "kubejs:impure_sky_chunks" }
 					type: "item"
 				}
 				{
 					id: "78BFCCE400870B9F"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Applied Grindings"
 			x: -1.5d
 			y: -2.0d
 		}
@@ -406,24 +325,22 @@
 				"10AB342600434E1F"
 				"014C3F1F43569945"
 			]
-			description: ["Sediment buildup over millions of years requires profound cleansing of the rocks, start the process by using an ash solution in a &6Mechanical Mixer&r"]
-			icon: "kubejs:clean_sky_chunks"
+			icon: {
+				id: "kubejs:clean_sky_chunks"
+			}
 			id: "71F74B9556AEC85F"
-			subtitle: "Contraption 14-2"
 			tasks: [
 				{
 					consume_items: false
 					id: "30816348E83C2484"
-					item: "kubejs:clean_sky_chunks"
+					item: { count: 1, id: "kubejs:clean_sky_chunks" }
 					type: "item"
 				}
 				{
 					id: "022B5817DB551FAA"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Alien Rock Cleansing"
 			x: -1.0d
 			y: 0.5d
 		}
@@ -432,24 +349,22 @@
 				"71F74B9556AEC85F"
 				"367F49B4D4181432"
 			]
-			description: ["Cut into even smaller chunks and forward to more cleansing. You can use either a &6Deployer&r or &6Slicer&r"]
-			icon: "kubejs:cut_sky_chunks"
+			icon: {
+				id: "kubejs:cut_sky_chunks"
+			}
 			id: "54324AF50D307D62"
-			subtitle: "Contraption 14-3"
 			tasks: [
 				{
 					consume_items: false
 					id: "6A0C73C120656CED"
-					item: "kubejs:cut_sky_chunks"
+					item: { count: 1, id: "kubejs:cut_sky_chunks" }
 					type: "item"
 				}
 				{
 					id: "3F2FE363A6730390"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Chef's Cut"
 			x: -3.0d
 			y: 1.5d
 		}
@@ -458,93 +373,85 @@
 				"54324AF50D307D62"
 				"1093C4FC660FDECA"
 			]
-			description: ["The abrasive approach of diorite dust finally turns the skystone into lab purity grade skystone by using a &6Mechanical Mixer&r."]
-			icon: "kubejs:pure_sky_chunks"
+			icon: {
+				id: "kubejs:pure_sky_chunks"
+			}
 			id: "05995BA72CAA9BE8"
-			subtitle: "Contraption 14-4"
 			tasks: [
 				{
 					consume_items: false
 					id: "298BD151D91EB66F"
-					item: "kubejs:pure_sky_chunks"
+					item: { count: 1, id: "kubejs:pure_sky_chunks" }
 					type: "item"
 				}
 				{
 					id: "48DB6FC232C201D5"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Skystoningly Pure"
 			x: -2.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["61F47F24DE8AB1D4"]
-			description: ["Now spout some more..."]
-			icon: "kubejs:small_rose_crystal"
+			icon: {
+				id: "kubejs:small_rose_crystal"
+			}
 			id: "4309AFCC879D1385"
-			subtitle: "Contraption 17-3"
 			tasks: [
 				{
 					consume_items: false
 					id: "56E87576A2324CA7"
-					item: "kubejs:small_rose_crystal"
+					item: { count: 1, id: "kubejs:small_rose_crystal" }
 					type: "item"
 				}
 				{
 					id: "558A25C046E7228F"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Rose Expansion"
 			x: -0.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["5DEBDBB0F76A8E39"]
-			description: ["Firstly &6spout&r some water onto the crystal..."]
-			icon: "kubejs:tiny_rose_crystal"
+			icon: {
+				id: "kubejs:tiny_rose_crystal"
+			}
 			id: "61F47F24DE8AB1D4"
-			subtitle: "Contraption 17-2"
 			tasks: [
 				{
 					consume_items: false
 					id: "0D02205D1124CFC6"
-					item: "kubejs:tiny_rose_crystal"
+					item: { count: 1, id: "kubejs:tiny_rose_crystal" }
 					type: "item"
 				}
 				{
 					id: "12168AF666D98918"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Rose Growth"
 			x: -1.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["7E0FF9A2B11B63B8"]
-			description: ["Compact the desestabilized redstone using a &6Mechanical Press&r to create this tiny seed, that'll become a large red crystal"]
-			icon: "kubejs:rose_quartz_seed"
+			icon: {
+				id: "kubejs:rose_quartz_seed"
+			}
 			id: "5DEBDBB0F76A8E39"
-			subtitle: "Contraption 17-1"
 			tasks: [
 				{
 					consume_items: false
 					id: "75FDB26E47D98F31"
-					item: "kubejs:rose_quartz_seed"
+					item: { count: 1, id: "kubejs:rose_quartz_seed" }
 					type: "item"
 				}
 				{
 					id: "31DDDED7C3A18520"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Rose Seeding"
 			x: -0.5d
 			y: 6.0d
 		}
@@ -553,20 +460,19 @@
 				"3B3FDC19F77942BC"
 				"19FA7B25A798AB46"
 			]
-			description: ["Shocking! Discharging the crystal into the skystone makes redstone! How original."]
-			icon: "thermal:redstone_bucket"
+			icon: {
+				id: "hephaestus:molten_redstone_bucket"
+			}
 			id: "7E0FF9A2B11B63B8"
-			subtitle: "Contraption 16-3"
 			tasks: [
 				{
 					consume_items: false
 					id: "1272C6BAEA078F7F"
-					item: "thermal:redstone_bucket"
+					item: { count: 1, id: "hephaestus:molten_redstone_bucket" }
 					type: "item"
 				}
 				{
 					id: "68870CF284A89954"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -575,20 +481,19 @@
 		}
 		{
 			dependencies: ["4381D03BD83785B4"]
-			description: ["Dissolve the dust in water with a &6Mechanical Mixer&r for futher processing."]
-			icon: "tconstruct:molten_obsidian_bucket"
+			icon: {
+				id: "hephaestus:molten_obsidian_bucket"
+			}
 			id: "3B3FDC19F77942BC"
-			subtitle: "Contraption 16-1"
 			tasks: [
 				{
 					consume_items: false
 					id: "4DA78092B00301A6"
-					item: "tconstruct:molten_obsidian_bucket"
+					item: { count: 1, id: "hephaestus:molten_obsidian_bucket" }
 					type: "item"
 				}
 				{
 					id: "4A04DF0B104C0CAB"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -597,97 +502,85 @@
 		}
 		{
 			dependencies: ["3B3FDC19F77942BC"]
-			description: ["With a &6Charger&r cycle and a dynamo a crystal can be used in the next transmutation for an undefined amount of time."]
 			hide_dependency_lines: true
-			icon: "ae2:charged_certus_quartz_crystal"
+			icon: {
+				id: "ae2:charged_certus_quartz_crystal"
+			}
 			id: "19FA7B25A798AB46"
-			subtitle: "Contraption 16-2"
 			tasks: [
 				{
 					consume_items: false
 					id: "1843815C6CF81AF0"
-					item: "ae2:charged_certus_quartz_crystal"
+					item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
 					type: "item"
 				}
 				{
 					id: "3685DEAE7018900F"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Re-Charger"
 			x: -3.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["05995BA72CAA9BE8"]
-			description: ["At last grind it again in a &6Millstone&r to obtain the finest, the purest and most unstable sample yet, it yearns for reaction."]
-			icon: "ae2:sky_dust"
+			icon: {
+				id: "ae2:sky_dust"
+			}
 			id: "4381D03BD83785B4"
-			subtitle: "Contraption 14-5"
 			tasks: [
 				{
 					consume_items: false
 					id: "379586EC34A234A0"
-					item: "ae2:sky_dust"
+					item: { count: 1, id: "ae2:sky_dust" }
 					type: "item"
 				}
 				{
 					id: "7E670A813CC2C6DD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Applied Grindings 2"
 			x: -1.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["71F74B9556AEC85F"]
-			description: ["Dump the waste water by using the &6Hose Pulley&r on any convenient location, such as the sea, a dungeon, or even a friend's house!"]
-			icon: "kubejs:dirt_water_bucket"
+			icon: {
+				id: "kubejs:dirt_water_bucket"
+			}
 			id: "371B1357CC5112BB"
 			tasks: [
 				{
 					consume_items: false
 					id: "22B2536F2F45606D"
-					item: "kubejs:dirt_water_bucket"
+					item: { count: 1, id: "kubejs:dirt_water_bucket" }
 					type: "item"
 				}
 				{
 					id: "6BA9DC8828FB6355"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Useless Piece of Garbage"
 			x: -3.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["71F74B9556AEC85F"]
-			description: [
-				"This incredible new invention prevents you from using deployers in the kitchen, this mechanical marvel can cut anything a deployer can *."
-				""
-				"* &oWarranty expires if rotated above 30 RPM"
-			]
 			hide_dependency_lines: true
-			icon: "sliceanddice:slicer"
+			icon: {
+				id: "sliceanddice:slicer"
+			}
 			id: "367F49B4D4181432"
 			rewards: [{
 				command: "/c ponder sliceanddice:slicer"
-				icon: "sliceanddice:slicer"
 				id: "7026010719CEE500"
 				team_reward: false
-				title: "Ponder Slicer"
 				type: "command"
 			}]
 			tasks: [{
 				id: "5F4A4B669C1A115D"
-				title: "Aknowleged"
 				type: "checkmark"
 			}]
-			title: "Slicin' it"
 			x: -4.5d
 			y: 1.5d
 		}
@@ -696,153 +589,129 @@
 				"7C47F1567965A5DE"
 				"2AE2C1F34DA2FA35"
 			]
-			description: ["Do &lNOT&r mix cleaning products."]
-			icon: "kubejs:ash_water_bucket"
+			icon: {
+				id: "kubejs:ash_water_bucket"
+			}
 			id: "014C3F1F43569945"
-			subtitle: "Contraption 13-5"
 			tasks: [
 				{
 					consume_items: false
 					id: "1A88FC6B322E31A3"
-					item: "kubejs:ash_water_bucket"
+					item: { count: 1, id: "kubejs:ash_water_bucket" }
 					type: "item"
 				}
 				{
 					id: "1D9E1A9EB47E1D7A"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Ultimate Cleaning Potion"
 			x: 1.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["57D690457B087CAB"]
-			description: ["Grind down the diorite into a fine powder using a &6Millstone&r."]
 			hide_dependency_lines: false
-			icon: "kubejs:diorite_dust"
+			icon: {
+				id: "kubejs:diorite_dust"
+			}
 			id: "1093C4FC660FDECA"
-			subtitle: "Contraption 15-2"
 			tasks: [
 				{
 					consume_items: false
 					id: "243E2976C5500756"
-					item: "kubejs:diorite_dust"
+					item: { count: 1, id: "kubejs:diorite_dust" }
 					type: "item"
 				}
 				{
 					id: "6B80756AABDD37BC"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Igneous Mineral Extraction"
 			x: -0.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["098F484B294E2A1C"]
-			description: ["Burn the charcoal in a &6Mechanical Oven&r, all that's left are ashes, so wake up Mr. Freeman, wake up and smell the ashes."]
-			icon: "supplementaries:ash"
+			icon: {
+				id: "supplementaries:ash"
+			}
 			id: "7C47F1567965A5DE"
-			subtitle: "Contraption 13-3"
 			tasks: [
 				{
 					consume_items: false
 					id: "143B29DF114B9A97"
-					item: "supplementaries:ash"
+					item: { count: 1, id: "supplementaries:ash" }
 					type: "item"
 				}
 				{
 					id: "577CEE16D64E8F11"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Automatic Bonfiring"
 			x: 1.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: ["Tap some water with a &6Mechanical Pump&r, for cleaning of cou(a)rse"]
 			hide_dependency_lines: true
-			icon: "minecraft:water_bucket"
+			icon: {
+				id: "minecraft:water_bucket"
+			}
 			id: "2AE2C1F34DA2FA35"
-			subtitle: "Contraption 13-4"
 			tasks: [
 				{
 					consume_items: false
 					id: "55FFD4B34A97DAD6"
-					item: "minecraft:water_bucket"
-					match_nbt: false
+					item: { count: 1, id: "minecraft:water_bucket" }
 					type: "item"
 				}
 				{
 					id: "24A052954CC4304E"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Water Source"
 			x: 2.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: [
-				"Bring over some of the wood from the last chapter to this production line."
-				""
-				"Or alternatively build a new farm if that is more convenient."
-			]
 			hide_dependency_lines: true
-			icon: "minecraft:spruce_log"
+			icon: {
+				id: "minecraft:spruce_log"
+			}
 			id: "098F484B294E2A1C"
-			subtitle: "Contraption 13-1"
 			tasks: [
 				{
 					id: "79744DCCB52AA7F5"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "minecraft:logs"
-						}
-					}
-					title: "Any #minecraft:logs"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "3555FD6EA8F8DCC5"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Automatic Reforest"
 			x: 2.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: ["Diorite is composed of many sharp crystals useful for cleansing your rocks, automate it using another Mechanical Extruder."]
 			hide_dependency_lines: true
-			icon: "minecraft:diorite"
+			icon: {
+				id: "minecraft:diorite"
+			}
 			id: "57D690457B087CAB"
-			subtitle: "Contraption 15-1"
 			tasks: [
 				{
 					id: "635C02FBC8043A75"
-					item: "minecraft:diorite"
+					item: { count: 1, id: "minecraft:diorite" }
 					type: "item"
 				}
 				{
 					id: "4F2B2E6DF8CAE794"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Last Family Member"
 			x: 1.0d
 			y: 2.0d
 		}
@@ -851,19 +720,18 @@
 				"7A4CA5CF1CEFE8CA"
 				"73E7812C04BE5CFF"
 			]
-			description: ["Produce the yellow variant of the tube by &6Spouting&r some gold in it."]
-			icon: "kubejs:golden_tube"
+			icon: {
+				id: "kubejs:golden_tube"
+			}
 			id: "6B5785E94F8F0EE1"
-			subtitle: "Contraption 19-4"
 			tasks: [
 				{
 					id: "75CD14717E48EE4D"
-					item: "kubejs:golden_tube"
+					item: { count: 1, id: "kubejs:golden_tube" }
 					type: "item"
 				}
 				{
 					id: "4A1D7B266C967C51"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -873,21 +741,20 @@
 		{
 			dependencies: [
 				"16E0349C1C9B14F1"
-				"2167272204B6627B"
+				"53735DC4231AB566"
 			]
-			description: ["&6Spout&r molten iron over a block of glass to produce a casing for the &otubes&r."]
-			icon: "kubejs:empty_tube"
+			icon: {
+				id: "kubejs:empty_tube"
+			}
 			id: "7A4CA5CF1CEFE8CA"
-			subtitle: "Contraption 19-2"
 			tasks: [
 				{
 					id: "28AF30FA008401E5"
-					item: "kubejs:empty_tube"
+					item: { count: 1, id: "kubejs:empty_tube" }
 					type: "item"
 				}
 				{
 					id: "5C2000D1678B4896"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -896,71 +763,64 @@
 		}
 		{
 			dependencies: ["3549968EE4EE3459"]
-			description: ["Smelt the sand into glass using an &6Encased Fan&r or &6Furnace&r."]
-			icon: "minecraft:glass"
+			icon: {
+				id: "minecraft:glass"
+			}
 			id: "16E0349C1C9B14F1"
-			subtitle: "Contraption 19-1"
 			tasks: [
 				{
 					id: "3CA754AF8DACE615"
-					item: "minecraft:glass"
+					item: { count: 1, id: "minecraft:glass" }
 					type: "item"
 				}
 				{
 					id: "287ED3FA986796B9"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Vitrified"
 			x: 2.0d
 			y: 7.5d
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: ["You have already automated red sand in the last chapter, unite both lines and get rid of two problems in a single blow."]
 			hide_dependency_lines: true
-			icon: "minecraft:red_sand"
+			icon: {
+				id: "minecraft:sand"
+			}
 			id: "3549968EE4EE3459"
 			tasks: [
 				{
-					icon: "minecraft:red_sand"
 					id: "1B95F129E9BF84EF"
-					item: "minecraft:sand"
+					item: { count: 1, id: "minecraft:sand" }
 					type: "item"
 				}
 				{
 					id: "5E9C04BC5A8DB459"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Sand Distribution"
 			x: 3.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["3549968EE4EE3459"]
-			description: ["Also wash red sand with an &6Encased Fan&r to filter the gold pellets within, soon after melt them."]
-			icon: "minecraft:gold_nugget"
+			icon: {
+				id: "minecraft:gold_nugget"
+			}
 			id: "73E7812C04BE5CFF"
-			subtitle: "Contraption 20"
 			tasks: [
 				{
 					id: "5FDBE08E0DFEE803"
-					item: "minecraft:gold_nugget"
+					item: { count: 1, id: "minecraft:gold_nugget" }
 					type: "item"
 				}
 				{
 					id: "607A284FA5833DA9"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Gold Rush"
 			x: 3.0d
 			y: 9.5d
 		}
 	]
-	title: "&f2&r Overengineered Cookie Cutter"
 }

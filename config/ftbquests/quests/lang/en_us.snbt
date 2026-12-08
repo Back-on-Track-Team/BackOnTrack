@@ -1,0 +1,1779 @@
+{
+	chapter.03AB763E827ABEDB.title: "&f4b&r Semiconductor Hammering"
+	chapter.05C7C7CD29EBFAB9.title: "&f2b&r Logistics Boost"
+	chapter.06E28ED1CDF5590E.title: "&f4a&r Thermodynamic Expansion"
+	chapter.08DF8E49DAFD4F9D.title: "&a Shipments"
+	chapter.1634333847CCE52A.title: "&a Engineer's Magazine"
+	chapter.1F9517DCFB1DB297.title: " Progression"
+	chapter.1FC13C28BB661DF6.title: "&f3a&r Sacchariferous Industry"
+	chapter.2DCD66B83A8CE709.title: "&f3&r Astounding Explosions"
+	chapter.2EE5FBD9BD7C0265.title: "Welcome"
+	chapter.2FDA7DFC0C684E58.title: "&f4&r Power Processing"
+	chapter.35F794DA429832B5.title: "&f1a&r Sap Gaming"
+	chapter.3CEC7BECE6B40994.title: "&f2&r Overengineered Cookie Cutter"
+	chapter.44F68408CAD025B8.title: "&a Gadget Shop"
+	chapter.45AEDCD3B795E95A.title: "&f1&r Mechanic Assimilation"
+	chapter.738F783F64B6138D.title: "&f5&r Optic Synthesis"
+	chapter.74115F735EEC5F67.title: "&f3b&r Tunnel Quantification"
+	chapter.746A5B7EB6A97E43.title: "&f1b&r Sturdy Production"
+	chapter.7BB5C5AB2C3F7E87.title: "&f2a&r Hell Processing"
+	chapter.7DAAA44A9D7C457A.title: "&a Ores and You"
+	chapter_group.6F42926B3F0C534A.title: "Factory Guide"
+	image.05A1F9B67A36B157.title: "Work Ahead!\\nMay include unfinished questing soon to be done."
+	image.0624199D23E07217.title: "Building"
+	image.0EFBE4E98E466F84.title: "chapter 4"
+	image.18116C968F7B0999.title: "Resources & Ingots"
+	image.1AA135C95924D4EB.title: "Random Things"
+	image.1D3F945C7D4758D1.title: "High Voltage"
+	image.1DE990FF76C7DB2B.title: "Relics"
+	image.2523424D0BFD6DDA.title: "Rocks & Stone"
+	image.29FA68DA075FA640.title: "Loot+"
+	image.30F4EA14200F13B1.title: "Wood"
+	image.36E83725A9F941BD.title: "Work Ahead!\\nMay include unfinished questing soon to be done."
+	image.3DD80CC615ED78A2.title: "Extra Kits"
+	image.401EB24E49BA4BC0.title: "Gardening 2"
+	image.44331FB787A675D6.title: "Resources"
+	image.4B4DF759BAF22DA0.title: "Potential Harm"
+	image.4F434CED6C2D0761.title: "Early Helpers"
+	image.57EE8C15AC98860B.title: "To Be Changed!\\nThe Semiconductor is soon to come."
+	image.643C5C1B8BB1D4A1.title: "Resources & Utilites"
+	image.68CA04C51C3EAB5D.title: "Diverse Materials"
+	image.70D2FE072ED2EBE1.title: "Building+"
+	image.710DDA129B77B3C1.title: "Funky Kits"
+	image.75CCFA45DFAB9E4C.title: "chapter 4"
+	image.77BF1ABADB5289B5.title: "More Loot"
+	image.7A44830BFE200C6C.title: "Gardening"
+	image.7B5C053274E03D23.title: "Factory Investments"
+	image.7EAB480E04566DF2.title: "chapter 4"
+	quest.0048C37666C22096.quest_desc: [
+		"Mercaptan oxidation (Merox) is a process used to remove mercaptans from kerosene and lighter fractions."
+		""
+		"Both hydrodesulfurization and merox are required to meet RP-1 fuel standards."
+	]
+	quest.0048C37666C22096.title: "Merox Treatment"
+	quest.00512C8698D4A983.quest_desc: ["It's... salmon, and also quick, for when the hunger rings the doorbell."]
+	quest.00512C8698D4A983.quest_subtitle: "16 Silver"
+	quest.00512C8698D4A983.title: "Quick Salmon"
+	quest.00AFE9C5F09ED741.quest_subtitle: "2 Silver"
+	quest.00AFE9C5F09ED741.title: "16x Scaffolding"
+	quest.00BB879BB5C81BEA.quest_desc: ["Buy this relic to minimise the Tool Maintenance in the assembly of &6Precision Mechanisms&r."]
+	quest.00BB879BB5C81BEA.quest_subtitle: "5 Gold"
+	quest.00BB879BB5C81BEA.title: "Cookie Cutter"
+	quest.00E3C26B33FD7C6C.quest_desc: ["Hydrocracked gasoline combined with desulfurized heavy naphta results in a raw form of gasoline."]
+	quest.00E3C26B33FD7C6C.title: "Untreated Gasoline"
+	quest.014C3F1F43569945.quest_desc: ["Do &lNOT&r mix cleaning products."]
+	quest.014C3F1F43569945.quest_subtitle: "Contraption 13-5"
+	quest.014C3F1F43569945.title: "Ultimate Cleaning Potion"
+	quest.015B5B986DF08EAC.quest_desc: ["Craft a few &6Sappers&r and place them near the trees, then power them using cogwheels."]
+	quest.015B5B986DF08EAC.quest_subtitle: "Contraption 8-2"
+	quest.015B5B986DF08EAC.title: "Sap Gaming"
+	quest.018B000ACB9A5840.quest_subtitle: "8 Silver"
+	quest.018B000ACB9A5840.title: "4x Ink Sac"
+	quest.0199FF6088F9DE83.title: "Complete Chapter 4b"
+	quest.01FC95C429870317.quest_subtitle: "16 Silver"
+	quest.01FC95C429870317.title: "8x Steel"
+	quest.02723E5F073AB1F0.quest_desc: ["This is where things start to get messy. Take all the organic material you just processed and soak it until it turns into a wet paste."]
+	quest.03DE2AC9CC7AA987.quest_subtitle: "8 Silver"
+	quest.03DE2AC9CC7AA987.title: "16x Crimson Stem"
+	quest.03FAC9A5972F0F3B.quest_desc: ["To get this, you’ll need to crush some netherrack — you should already know where to find it."]
+	quest.043E8CE4F784E8F0.quest_desc: [
+		"Obtaining obsidian is an essential part of the factory, however you won't need a constant supply of it as the process is very forgiving."
+		""
+		"However it may be a good idea to use some automated lava from the nether to create some."
+	]
+	quest.043E8CE4F784E8F0.quest_subtitle: "Contraption 9-1"
+	quest.043E8CE4F784E8F0.title: "Igneously Vitreous"
+	quest.0482FA16E53A158E.title: "Inductive Machinery"
+	quest.04F0D6CBA8F3ED63.quest_subtitle: "3 Silver"
+	quest.04F0D6CBA8F3ED63.title: "16x Diorite"
+	quest.05092C227E729611.quest_subtitle: "16 Silver"
+	quest.05092C227E729611.title: "Extra Machinery"
+	quest.05995BA72CAA9BE8.quest_desc: ["The abrasive approach of diorite dust finally turns the skystone into lab purity grade skystone by using a &6Mechanical Mixer&r."]
+	quest.05995BA72CAA9BE8.quest_subtitle: "Contraption 14-4"
+	quest.05995BA72CAA9BE8.title: "Skystoningly Pure"
+	quest.06B05A1145B62AE7.quest_subtitle: "3 Silver"
+	quest.06B05A1145B62AE7.title: "16x Granite"
+	quest.06B061C0EE94BC90.quest_desc: ["Done! The crystal is finally &oredy&r to go."]
+	quest.06B061C0EE94BC90.quest_subtitle: "Contraption 17-4"
+	quest.06B061C0EE94BC90.title: "Grown and Redy"
+	quest.070EDAC9772994A6.quest_desc: [
+		"It's not really required to be automated, but it all depends on how many signals, trains and stations your railway will need."
+		""
+		"It may be a good idea to tap the mantle later... and use the trains to bring onto the overworld!"
+	]
+	quest.070EDAC9772994A6.title: "A Bit of Lava"
+	quest.072F6BA76ABDAC10.quest_desc: [
+		"In this chapter, you’ll need to dive headfirst into nature."
+		""
+		"You’ll require many plants and specific liquids that are hard to obtain."
+		""
+		"You’ll also have to venture deep into the world in search of valuable ores."
+	]
+	quest.072F6BA76ABDAC10.title: "Early Logistics Boost"
+	quest.076594A762B3FC88.quest_desc: ["The recipe uses some crunchy crystals you produce already in chapter 2."]
+	quest.076594A762B3FC88.title: "Crunchy Crystals"
+	quest.07E50BF01054A38D.quest_desc: ["Volatile gas is the top fraction of the flash distillation, it comprises various volatile gases that can be further separated."]
+	quest.07E50BF01054A38D.title: "Volatile Gas"
+	quest.080620BF0068805A.quest_desc: ["Buy this legendary relic to add an extra ability slot to your tools and armour"]
+	quest.080620BF0068805A.quest_subtitle: "7 Gold + Anvil"
+	quest.080620BF0068805A.title: "Endless Abilities"
+	quest.085F65B18F65DCCE.title: "1x Ingot"
+	quest.08C16E14AEE5DB20.quest_desc: ["This capacitor can hold a ton of energy, truly a lot, but there's a catch: use it wrongly and it explodes."]
+	quest.08C16E14AEE5DB20.quest_subtitle: "Contraption 60-1"
+	quest.08C16E14AEE5DB20.title: "Boomer Capacitor"
+	quest.09356B3BEF298E06.quest_desc: ["Seeking to go beyond what was possible, we have reached something above..."]
+	quest.09356B3BEF298E06.title: "New Horizons"
+	quest.098744BFA66730E4.quest_desc: ["Crushing crushed beans again yields (cocoa) butter."]
+	quest.098744BFA66730E4.quest_subtitle: "Contraption 30-3"
+	quest.098F484B294E2A1C.quest_desc: [
+		"Bring over some of the wood from the last chapter to this production line."
+		""
+		"Or alternatively build a new farm if that is more convenient."
+	]
+	quest.098F484B294E2A1C.quest_subtitle: "Contraption 13-1"
+	quest.098F484B294E2A1C.title: "Automatic Reforest"
+	quest.09F11E9897E31607.title: "Oxidize"
+	quest.0A09DBE6DF52E9BE.quest_subtitle: "9 Silver"
+	quest.0A09DBE6DF52E9BE.title: "4x Glowshroom"
+	quest.0AFE8C5B1E2BE9E4.quest_desc: ["Cast the newly created material for proper use in machinery."]
+	quest.0B2683CCC179B93F.quest_desc: ["Just like Chapter 1A, this can only be automated with the more advanced precision technology, but for now manually crafting it should be more than enough for your transportation needs."]
+	quest.0B2683CCC179B93F.title: "Sturdy Reinforcement"
+	quest.0B9EB9F3A8FDEF23.quest_desc: ["Ash? You may ask, however, just assume this works."]
+	quest.0B9EB9F3A8FDEF23.title: "Alkali"
+	quest.0BAA1B60B372E283.quest_desc: ["Explosive machinery not only opens up new warfare technology, but very powerful whole new industry sectors, buckle up, next stop: &lThe Moon&r"]
+	quest.0BAA1B60B372E283.quest_subtitle: "Milestone"
+	quest.0BAA1B60B372E283.title: "Explosive Machinery"
+	quest.0C02D0487FF69610.quest_desc: ["Mix both gases into lpg."]
+	quest.0C02D0487FF69610.title: "LPG mixer"
+	quest.0CB079981692455E.quest_subtitle: "32 Silver"
+	quest.0CB079981692455E.title: "16x Scorched Stone"
+	quest.0CFE8B23F35DEA3D.quest_desc: [
+		"The quest for oil starts in searching of biomes where oil is abundant, these are: &6Desert&r, &6Swamp&r and &6Ocean&r."
+		""
+		"To start pumping petroleum out of the ground you must first place your pumpjack, which is explained in it's ponder scene."
+	]
+	quest.0CFE8B23F35DEA3D.title: "Pumpjacking"
+	quest.0D53DFB84F3D956C.quest_desc: ["Oil residue is the bottom fraction out of the atmospheric distillation. Residue does not mean it's waste! It still contains useful heavy hydrocarbons."]
+	quest.0D91C9ED4A2FF848.quest_desc: ["Use electrolysis of water to bootstrap the hydrodesulfurization machinery and furthermore realize cracking of heavy compounds."]
+	quest.0D91C9ED4A2FF848.title: "Hydrogenerator"
+	quest.0D99B23EB6DA6342.quest_subtitle: "1 Gold"
+	quest.0D99B23EB6DA6342.title: "1x Diamond"
+	quest.0E143ADB2D2F8A87.quest_desc: ["Mix sand and water to create brine, a salt rich water."]
+	quest.0E143ADB2D2F8A87.title: "Brineing"
+	quest.0E46C1FCE5AEB1DF.quest_desc: [
+		"Known in the business as the 'Iron Generator', you will now be creating metal from Cobblestone."
+		""
+		"Start with a few &6Mechanical Extruders&r that will provide the necessary cobblestone."
+	]
+	quest.0E46C1FCE5AEB1DF.quest_subtitle: "Contraption 18-1"
+	quest.0E46C1FCE5AEB1DF.title: "Iron for Days"
+	quest.0E98B4D2BBF55308.quest_desc: [
+		"Now with the basics fully automated we can jump ahead into more advanced factories, as the machinery is not a hassle to be made anymore"
+		""
+		"You can also hop on both secondary chapters for extra equipment for the next main chapter"
+	]
+	quest.0E98B4D2BBF55308.quest_subtitle: "Milestone"
+	quest.0E98B4D2BBF55308.title: "Rotation Machinery"
+	quest.0EB3BFB1D2D6D8CC.quest_desc: ["Cast the cast iron without a cast into a casted iron ring."]
+	quest.0EB3BFB1D2D6D8CC.quest_subtitle: "Contraption 49-2"
+	quest.0EB3BFB1D2D6D8CC.title: "Dark Ringing"
+	quest.0F0E47D59BFEB77C.quest_desc: ["This piece of bri... Capacitor can securely hold a bit of energy in it, useful in many cases."]
+	quest.0F0E47D59BFEB77C.quest_subtitle: "Contraption 59-1"
+	quest.0F0E47D59BFEB77C.title: "Brickapacitor"
+	quest.0F1B8FCEE040517A.quest_desc: ["Combine the materials in a mixer, but now there is a requirement of a &6Blaze Burner&r, there are multiple ways to tackle this problem, use either solid fuel and a deployer or a mechanical arm you now have, or use liquid fuel such as lava from this very same chapter."]
+	quest.0F2082A1517A8AF7.quest_subtitle: "3 Silver"
+	quest.0F2082A1517A8AF7.title: "8x Kelp"
+	quest.0F395B5393BB198F.quest_subtitle: "Contraption 51-6"
+	quest.0F395B5393BB198F.title: "Bricked Clay"
+	quest.0F59BB288184ECF5.quest_desc: [
+		"The meteor compound known as skystone possesses many strange but useful properties, one of which allows it to create redstone in an industrial scale, which will be required for our next pursuit: the &l&celectron tubes&r"
+		""
+		"To acquire said compound by fully automated means, we must first find ancient deposits where the largest meteors have been long ago buried under hundreds of blocks of sediment, those will always have an indicator on the surface composed of certus quartz and flowers."
+		""
+		"As for the extraction operation, a core drill shall be used to drill out skystone from the deposit below as opposed to regular mining operations."
+		""
+		"{image:kubejs:textures/images/thing.png width:160 height:100 align:1}"
+		"    &aCircles indicating a deposit below"
+	]
+	quest.0F59BB288184ECF5.quest_subtitle: "Contraption 12"
+	quest.0F59BB288184ECF5.title: "Sky Stone Infinite"
+	quest.0F79FC684268C640.quest_desc: ["These fit perfectly on any garden, 5 coins is profit cause you would probably throw them off, ain't you?"]
+	quest.0F79FC684268C640.quest_subtitle: "5 Silver"
+	quest.0F79FC684268C640.title: "Cute Gardening"
+	quest.0F9010F488CF3B40.quest_desc: [
+		"&lSecondary Chapters&r are &omostly optional&r regarding their automation, but items automated in these may be required for building main line factories."
+		""
+		"In practice they are small chapters, breaks between major chapters. You can automate them a few moments."
+	]
+	quest.0F9010F488CF3B40.title: "Secondary Chapters"
+	quest.0FC49FBEB4B08CBD.quest_desc: ["Blowing hot air on obsidian makes it cry this purple juice, interesting..."]
+	quest.0FC49FBEB4B08CBD.quest_subtitle: "Contraption 9-2"
+	quest.0FC49FBEB4B08CBD.title: "Crying Glass"
+	quest.0FE736B821F10C12.quest_desc: ["The atmospheric distillation column is the second and most complex of the columns, in here, distillation happens close to atmospheric pressure, hence the name."]
+	quest.0FE736B821F10C12.title: "Atmospheric Distillation"
+	quest.10690D8E8963D4CB.quest_desc: ["Cooking is a delicated method involving multiple steps of chemical reactions, such as baking."]
+	quest.10690D8E8963D4CB.quest_subtitle: "Contraption 27-3"
+	quest.10690D8E8963D4CB.title: "Baking Bread"
+	quest.106C6DFDCB97327C.quest_desc: [
+		"As the name implies, &6&oandesite alloy&r requires &7&oandesite&r."
+		""
+		"A factory cannot be manually fed forever, to automate andesite production, use a &6Mechanical Extruder&r."
+	]
+	quest.106C6DFDCB97327C.quest_subtitle: "Contraption 2-1"
+	quest.106C6DFDCB97327C.title: "Stone Replicator"
+	quest.106CC397E5472B46.quest_desc: ["Mix milk, beans and sugar to Create regular old chocolate."]
+	quest.106CC397E5472B46.quest_subtitle: "Contraption 31-2"
+	quest.106CC397E5472B46.title: "Just Chocolate"
+	quest.1093C4FC660FDECA.quest_desc: ["Grind down the diorite into a fine powder using a &6Millstone&r."]
+	quest.1093C4FC660FDECA.quest_subtitle: "Contraption 15-2"
+	quest.1093C4FC660FDECA.title: "Igneous Mineral Extraction"
+	quest.10AB342600434E1F.quest_desc: ["Skystone is hard, the first step is breaking it down into more manageable chunks with a &6Millstone"]
+	quest.10AB342600434E1F.quest_subtitle: "Contrapition 14-1"
+	quest.10AB342600434E1F.title: "Applied Grindings"
+	quest.10E031AA55ED0E94.quest_desc: ["Sell all manner of &6Monster Loot&f with the Hunting permit."]
+	quest.10E031AA55ED0E94.title: "Hunter"
+	quest.112C5FCAA13E5A1A.quest_desc: ["Sell &6Wood Logs&f with the Carpentry permit."]
+	quest.112C5FCAA13E5A1A.title: "Carpenter"
+	quest.1139F2E4E6FCFE29.quest_desc: ["The Cobblestone first needs to be milled down into Gravel with a &6Millstone&r."]
+	quest.1139F2E4E6FCFE29.quest_subtitle: "Contraption 18-2"
+	quest.1139F2E4E6FCFE29.title: "De-Chunkify"
+	quest.1168310C625955D7.quest_subtitle: "16 Silver"
+	quest.1168310C625955D7.title: "1x Cobweb"
+	quest.12D1821505ACEEF7.quest_desc: ["Sell &6Prepared Food&f with the Cooking permit."]
+	quest.12D1821505ACEEF7.title: "Chef"
+	quest.1319C5AADC62CCB2.title: "Dust Ore"
+	quest.13ED3262A599EAE2.quest_subtitle: "8 Silver"
+	quest.13ED3262A599EAE2.title: "32x Straw"
+	quest.141CF17F211E6268.quest_desc: [
+		"Sugary explosives is the future of food, crunch random materials into the best food of the game!"
+		""
+		"After hitting the Checkmark above, optional quests will appear in the side bar."
+	]
+	quest.141CF17F211E6268.quest_subtitle: "Secondary 3A"
+	quest.141CF17F211E6268.title: "Sacchariferous Industry"
+	quest.1468DA27F29539CF.quest_desc: ["Light Gas Oil is the second fraction out of atmospheric distillation, it can be processed into fuel oil, naphta or a compound for the gasoline mixture."]
+	quest.14843083BF6847B2.quest_subtitle: "3 Silver"
+	quest.14843083BF6847B2.title: "16x Andesite"
+	quest.15252FE3C58A3343.quest_desc: ["This device generates electromagnetic fields, can be used in motors, alternators, cool gadgets, and weird electric circuits."]
+	quest.15252FE3C58A3343.quest_subtitle: "Contraption 61-1"
+	quest.15252FE3C58A3343.title: "Magnelectric Device"
+	quest.15701F4DD84914A5.quest_subtitle: "4 Silver"
+	quest.15701F4DD84914A5.title: "16x Sand"
+	quest.15B352A338EF21AB.quest_desc: ["Mystery inbounds the rose quartz, the almost mythical origin of redstone grants it unusual use as a powerful catalyst for cracking hydrocarbons."]
+	quest.15B352A338EF21AB.title: "Powerful Catalyst"
+	quest.15D8D756C0B3042B.quest_desc: ["For the time being, oxygen is just a byproduct, it will be useful once you become spacefaring."]
+	quest.15D8D756C0B3042B.title: "Oxygen"
+	quest.163B32EBED164431.quest_subtitle: "5 Silver"
+	quest.163B32EBED164431.title: "4x String"
+	quest.16E0349C1C9B14F1.quest_desc: ["Smelt the sand into glass using an &6Encased Fan&r or &6Furnace&r."]
+	quest.16E0349C1C9B14F1.quest_subtitle: "Contraption 19-1"
+	quest.16E0349C1C9B14F1.title: "Vitrified"
+	quest.171B8663C68FA3A5.quest_desc: ["Cut the enderium into a gear, for further machination."]
+	quest.171B8663C68FA3A5.quest_subtitle: "Contraption 47-5"
+	quest.174E3A810535CAAC.quest_desc: [
+		"Not part of the Mechanism Chain, yet very important for creating relevant machines."
+		""
+		"Using Melters, Fluid Pipes and a Mechanical Mixer, you can create a couple of different metal alloys. Brass is one of them."
+		""
+		"Pumping the Molten Alloy into a Casting Table or Basin will Solidify it into usable Ingots."
+		""
+		"For less hassles with manual effort, it is recommended to set up Ingot-to-Ingot semi-automation for creating Alloys using the setup above."
+	]
+	quest.174E3A810535CAAC.quest_subtitle: "Contraption 10"
+	quest.174E3A810535CAAC.title: "The Alloy Mixer"
+	quest.177DFD1C358441BD.quest_desc: ["Redirect some iron from chapter 2 for steel alloying."]
+	quest.177DFD1C358441BD.quest_subtitle: "Contraption 18-4"
+	quest.177DFD1C358441BD.title: "Get Melted Again"
+	quest.178C579B028CD7BC.quest_subtitle: "8 Silver"
+	quest.178C579B028CD7BC.title: "4x Bone"
+	quest.17DDE3C9D26B4F35.quest_desc: ["Redirect a gravel line for this production line."]
+	quest.17F72BBAC47B3731.quest_desc: ["The usual cobblestone generator should suffice."]
+	quest.17F72BBAC47B3731.quest_subtitle: "Contraption 48-2"
+	quest.1800781724560123.quest_desc: ["Quantum Machinery allows for new ways of long range transdimensional transport of items and fluids, however without the same coolness factor of trains..."]
+	quest.181C011F97355031.quest_desc: ["Hydrotreated gas oil shall be primarily used in &6Alkylation&r, a process which transforms iso-butane and other hydrocarbons into a key component of high quality gasoline."]
+	quest.181C011F97355031.title: "Alkylation"
+	quest.18390BC53E1670A4.quest_subtitle: "32 Silver"
+	quest.18390BC53E1670A4.title: "8x Nickel Ingot"
+	quest.1863497D889F2DFF.quest_desc: ["Middle fraction out of vacuum distillation, heavier counterpart of gas oil."]
+	quest.186B8DF57B64DE26.quest_desc: [
+		"Hydrotreating unlike hydrodesulfurization does not allow recovery of the spent hydrogen."
+		""
+		"This gas oil can be processed into either alkylate for gasoline mixing or fuel oil + heavy naphta."
+		""
+		"&6Tip: process alkylate with priority, if gasoline mixing becomes full, process fuel oil + naphta.&r"
+	]
+	quest.186B8DF57B64DE26.title: "Hydrotreating"
+	quest.18B63EFABE160051.title: "Irradiate"
+	quest.191305FFD7E6A12D.quest_desc: ["Beans are simple to automate, you may use a vertical harvester instead of regular horizontal ones."]
+	quest.191305FFD7E6A12D.quest_subtitle: "Contraption 30-1"
+	quest.191B5330E44E3DFA.quest_subtitle: "48 Silver"
+	quest.191B5330E44E3DFA.title: "8x Brass Ingot"
+	quest.19715EBCBBA1B4AD.quest_desc: ["Bringing together the Tubes and Rotation Mechanisms using a row of &6Deployers&r and a &6Mechanizing Press&r concludes your second Assembly Line."]
+	quest.19715EBCBBA1B4AD.quest_subtitle: "Contraption 21"
+	quest.19715EBCBBA1B4AD.title: "Keep on Deploying"
+	quest.197F7868DAF44740.quest_desc: ["The end, in a bucket."]
+	quest.197F7868DAF44740.quest_subtitle: "Contraption 48-3"
+	quest.197F7868DAF44740.title: "Liquid Ending"
+	quest.19921941321965A4.quest_desc: [
+		"Cut even further for &6planks&r..."
+		""
+		"This time you will need to split for 3 different paths."
+	]
+	quest.19921941321965A4.quest_subtitle: "Contraption 4-2"
+	quest.19921941321965A4.title: "Plank Cutter"
+	quest.19951A07520C3E63.quest_desc: ["Usual grind, you can't mistake this"]
+	quest.19951A07520C3E63.quest_subtitle: "Contraption 51-2"
+	quest.19951A07520C3E63.title: "Grave Unmistake"
+	quest.19B36C589AFFBA16.quest_desc: ["Finally, deploy the infernal bricks onto precision mechanisms, and then spout lava over it."]
+	quest.19B36C589AFFBA16.quest_subtitle: "Contraption 24"
+	quest.19B36C589AFFBA16.title: "Heated Treatment"
+	quest.19EDEB366A012C7E.quest_subtitle: "16 Silver"
+	quest.19EDEB366A012C7E.title: "1x Sponge"
+	quest.19FA7B25A798AB46.quest_desc: ["With a &6Charger&r cycle and a dynamo a crystal can be used in the next transmutation for an undefined amount of time."]
+	quest.19FA7B25A798AB46.quest_subtitle: "Contraption 16-2"
+	quest.19FA7B25A798AB46.title: "Re-Charger"
+	quest.1B56BD88577AF37C.quest_desc: ["Stop thinking and buy now! Build your new workshop right away!"]
+	quest.1B56BD88577AF37C.quest_subtitle: "7 Silver"
+	quest.1B56BD88577AF37C.title: "Quick Workshop"
+	quest.1B600F92F27C8C74.quest_desc: [
+		"Never ask how it happens."
+		""
+		"This time i'm sorry for geology professionals, but desh somehow generates mica out of thin air."
+	]
+	quest.1B692F49BB495B9A.quest_desc: ["After getting beaten a bit by a press, this cast iron ingot can be electrified and turn into a full blown magnet."]
+	quest.1B692F49BB495B9A.quest_subtitle: "Contraption 56-1"
+	quest.1BA03FD22B254013.quest_subtitle: "4 Silver"
+	quest.1BA03FD22B254013.title: "16x Clear Glass"
+	quest.1C75B1AD37CE675B.quest_desc: ["Heavy naphta is the top fraction out of the atmospheric distillation. It's direct line goes into gasoline mixing."]
+	quest.1DDA0F521F4C0290.quest_desc: [
+		"Trains!"
+		""
+		"Trains are the missing piece of transportation suitable for very very long distances, it opens a gigantic number of oportunities."
+		""
+		"Localized resources such as skystone can be transported in high volume across kilometers, and factories and bases may be connected with mere minutes of travel."
+	]
+	quest.1DDA0F521F4C0290.quest_subtitle: "Secondary"
+	quest.1DDA0F521F4C0290.title: "Train Machinery"
+	quest.1E263994D4883A08.quest_desc: [
+		"So here's the chicken-egg problem: you need brass machinery to automate brass machinery, i guess you will need some manual labor at first."
+		""
+		"After hitting the Checkmark above, the second Chapter of the Factory Guide will become accessible from the Quest Sidebar."
+	]
+	quest.1E263994D4883A08.quest_subtitle: "Chapter 2"
+	quest.1E263994D4883A08.title: "Overengineered Cookie Cutter"
+	quest.1E3E3E5533D245A6.quest_desc: ["The metal processing plants urge for ores, give them a bit of your mining results."]
+	quest.1E3E3E5533D245A6.quest_subtitle: "16 Silver"
+	quest.1E3E3E5533D245A6.title: "Metalically"
+	quest.1E4E21AB0AB98C97.quest_subtitle: "12 Silver"
+	quest.1E4E21AB0AB98C97.title: "16x Grout"
+	quest.1E778CBA535D4BAD.quest_desc: [
+		"Use steam as an agent to perform &6thermocracking&r, cracking with heat."
+		""
+		"Cracking is essentially breaking heavy hydrocarbons into light hydrocarbons, in this case, with the aid of steam's heat."
+	]
+	quest.1E778CBA535D4BAD.title: "Thermocracking"
+	quest.1E8052CB531F278B.quest_desc: [
+		"&6Engineer's Magazine&r - Find many ways to earn that bread for your industrial needs! From hole digging to interstellar bounties."
+		""
+		"&6Gadget Shop&r - You can buy anything from &9Cool Gadgets&r to &2Useful Kits&r, 100% sure you'll find something useful, the &5 Early Helpers&f will help you a lot in the early game."
+		""
+		"&6Shipments&r - You will find ways to spend your money there too, but this time for automated money burning, the items range from &agrass&r to &bdiamonds"
+		""
+		"&6Ores and You&r - Guides you through ore processing"
+		""
+		"&6Factory Guide&r - This is the real questing, this will guide you on the journey from start to end."
+	]
+	quest.1E8052CB531F278B.title: "Content Overview"
+	quest.1EA971556B42BD12.quest_desc: ["Milled brick is used in the outer shell of the ceramic capacitor component."]
+	quest.1EA971556B42BD12.title: "Ceramics"
+	quest.1EBD6FDC37D14475.quest_desc: [
+		"Further process ethylene into polyethylene exposing it to air for polimerization."
+		""
+		"Plastic is not useful as of now, but it will be a key material in later chapters."
+	]
+	quest.1EBD6FDC37D14475.title: "Polimerization"
+	quest.1ED7A4DB4BB88EFA.quest_desc: ["Light naphta is the middle fraction of flash distillation, it can be processed into plastic via steam cracking."]
+	quest.1ED7A4DB4BB88EFA.title: "Light Naphta"
+	quest.1F1C11A49B743696.quest_desc: ["Extinguish all of the midnight beasts for a bounty"]
+	quest.1F1C11A49B743696.quest_subtitle: "6 Silver"
+	quest.1F1C11A49B743696.title: "Nightsky Cleanse"
+	quest.1F5C05BC686C75B7.quest_desc: [
+		"Built on the same principles, we have turned the sandbox upside down:    "
+		""
+		"The &6Progression&r demands &5Automation&r, if you don't want eternal grinding it's better to start automating..."
+	]
+	quest.1F5C05BC686C75B7.title: "Firstly"
+	quest.1FC573FAC912A7FC.title: "Electrolixing"
+	quest.201402493BBB283C.quest_desc: ["The basis of the printed circuit board should be deployed first."]
+	quest.201402493BBB283C.title: "Plating"
+	quest.20329543D3DB8D7F.quest_desc: ["Research advanced laser technology to transform known and unknown materials"]
+	quest.20329543D3DB8D7F.quest_subtitle: "Chapter 5"
+	quest.20329543D3DB8D7F.title: "Optic Synthesis"
+	quest.20F23B79D5F7B70E.quest_desc: ["A high quality resistor can now be assembled from the materials, at exactly (±5%) 350kΩ"]
+	quest.20F23B79D5F7B70E.quest_subtitle: "Contraption 58-1"
+	quest.20F23B79D5F7B70E.title: "Quasisulator"
+	quest.20FD27DE45C29BB7.quest_desc: [
+		"Mix the copper and the zinc and welcome to the brass age!"
+		""
+		"Brass will not only be useful for trains, but for the future precision machinery aswell, and drip casing."
+	]
+	quest.20FD27DE45C29BB7.quest_subtitle: "Contraption 11"
+	quest.20FD27DE45C29BB7.title: "Real Gold"
+	quest.21803FA20BA88A59.title: "3x Nugget"
+	quest.21870FF88F53BA52.quest_desc: [
+		"Melt some of your copper and pump it into a mixer for further yelloweishfication."
+		""
+		"It's not required to be automated, it's a secondary chapter but it's probably a good idea to automate it early."
+	]
+	quest.21870FF88F53BA52.title: "Orange Juice"
+	quest.21AA0BE00D934884.quest_desc: [
+		"3 stacks of dirt are surprisingly useful for flattening terrains."
+		""
+		"And why do we need flattening terrain if the earth is flat? checkmate flat earthers."
+	]
+	quest.21AA0BE00D934884.quest_subtitle: "7 Silver"
+	quest.21AA0BE00D934884.title: "The Flattening"
+	quest.21B3F8F84911EBCB.quest_desc: ["Soap is definitively one of the inventions of all time."]
+	quest.21B3F8F84911EBCB.quest_subtitle: "15 Silver"
+	quest.21B3F8F84911EBCB.title: "Fat Slippery"
+	quest.21B807DFB1767669.quest_desc: [
+		"Don't ask how."
+		""
+		""
+		"This modpack team is not responsible for any strokes caused by this process on chemistry professionals."
+	]
+	quest.21B807DFB1767669.quest_subtitle: "Contraption  53-3"
+	quest.21B807DFB1767669.title: "Desh Catalysis"
+	quest.21C3AAB8FC0A3BBE.quest_subtitle: "6 Silver"
+	quest.21C3AAB8FC0A3BBE.title: "32x Algal Bricks"
+	quest.21DDF52D9468E44B.quest_desc: [
+		"We would like to give thanks to our first content creators:"
+		""
+		"&6Nofaxu&r - first showcase video"
+		"&6Danrique&r \\& &6MitinhoPlayer&r - first gameplay series"
+	]
+	quest.21DDF52D9468E44B.title: "Special Thanks"
+	quest.21F77703B8346D68.quest_desc: [
+		"The raw material used in rubber production comes from &ltrees&r."
+		""
+		"Find or plant trees in a suitable arrangement for extraction.\\nDifferent tree types have different output rates, or even produce different fluids!"
+	]
+	quest.21F77703B8346D68.quest_subtitle: "Contraption 8-1"
+	quest.22517F1E5F84FD8E.quest_desc: ["More cocoa, less sugar, darker tone."]
+	quest.22517F1E5F84FD8E.quest_subtitle: "Contraption 31-3"
+	quest.22517F1E5F84FD8E.title: "Darker Chocolate"
+	quest.22750FB1C2E653AF.quest_desc: ["At this point you should be a professional gold digger, now we have to turn the alchemist's dream upside down."]
+	quest.22750FB1C2E653AF.title: "Reverse Chrysopoeia"
+	quest.227A9F0308BBE647.quest_desc: [
+		"The deal of this line, lava is a remarkably hard resource to gather in the early chapters, but now there are various methods:"
+		""
+		"Method 1: train from the nether, pump and load huge quantities from the deep nether seas."
+		""
+		"Method 2: sap hellbark, use a sapper to gather a small amount of lava, enough for this chapter."
+	]
+	quest.227A9F0308BBE647.title: "A lot. of. lava"
+	quest.22BE73A876329CF3.title: "O Chocolatinho Do Chocolatinho"
+	quest.22BF92533EAFDC0C.title: "Sinterize"
+	quest.23502789C3459F54.quest_desc: [
+		"Perform what is known as &6Fluid Catalytic Cracking&r or FCC for short. "
+		""
+		"This cracking type requires only a catalyst to be performed."
+	]
+	quest.23502789C3459F54.title: "Fuel Oil (FCC)"
+	quest.235AE2B176E8A098.quest_desc: [
+		"Electrolyzing water with salt creates a reaction results into caustic soda and chlorine, don't try at home!"
+		""
+		"Caustic soda will be used in what is called merox treatment afterwards."
+	]
+	quest.235AE2B176E8A098.title: "Caustics"
+	quest.235FD291165EE222.quest_desc: ["A rough surface means more area, more area is more capacity, therefore more powah!"]
+	quest.235FD291165EE222.quest_subtitle: "Contraption 55-2"
+	quest.235FD291165EE222.title: "Roughly Copper"
+	quest.239389C7D9222180.quest_desc: ["Reuse the previously automated sulfur into creation of sulfuric acid."]
+	quest.239389C7D9222180.quest_subtitle: "Contraption 53-1"
+	quest.239389C7D9222180.title: "Sulfuric Solutions"
+	quest.2421E3B7BABCD7B1.quest_desc: ["Not enough bread! Our factory needs more wheat to continue producing that bread, 7 gold coins are the deal."]
+	quest.2421E3B7BABCD7B1.quest_subtitle: "7 Gold"
+	quest.2421E3B7BABCD7B1.title: "Full Restock"
+	quest.243EDD63E8A57AD1.title: "Raw Ore"
+	quest.244C9692EAE6F9B0.quest_desc: ["The third fraction out of the atmospheric distillation and heavier counterpart of diesel, requires more processing to become refined diesel, however it is more abundant."]
+	quest.245E4AF3FE04B6C4.quest_desc: ["There should be salt in the sand."]
+	quest.245E4AF3FE04B6C4.title: "Salty Component"
+	quest.2487B7A0428E624C.quest_desc: ["The tiny portion of &bAsurine&r contained in &cgranite&r can be extracted by milling with a &6Millstone&r"]
+	quest.2487B7A0428E624C.quest_subtitle: "Contraption 3-2"
+	quest.2487B7A0428E624C.title: "Granitic milling"
+	quest.24926AB3ABCEA658.quest_desc: ["Like oxygen, chlorine is just a byproduct for now."]
+	quest.2533C066FCDEF5BA.quest_desc: ["Press charcoal until it turns into a fine sheet of carbon."]
+	quest.2533C066FCDEF5BA.quest_subtitle: "Contraption 56"
+	quest.2533C066FCDEF5BA.title: "Carbonking"
+	quest.2547BE1B098305A7.quest_desc: ["Fancier metals require fancier rewards."]
+	quest.2547BE1B098305A7.quest_subtitle: "24 Silver"
+	quest.2547BE1B098305A7.title: "Metalomania"
+	quest.2589FD16FDDC6953.quest_desc: ["Shiny newly made capacitor."]
+	quest.2589FD16FDDC6953.quest_subtitle: "Contraption 60-2"
+	quest.2589FD16FDDC6953.title: "Cleansed Capacitor"
+	quest.259296CC233792E4.quest_desc: ["CLTN has the drip, and copper for some reason, assume it works."]
+	quest.259296CC233792E4.quest_subtitle: "Contraption 52-2"
+	quest.259296CC233792E4.title: "Hold My Drip"
+	quest.25A4B65AB272EB74.quest_desc: ["The last key component is alkylate, which finally transforms the raw untreated gasoline into high quality refined gasoline."]
+	quest.25A4B65AB272EB74.title: "Refined Gasoline"
+	quest.25D51CDFB14C6537.quest_desc: ["Sell &6Tools&f, &6Armour&f and more with the Smithing permit."]
+	quest.25D51CDFB14C6537.title: "Blacksmith"
+	quest.26002D6E3B0F08BC.quest_desc: ["Get into the next level of power with the newest high power machinery."]
+	quest.26002D6E3B0F08BC.quest_subtitle: "Milestone"
+	quest.26002D6E3B0F08BC.title: "High Power Machinery"
+	quest.26657AEE04226F5A.quest_subtitle: "48 Silver"
+	quest.26657AEE04226F5A.title: "1x Phantom Membrane"
+	quest.267DD6A6E01F3B26.quest_desc: ["Use a &6Deployer&r to insert teeth onto a &7&oshaft&r to create a &6Cogwheel&r"]
+	quest.267DD6A6E01F3B26.quest_subtitle: "Contraption 6-2"
+	quest.267DD6A6E01F3B26.title: "Teething"
+	quest.26D006529D8FFA58.quest_desc: ["Your usual 2x2 pool of water will suffice."]
+	quest.26D006529D8FFA58.title: "Water Source"
+	quest.26D82F2F761CACEC.quest_desc: ["This is totally fine, not the finest, but still very fine and ready for the next stage which is not grinding anymore."]
+	quest.26D82F2F761CACEC.quest_subtitle: "Contraption 51-4"
+	quest.26D82F2F761CACEC.title: "Sanding"
+	quest.2742F5B931B4492F.quest_desc: ["Set up a simple honey farm by hooking pipes directly into beehives, this method does not anger bees, and is fully automatable."]
+	quest.2742F5B931B4492F.quest_subtitle: "Contraption 26"
+	quest.2742F5B931B4492F.title: "Honey"
+	quest.274B312EA0608D7D.quest_subtitle: "16 Silver"
+	quest.274B312EA0608D7D.title: "8x Iron Ingot"
+	quest.2775946163E178D8.quest_desc: ["Your usual iron generator goes here."]
+	quest.2775946163E178D8.title: "Iron Ingot"
+	quest.278539C35D960C51.quest_desc: ["Redirect liquid plastic from your previous factory into this one."]
+	quest.278539C35D960C51.quest_subtitle: "Contraption 58-2"
+	quest.278539C35D960C51.title: "Fluid Plastic"
+	quest.278B95FF7159DCFC.quest_desc: [
+		"This chapter comprehends a full petrochemical processing plant, unlike the last chapters, this one is raw, brutal automation, employing many complex processing methods and ingredients."
+		""
+		"Good Luck. May the Omnissiah have mercy upon your machinations."
+	]
+	quest.27A610B4521DECDE.quest_desc: ["Redirect some iron from your previous factory."]
+	quest.27A610B4521DECDE.title: "Iron for hours"
+	quest.27EE93C8836444B2.quest_desc: ["Route some of your zinc nuggets to a melter, and then pump it into a mixer basing for further yellowishfication."]
+	quest.27EE93C8836444B2.title: "Gray Vitamin"
+	quest.2818BBF1D378AE10.quest_desc: ["Petroleum is not a singular thing, it is composed by inumerous hydrocarbons and impurities. The sole purpose of a refinery is to separate, purify and combine these different hydrocarbons to create useful products."]
+	quest.2818BBF1D378AE10.title: "Black Gold"
+	quest.286EFE73EFDF3FC2.quest_desc: ["Use the leftover sand to brick production."]
+	quest.286EFE73EFDF3FC2.quest_subtitle: "Contraption 22-2"
+	quest.286EFE73EFDF3FC2.title: "Unsoulessed sand"
+	quest.2889631FC0EADA39.quest_subtitle: "8 Silver"
+	quest.2889631FC0EADA39.title: "32x Sunmetal"
+	quest.288F8E0C07ED631D.quest_subtitle: "10 Silver"
+	quest.288F8E0C07ED631D.title: "4x Spider Eye"
+	quest.28AE71DA118CE511.quest_subtitle: "8 Silver"
+	quest.28AE71DA118CE511.title: "4x Sulfur"
+	quest.28B72E3D9D4529F3.title: "9x Nugget"
+	quest.28E22C915BAAAD9D.quest_subtitle: "7 Silver"
+	quest.28E22C915BAAAD9D.title: "4x Gunpowder"
+	quest.28EFC7B297BD2777.quest_subtitle: "3 Silver"
+	quest.28EFC7B297BD2777.title: "16x Dripstone"
+	quest.2924B038389DFE3D.quest_desc: ["One of the finest materials in the whole world, use wisely."]
+	quest.2924B038389DFE3D.quest_subtitle: "Contraption 47-4"
+	quest.294A24F286C7381F.quest_subtitle: "10 Silver + Axe"
+	quest.294A24F286C7381F.title: "Start-A-Forest"
+	quest.2951074314D10DF7.quest_desc: ["Isaac something wants this for his newest album's cover."]
+	quest.2951074314D10DF7.quest_subtitle: "11 Silver"
+	quest.2951074314D10DF7.title: "Light Bending"
+	quest.2982E21F7F0995E0.quest_subtitle: "64 Silver"
+	quest.2982E21F7F0995E0.title: "4x Invar Ingot"
+	quest.29DD05E3651498A7.quest_subtitle: "48 Silver"
+	quest.29DD05E3651498A7.title: "8x Gold Ingot"
+	quest.29F5671E02A8EE7B.quest_desc: ["Electrolyze the hydrogen sulfide to get not only sulfur, but all of your hydrogen back, you may use it as a closed cycle."]
+	quest.29F5671E02A8EE7B.title: "Sulfur Recovery"
+	quest.29FCF65A35E4EAF8.title: "1x Crushed Raw Ore"
+	quest.2A0D72DEC444804D.quest_desc: ["I found them on a dumpster."]
+	quest.2A0D72DEC444804D.quest_subtitle: "15 Silver"
+	quest.2A0D72DEC444804D.title: "Andesite Liquidation"
+	quest.2A2AEE76BAB22ADD.quest_desc: ["Press the iron into cast iron, the darker brother of steel."]
+	quest.2A2AEE76BAB22ADD.quest_subtitle: "Contraption 49-1"
+	quest.2A370869BB75F731.quest_desc: ["The absolute heaviest fraction of all. Use to obtain petcoke, lubricant and asphalt."]
+	quest.2AE2C1F34DA2FA35.quest_desc: ["Tap some water with a &6Mechanical Pump&r, for cleaning of cou(a)rse"]
+	quest.2AE2C1F34DA2FA35.quest_subtitle: "Contraption 13-4"
+	quest.2AE2C1F34DA2FA35.title: "Water Source"
+	quest.2B16EE336CC23F70.quest_desc: ["Flex copper to flex on the electromagnetic fields."]
+	quest.2B16EE336CC23F70.quest_subtitle: "Contraption 57-3"
+	quest.2B16EE336CC23F70.title: "Flex Copper"
+	quest.2B4FE401C0245428.quest_desc: ["Walter makes another appearance."]
+	quest.2B4FE401C0245428.quest_subtitle: "Contraption 53-2"
+	quest.2B4FE401C0245428.title: "Walter"
+	quest.2B75DFDCDF51EEE8.quest_desc: ["Seems our friend Clayton got dense, now he can hold the drip."]
+	quest.2B75DFDCDF51EEE8.quest_subtitle: "Contraption 52-1"
+	quest.2B75DFDCDF51EEE8.title: "CLTN"
+	quest.2C5C74C072F1238E.quest_desc: ["Electrolyze the brine to obtain chlorine and sodium too."]
+	quest.2C5C74C072F1238E.title: "Electrolyze"
+	quest.2CB570195DA7E106.quest_desc: [
+		"The first and best contraption to kickstart the automation revolution is an automatic tree farm!"
+		""
+		"A simple tree farm can be made with a &6Mechanical Bearing&r, some &6Mechanical Saws&r and &6Deployers&r."
+		""
+		"The farm will not only provide crafting material, but also food and fuel for your industrialization."
+		""
+		"&lTip: only press the checkmarck once the item has been &o&6automated&r"
+	]
+	quest.2CB570195DA7E106.quest_subtitle: "Contraption 1"
+	quest.2CB570195DA7E106.title: "Automatic Forest"
+	quest.2DC3AA8A89005C42.quest_desc: [
+		"Scorch Machines are incredibly powerful. From efficient Cobblestone Harvesters to long-ranged Item Collectors, a useful new suite of equipment now sits at the ready."
+		""
+		"Note that Scorch Mechanisms are an ingredient to mechanisms and nothing else. The main assembly line will continue with Precision Mechanisms."
+	]
+	quest.2DC3AA8A89005C42.quest_subtitle: "Secondary"
+	quest.2DC3AA8A89005C42.title: "Scorching Machinery"
+	quest.2E51181E7EC6B6E0.quest_desc: ["If you have no use for it, you might just sell it."]
+	quest.2E51181E7EC6B6E0.quest_subtitle: "5 Gold"
+	quest.2E51181E7EC6B6E0.title: "Used Rockets"
+	quest.2E6F7F5789855DDC.quest_desc: ["Buy this legendary relic to upgrade your tools with an extra slot."]
+	quest.2E6F7F5789855DDC.quest_subtitle: "10 Gold + Anvil"
+	quest.2E6F7F5789855DDC.title: "Unlimited Creativity"
+	quest.2E7021512C3B8841.quest_desc: ["To further down purify the zinc content of asurine, wash it using a &6Mechanical Fan&r with &bWater&r"]
+	quest.2E7021512C3B8841.quest_subtitle: "Contraption 3-3"
+	quest.2E7021512C3B8841.title: "Azure Washing"
+	quest.2EB0B28210B30E60.quest_subtitle: "16 Silver"
+	quest.2EB0B28210B30E60.title: "6x Cured Rubber"
+	quest.2ECE97CD9508C63F.quest_subtitle: "2 Silver"
+	quest.2ECE97CD9508C63F.title: "16x Gravel"
+	quest.2F4948D507C18B70.quest_desc: ["With this machine, you have access to all the recipes available through it, so don’t use it carelessly — it’s quite difficult to make."]
+	quest.2F99F54B57DDBC49.quest_desc: ["Lastly compact the unholy ingredients into fiery bricks."]
+	quest.2F99F54B57DDBC49.quest_subtitle: "Contraption 22-3"
+	quest.2F99F54B57DDBC49.title: "Brownies"
+	quest.30A3DB35FEECD798.quest_desc: ["Buy this bleeding-edge tech innovation right out of the silicon plateu, just enough for a decent matter-energy logistic storage."]
+	quest.30A3DB35FEECD798.quest_subtitle: "16 Gold + Item Terminal"
+	quest.30A3DB35FEECD798.title: "A Leap In Technology"
+	quest.30A8F6C9F592308F.quest_desc: ["What is left from de-asphalting can be used as lubricant."]
+	quest.30A8F6C9F592308F.title: "Lubrication"
+	quest.30ED355F76F0A365.quest_desc: ["This is the rarest of them all, every globe colection needs one of these"]
+	quest.30ED355F76F0A365.quest_subtitle: "20 Gold"
+	quest.30ED355F76F0A365.title: "Ultimate Bounty"
+	quest.316D4E8D569C1441.quest_desc: ["Crush the pearls into smaller bits."]
+	quest.316D4E8D569C1441.quest_subtitle: "Contraption 47-2"
+	quest.31808D6898561F68.title: "Crushed Ore"
+	quest.324EF571756B16B9.quest_subtitle: "32 Silver"
+	quest.324EF571756B16B9.title: "8x Lapis Lazuli"
+	quest.3250C6FA14514CF9.quest_subtitle: "8 Silver"
+	quest.3250C6FA14514CF9.title: "16x Andesite Alloy"
+	quest.32A4925F476AF97E.quest_subtitle: "Contraption 58-3"
+	quest.32A4925F476AF97E.title: "Solidification"
+	quest.32B06467D05542D4.quest_desc: ["Great, you already have almost everything. It’s still too damp to work with, though — toss it into a furnace to dry it out and make it uniform."]
+	quest.32CF72AD67EE63C8.quest_subtitle: "8 Silver"
+	quest.32CF72AD67EE63C8.title: "32x Osseous Bricks"
+	quest.330C6063A4E78765.quest_desc: ["The &6Rotation Mechanism&r production demands &6Cogwheels&r, which in turn require &6Shafts&r, saw &7&oandesite alloy&r in an upwards facing &6Mechanical Saw&r to produce shafts."]
+	quest.330C6063A4E78765.quest_subtitle: "Contraption 6-1"
+	quest.330C6063A4E78765.title: "Shifting Alloy"
+	quest.3364ADAE97AF5CEA.title: "Ender Packager Obtained!"
+	quest.33CB579D37C7EF1B.quest_subtitle: "8 Silver"
+	quest.33CB579D37C7EF1B.title: "32x Olivestone Bricks"
+	quest.33E7EA737D314B9B.quest_desc: ["Hydrocracking of heavy gas oil yields heavy diesel which can be combined with the one produced by atmospheric distillation."]
+	quest.33E7EA737D314B9B.title: "Hydrocracked Heavy Diesel"
+	quest.342BB6EF80EBFDCA.quest_desc: [
+		"Pressure Machines unlock the capability of Fluid Manipulation. Fill, drain, filter and collect liquids for all of your automation needs."
+		""
+		"Note that Pressure Mechanisms are an ingredient to explosive and train mechanisms, but nothing else. The main assembly line will continue with Rotation Mechanisms."
+	]
+	quest.342BB6EF80EBFDCA.quest_subtitle: "Secondary"
+	quest.342BB6EF80EBFDCA.title: "Pressure Machinery"
+	quest.3452166A7382A1CE.quest_subtitle: "1 Gold"
+	quest.3452166A7382A1CE.title: "1x Emerald"
+	quest.3459D38C1DF7BA1D.quest_subtitle: "16 Silver"
+	quest.3459D38C1DF7BA1D.title: "8x Zinc Ingot"
+	quest.346A833FFAEC6050.quest_desc: ["Adopt a cute little duck! May come with a second duck too."]
+	quest.346A833FFAEC6050.quest_subtitle: "10 Silver + 1 Egg"
+	quest.346A833FFAEC6050.title: "Adopt a Duckie"
+	quest.34E28D1855BAD73D.quest_subtitle: "4 Silver"
+	quest.34E28D1855BAD73D.title: "16x Dark Oak Log"
+	quest.34F1D64A281DC259.quest_desc: ["Shine a &2green&r laser at gold to obtain silver from the transmution, a material not naturally found in our world, ultimately reversing the chrysopoeia."]
+	quest.34F1D64A281DC259.title: "Transmute"
+	quest.3501B67F3566CC12.quest_subtitle: "4 Silver"
+	quest.3501B67F3566CC12.title: "4x Watergrass"
+	quest.353CE5CECBA969D5.quest_desc: ["Hydrogen steals sulfur atoms from within the molecules and produces hydrogen sulfide, which can be filtered out."]
+	quest.353CE5CECBA969D5.title: "Desulfurizer #2"
+	quest.3549968EE4EE3459.quest_desc: ["You have already automated red sand in the last chapter, unite both lines and get rid of two problems in a single blow."]
+	quest.3549968EE4EE3459.title: "Sand Distribution"
+	quest.355106FF4D98BE69.quest_desc: ["Kerosene is the fifth fraction out of the atmospheric distillation. It is the root of the line that will eventually become rocket fuel."]
+	quest.359241E07D99FCC1.quest_subtitle: "4 Silver"
+	quest.359241E07D99FCC1.title: "16x Jungle Log"
+	quest.35AE0593646EDA39.quest_subtitle: "16 Silver"
+	quest.35AE0593646EDA39.title: "1x Blaze Cake"
+	quest.35ED6889450526A1.quest_subtitle: "2 Silver"
+	quest.35ED6889450526A1.title: "16x Dead Log"
+	quest.367F49B4D4181432.quest_desc: [
+		"This incredible new invention prevents you from using deployers in the kitchen, this mechanical marvel can cut anything a deployer can *."
+		""
+		"* &oWarranty expires if rotated above 30 RPM"
+	]
+	quest.367F49B4D4181432.title: "Slicin' it"
+	quest.36DF4B9749CC39AA.quest_subtitle: "3 Silver"
+	quest.36DF4B9749CC39AA.title: "16x Deepslate"
+	quest.36E02479368EAF04.quest_desc: ["Here at &3Engineer's Magazine&r we provide the best employement oportunities for getting that bread, the works range from digging dirt to interstellar bounties."]
+	quest.36E02479368EAF04.title: "Engineer's Magazine"
+	quest.370E2874A398E456.quest_desc: ["The component insertion component composed of copper"]
+	quest.370E2874A398E456.quest_subtitle: "Contraption 57-2"
+	quest.370E2874A398E456.title: "A Rod"
+	quest.371B1357CC5112BB.quest_desc: ["Dump the waste water by using the &6Hose Pulley&r on any convenient location, such as the sea, a dungeon, or even a friend's house!"]
+	quest.371B1357CC5112BB.title: "Useless Piece of Garbage"
+	quest.371CCDC30CD0D603.quest_desc: ["Sell &6Crops&f, &6Flowers&f, &6Honey&f and more with the Farming permit."]
+	quest.371CCDC30CD0D603.title: "Farmer"
+	quest.372B49AA8F00707B.quest_desc: ["In this case the plastic will insulate and serve as an ourter casing."]
+	quest.372B49AA8F00707B.title: "Insucasing"
+	quest.3737357C6BBF79F3.quest_desc: ["This started as a simple project for ourselves, but soon it became what it is, I hope you like it!"]
+	quest.3737357C6BBF79F3.title: "What is this?"
+	quest.378374260932467B.quest_desc: ["... and now you have a base for your future machinations."]
+	quest.378374260932467B.quest_subtitle: "Contraption 4-4"
+	quest.382D9F7BDE7F5F29.quest_desc: ["Finally, shine a &cred&r laser at geld to obtain &6ilmenite&r, our starting point for &3titamium&r (yes, with M)"]
+	quest.382D9F7BDE7F5F29.title: "Translate"
+	quest.3859CC1509DB94B2.quest_subtitle: "16 Silver"
+	quest.3859CC1509DB94B2.title: "4x Prismarine Shard"
+	quest.3894987A1FB4E1DA.quest_desc: ["Now comes the final step: cut everything into thin layers and you’ll end up with our precious cardboard."]
+	quest.38A7A350C9BE1FD2.quest_subtitle: "18 Silver"
+	quest.38A7A350C9BE1FD2.title: "1x Milk"
+	quest.38D3FEF4C99B1ABB.quest_desc: [
+		"Oil distillation will take place on the largest processing machinery available to us, the &6distillation columns&r, and there shall be &63&r of them."
+		""
+		"All of them share the same assembling rules: firstly a &6steel tank&r of size 2x2 or larger must be placed, then under it, one &6distillation controller&r, and lastly, one and only one &6output&r per &llayer&r."
+		""
+		"Each type has unique requirements:"
+		""
+		"&6Flash&r > 500mb of steam per recipe"
+		""
+		"&6Atmospheric&r > size 3x3 and constant heat"
+		""
+		"&6Vacuum&r > constant depletion of air and heat"
+		""
+		"Additionally, redstone activated outputs will enable a discard mode, it is recommended only for testing, as you will need &lall&r of them."
+	]
+	quest.38D3FEF4C99B1ABB.title: "Distilling 101"
+	quest.38DCA5905F400ADB.quest_desc: ["Good job! Now that you have an easy way of acquiring track machines, you can expand your railway network as big as you want! Trains are cool by themselves and even cooler when automated!"]
+	quest.38DCA5905F400ADB.title: "Chapter 1B Complete!"
+	quest.391E952EC2631429.quest_subtitle: "8 Silver"
+	quest.391E952EC2631429.title: "32x Twisted Planks"
+	quest.395E1C91CF8C1986.quest_desc: ["Very good."]
+	quest.395E1C91CF8C1986.title: "Tasty Powder"
+	quest.39AC380C7D738E22.quest_desc: ["Propane is the more abundant fraction in volatile gas, not only a lpg ingredient but can be used as a solvent."]
+	quest.39AC380C7D738E22.title: "Propane"
+	quest.39AEA30F6406CE6E.title: "Eu Nao Morri vei e mentira"
+	quest.39F3A334BBA5EDAB.quest_desc: ["The very opposite of overcharging with light, is absenting it of all the lights, only the &lvoid&r would create such environment..."]
+	quest.39F3A334BBA5EDAB.quest_subtitle: " "
+	quest.39F3A334BBA5EDAB.title: "Darkest alloy"
+	quest.3A4D6F9BDD149EF5.quest_desc: ["This rough sheet has a lot more area than normal sheets, and why is this good? Well, more area means more capacity, which also means bigger booms."]
+	quest.3A4D6F9BDD149EF5.title: "Roughly Enough Area"
+	quest.3B3D159626931E1D.quest_subtitle: "12 Silver"
+	quest.3B3D159626931E1D.title: "16x Blackstone"
+	quest.3B3FDC19F77942BC.quest_desc: ["Dissolve the dust in water with a &6Mechanical Mixer&r for futher processing."]
+	quest.3B3FDC19F77942BC.quest_subtitle: "Contraption 16-1"
+	quest.3B414CD7A815A774.quest_desc: ["This time the mechanism itself is the end goal. It is the one and only edible mechanism, enjoy!"]
+	quest.3B414CD7A815A774.quest_subtitle: "Secondary"
+	quest.3B414CD7A815A774.title: "Candy Machinery"
+	quest.3B548F2C060C2229.quest_desc: ["This Trading card can convert the currency of coins inserted into the Trading Machine."]
+	quest.3B548F2C060C2229.quest_subtitle: "Silver <=> Gold"
+	quest.3B548F2C060C2229.title: "Automatic Exchange"
+	quest.3B6D3454B9997A7B.quest_subtitle: "2 Silver"
+	quest.3B6D3454B9997A7B.title: "16x Dirt"
+	quest.3B7A8138E2826809.quest_desc: ["Combine honey, sugar and flour from the overworld with cinder flower from the underworld to obtain the gingerdough mixture, without ginger, or yet bread."]
+	quest.3B7A8138E2826809.quest_subtitle: "Contraption 27-2"
+	quest.3B7A8138E2826809.title: "Dough Mix"
+	quest.3B85DC98D5CA9569.quest_subtitle: "6 Silver"
+	quest.3B85DC98D5CA9569.title: "4x Feather"
+	quest.3BA6DC46EA464C58.quest_desc: ["The soul of candies. Also known as saccharose (C₁₂H₂₂O₁₁)"]
+	quest.3BA6DC46EA464C58.quest_subtitle: "Contraption 28-2"
+	quest.3BA6DC46EA464C58.title: "Saccharose"
+	quest.3BB0A5E2F4767E03.title: "Pulverizer (3x)"
+	quest.3C0BBBF1231B6218.quest_desc: ["FCC on hydrotreated gas oil also yields heavy naphta which can be combined with the one produced by atmospheric distillation."]
+	quest.3C0BBBF1231B6218.title: "Heavy Naphta (FCC)"
+	quest.3CA957A5A3CAF116.quest_desc: ["The vacuum distillation column is the last of the three and yields the heaviest of fractions that still remain."]
+	quest.3CA957A5A3CAF116.title: "Vacuum Distillation"
+	quest.3CB6C1CA88F0CBE2.quest_desc: ["Successfully power washed resistor."]
+	quest.3CB6C1CA88F0CBE2.quest_subtitle: "Contraption 49-2"
+	quest.3CB6C1CA88F0CBE2.title: "Washed Quasisulator"
+	quest.3CBF462BA375A832.quest_desc: ["Use the recovered sulfur to create sulfuric acid by mixing it with water and a catalyst, in this case gold."]
+	quest.3CBF462BA375A832.title: "Sulfuric Productions"
+	quest.3D02415BDBC492AA.quest_desc: ["Finally grind down the bits into a fine dust, ready to be turned into enderium."]
+	quest.3D02415BDBC492AA.quest_subtitle: "Contraption 47-3"
+	quest.3D6FE15E726F0543.title: "Pulverizer (3x)"
+	quest.3DAAEDFDF2426170.quest_desc: ["The fourth fraction out of the atmospheric distillation, the lighter counterpart of diesel only requires desulfurization before it becomes a final product."]
+	quest.3E2D9DA955AF65AE.quest_desc: ["Fuel Oil is the heaviest of usable fuels."]
+	quest.3E5E54C79E0F1585.quest_desc: ["Both capacitor types rely on very close plates that store energy because they are close, but not so close that the energy flows through."]
+	quest.3E5E54C79E0F1585.title: "Conduction Area"
+	quest.3E67BA828E888EC5.quest_desc: ["The whole factory converges as you enter the electronic phase of progression, the future shines ahead of you."]
+	quest.3E67BA828E888EC5.quest_subtitle: "Contraption 63"
+	quest.3E67BA828E888EC5.title: "Analog Circuitry"
+	quest.3EAFCE508C3C35AA.quest_subtitle: "16 Silver"
+	quest.3EAFCE508C3C35AA.title: "16x Ice"
+	quest.3F45DFEF31838A00.quest_desc: [
+		"Congratulations, you have finished &lChapter 1&r.\\n\\nThe passive income of &6Rotation Mechanisms&r is bound to accelerate the pace of automation."
+		""
+		"Before moving on, check back through your factory and search for any major bottlenecks."
+		"It'd be a shame if a really efficient andesitic blend generator is held back only by the zinc not coming in quickly enough."
+	]
+	quest.3F45DFEF31838A00.title: "Chapter 1 Complete!"
+	quest.3F4D1B3C28BF5E14.quest_desc: ["With the latest shiny new technology, it is now possible to transmute known materials using powerful laser beams! Transmute and irradiate materials to uncover new possibilities."]
+	quest.3F4D1B3C28BF5E14.title: "Chapter 5 Start!"
+	quest.3F5AEEC293558937.quest_subtitle: "6 Silver"
+	quest.3F5AEEC293558937.title: "16x Clay"
+	quest.3FAAFF5861D981CF.quest_subtitle: "5 Silver"
+	quest.3FAAFF5861D981CF.title: "16x Daub"
+	quest.4035AA180D38095F.quest_desc: ["Sell mass-produced &6Building Blocks&f for a profit with the Masonry permit."]
+	quest.4035AA180D38095F.title: "Mason"
+	quest.40AD9CC0E5F93141.quest_subtitle: "8 Silver"
+	quest.40AD9CC0E5F93141.title: "32x Plating Block"
+	quest.411B0335C287CFC3.quest_desc: ["Top fraction out of the vacuum distillation, also yielded by atmospheric distillation, combine both outputs."]
+	quest.411BDA584B441B1F.quest_subtitle: "10 Silver"
+	quest.411BDA584B441B1F.title: "4x Clover Petal"
+	quest.411D59426F3D3B98.quest_desc: ["Mica is great at not conducting, that's it. Also, it's a type of silica, contains &6silicon&r."]
+	quest.411D59426F3D3B98.quest_subtitle: "Contraption  54-2"
+	quest.4170CC51B0507A0B.quest_subtitle: "5 Silver"
+	quest.4170CC51B0507A0B.title: "4x Reed"
+	quest.418ACEAAA2C8489D.quest_desc: ["Limitless potential of desh shows up again, catalyzing the production of argon."]
+	quest.418ACEAAA2C8489D.title: "Catalyze"
+	quest.41DFDBF803C96569.quest_desc: ["The cast iron is now magnetic and can be used in the inductor component."]
+	quest.41DFDBF803C96569.quest_subtitle: "Contraption 56-2"
+	quest.41DFDBF803C96569.title: "Magneticored"
+	quest.42264B8771D6E737.quest_desc: ["Sell some mechanisms for that early bread!"]
+	quest.42264B8771D6E737.quest_subtitle: "15 Silver"
+	quest.42264B8771D6E737.title: "Rotative Economy"
+	quest.428584CEC8AC19B6.quest_desc: ["Rotten tomatoes are an essential part of movie rating, imagine if tomatoes never got rotten, what would we throw at them?"]
+	quest.428584CEC8AC19B6.quest_subtitle: "5 Silver"
+	quest.428584CEC8AC19B6.title: "Movie Rating"
+	quest.430006C9D3CFD042.quest_desc: ["After taking a bath in acid, this sheet can proceed to be shocked by the tesla."]
+	quest.430006C9D3CFD042.quest_subtitle: "Contraption 55-1"
+	quest.430006C9D3CFD042.title: "Soaked Sheet"
+	quest.430842B51826CA04.quest_desc: ["&6Hydrodesulfurization&r uses hydrogen to remove sulfur from the oil derivates."]
+	quest.430842B51826CA04.title: "Desulfurizer #1"
+	quest.4309AFCC879D1385.quest_desc: ["Now spout some more..."]
+	quest.4309AFCC879D1385.quest_subtitle: "Contraption 17-3"
+	quest.4309AFCC879D1385.title: "Rose Expansion"
+	quest.4381D03BD83785B4.quest_desc: ["At last grind it again in a &6Millstone&r to obtain the finest, the purest and most unstable sample yet, it yearns for reaction."]
+	quest.4381D03BD83785B4.quest_subtitle: "Contraption 14-5"
+	quest.4381D03BD83785B4.title: "Applied Grindings 2"
+	quest.43BED22E6E6B3DE7.quest_desc: ["Pour hot magma over the pour soul to get magma cream."]
+	quest.43BED22E6E6B3DE7.quest_subtitle: "Contraption 23-4"
+	quest.43D1A2DD7A465D3C.quest_subtitle: "48 Silver"
+	quest.43D1A2DD7A465D3C.title: "1x Ender Pearl"
+	quest.43E048AFA6F466E1.quest_desc: [
+		"Use an electrolyzer to remove the last of impurities, resulting in a clean oil ready for distillation."
+		""
+		"The removed salt shall be used for creating caustic soda later."
+	]
+	quest.43E048AFA6F466E1.title: "Desalting"
+	quest.4420D96ADEEBFBCA.quest_desc: ["The resulting creation of hydrogen sulfide can also be processed."]
+	quest.4420D96ADEEBFBCA.title: "Sulfurized"
+	quest.44F131FCAEC5E551.quest_desc: ["The rubber is now ready to be used!"]
+	quest.44F131FCAEC5E551.quest_subtitle: "Contraption 8-5"
+	quest.452AC768DFA2D931.quest_subtitle: "Contraption 25-2"
+	quest.452AC768DFA2D931.title: "Regular Flour"
+	quest.452D63BA2C394011.quest_desc: [
+		"The foremost of steps in petroleum processing is mixing with water to create a brine."
+		""
+		"This brine will remove the salt and other impurities contained within the extracted fluid."
+	]
+	quest.452D63BA2C394011.title: "Decantation"
+	quest.4595F825A8A21E53.quest_desc: [
+		"Discover the opportunities to this intricate material, hammer your way through semiconductors."
+		""
+		"After hitting the Checkmark above, optional quests will appear in the side bar."
+	]
+	quest.4595F825A8A21E53.quest_subtitle: "Secondary 4B"
+	quest.4595F825A8A21E53.title: "Semiconductor Hammering"
+	quest.46559AB32614BDC2.title: "Millstone (1.5x)"
+	quest.466B6AA648B23C3A.quest_desc: [
+		"We need to go Higher!"
+		"This part of the progression will involve seriously dangerous materials that should not be made at home, do not tell the governm..."
+		""
+		"After hitting the Checkmark above, the third Chapter of the Factory Guide will become accessible from the Quest Sidebar."
+	]
+	quest.466B6AA648B23C3A.quest_subtitle: "Chapter 3"
+	quest.466B6AA648B23C3A.title: "Astounding Explosions"
+	quest.4675B02BF0D4C34D.quest_desc: ["The best material for our conductive needs at the moment."]
+	quest.4675B02BF0D4C34D.quest_subtitle: "Contraption 52-4"
+	quest.4675B02BF0D4C34D.title: "Extra Conductive"
+	quest.46980D804BF9D7FA.quest_subtitle: "3 Silver"
+	quest.46980D804BF9D7FA.title: "16x Scoria"
+	quest.477560DE87C620BE.quest_desc: ["Fun Fact: Concrete is basically made of sea shells (limestone). This is a concrete fact."]
+	quest.477560DE87C620BE.quest_subtitle: "1 Gold"
+	quest.477560DE87C620BE.title: "Concrete Facts"
+	quest.47AF956BCE09C5E5.quest_desc: ["Just like previous igneous generators, calcite can also be created in a mechanical extruder."]
+	quest.49069D36B3770047.quest_subtitle: "24 Silver"
+	quest.49069D36B3770047.title: "8x Certus Quartz"
+	quest.49125BC18946F7C6.quest_desc: ["Sweet treats for a small amount of uh, money..."]
+	quest.49125BC18946F7C6.quest_subtitle: "5 Silver"
+	quest.49125BC18946F7C6.title: "Unsanded Dessert"
+	quest.4960207A06C7E636.quest_desc: ["As shocking as it may be, this tesla coil can do serious shocking, it can turn that piece of cast iron into a full blown magnet."]
+	quest.4960207A06C7E636.quest_subtitle: "Contraption 55/56"
+	quest.4960207A06C7E636.title: "Inducing: &6Teslas&r!"
+	quest.49C384FD09135F64.quest_desc: ["What it does? Squishes metals until they turn into a rod, then a wire."]
+	quest.49C384FD09135F64.quest_subtitle: "57"
+	quest.49C384FD09135F64.title: "Milling: &6Rolls&r!"
+	quest.49DBAD39FC47605C.quest_desc: [
+		"Plastic is the main resource used in the new assembly lines."
+		""
+		"The oil deposits may be enough for now, but in the future renewable ways of producing it will be required."
+	]
+	quest.49DBAD39FC47605C.title: "Plastically"
+	quest.49E19D125A9BAE9D.title: "Kinetic Oven"
+	quest.49FDB6ECC1F20CAF.quest_desc: ["Use the mica's insulating properties to make ceramic capacitors."]
+	quest.49FDB6ECC1F20CAF.title: "Insulativing"
+	quest.4A0F3C7627BC84EC.quest_subtitle: "24 Silver"
+	quest.4A0F3C7627BC84EC.title: "4x Prismarine Crystals"
+	quest.4A2CAFA05FF9F099.quest_desc: [
+		"The new semiconductor technlogy brings new life to storage and automation."
+		"This technology is optional, although really useful."
+	]
+	quest.4A2CAFA05FF9F099.quest_subtitle: "Secondary"
+	quest.4A2CAFA05FF9F099.title: "Energetic Machinery"
+	quest.4A2CE1B515197917.quest_desc: ["The earliest step into this production line is soul sand, which can be produced by bulk haunting with a fan."]
+	quest.4A2CE1B515197917.quest_subtitle: "Contraption 22-1"
+	quest.4A55F2781B06D049.quest_subtitle: "4 Silver"
+	quest.4A55F2781B06D049.title: "16x Spruce Log"
+	quest.4AADA9D69242F6E8.quest_desc: ["Tired of that boring early game grind? Buy out some basic tools to grind even more!"]
+	quest.4AADA9D69242F6E8.quest_subtitle: "3 Silver"
+	quest.4AADA9D69242F6E8.title: "Cheap Tools"
+	quest.4B4CBB7C0D380568.quest_desc: ["Everything starts with basic materials. Look for &6Sticks&r as you explore the world and keep every single one — you’ll need them later."]
+	quest.4B8DEF81CE54A316.quest_desc: ["You already know how to produce this, so set aside a stockpile and redirect it here."]
+	quest.4CCC5B847D4CDBE4.quest_desc: ["Ready basic machines to start working right now as the new engineer!"]
+	quest.4CCC5B847D4CDBE4.quest_subtitle: "6 Silver"
+	quest.4CCC5B847D4CDBE4.title: "Quick Engineer"
+	quest.4D7169C09C1C5C8E.quest_subtitle: "2 Gold"
+	quest.4D7169C09C1C5C8E.title: "1x Shulker Shell"
+	quest.4DA3164A6CED529B.quest_desc: ["Congratulations! You have just finished the Secondary Chapter 1A! You now have plenty of material for fluid machinery."]
+	quest.4DFE4FD3B504AF4B.quest_desc: ["There's a lot between starting and brass machinery, the true capitalists buy this as fast as they can."]
+	quest.4DFE4FD3B504AF4B.quest_subtitle: "20 Silver"
+	quest.4DFE4FD3B504AF4B.title: "Early Shipping"
+	quest.4E1BEFA4E88258CC.quest_desc: ["Build a pumpjack to start extracting the precious viscous black gold from the deposit underground, have some funding for the distillation."]
+	quest.4E1BEFA4E88258CC.quest_subtitle: "25 Silver"
+	quest.4E1BEFA4E88258CC.title: "Pumpjacker"
+	quest.4E549678E05D7FA8.quest_desc: ["Unfathomable job! The new power machine unlocks a range of new possibilities, and opens the way to lasers."]
+	quest.4E549678E05D7FA8.title: "Chapter 4 Complete!"
+	quest.4EBA20DD0311AB5E.quest_desc: ["This is a byproduct of pressing beans, you can use it in hot chocolate."]
+	quest.4ED21477B5FD4FE7.quest_desc: ["A simple rotary farm should sufice, although the odds of you already having one are big."]
+	quest.4ED21477B5FD4FE7.quest_subtitle: "Contraption 25-1"
+	quest.4ED21477B5FD4FE7.title: "Wheatley"
+	quest.4F21ED9C5DEBFAF5.quest_desc: ["Join the power of light and dark into one single compound, capable of transport in an extra dimension."]
+	quest.4F21ED9C5DEBFAF5.title: "Transcendence"
+	quest.4F3A3501CC34253F.quest_desc: ["You already have the base mixture, but there’s still nothing holding it together. Remember the resin used to make rubber? Great — combine that paste with plenty of resin and you’ll get the raw material we’re looking for."]
+	quest.501BEE898CF72C5B.quest_desc: [
+		"The igneous brother of andesite is also required for the production of &oAndesite Alloy&r"
+		""
+		"You can also produce &cGranite&r with &6Mechanical Extruders&r"
+	]
+	quest.501BEE898CF72C5B.quest_subtitle: "Contraption 3-1"
+	quest.501BEE898CF72C5B.title: "Stone Replicator #2"
+	quest.5046B1614E9F3E16.quest_subtitle: "32 Silver"
+	quest.5046B1614E9F3E16.title: "8x Fluix Quartz"
+	quest.50662EBA9AC98E7E.quest_desc: ["Sell &6Igneous Rocks&f, &6Metal Ores&f, &6Gems&f and more with the Mining permit."]
+	quest.50662EBA9AC98E7E.title: "Miner"
+	quest.507E45DE37EB0FE6.quest_subtitle: "8 Silver"
+	quest.507E45DE37EB0FE6.title: "16x Redstone Dust"
+	quest.5087F3AE4B871644.title: "Scald"
+	quest.50C4475040D2064C.quest_desc: ["So you found some skystone? Thank's for your collaboration."]
+	quest.50C4475040D2064C.quest_subtitle: "10 Silver"
+	quest.50C4475040D2064C.title: "Meteor Hunter"
+	quest.50E809C7A7254A4B.quest_desc: ["With this technology, moving resources becomes much easier. Using trains and belts, you can transport any material across any distance you need — so let your imagination run free, but be careful: too much item flow can easily lead to endless bottlenecks."]
+	quest.50FAE899A508CF83.quest_subtitle: "4 Silver"
+	quest.50FAE899A508CF83.title: "16x Coal"
+	quest.513120696EBEEE02.quest_desc: ["good old copper bar to be processed"]
+	quest.513120696EBEEE02.quest_subtitle: "Contraption 57-1"
+	quest.513120696EBEEE02.title: "Copper Thinning"
+	quest.51F030004DBA106F.quest_desc: [
+		"Exploit ender tunneling abilities to extract materials from all dimensions, planets and beyond."
+		""
+		"After hitting the Checkmark above, optional quests will appear in the side bar."
+	]
+	quest.51F030004DBA106F.quest_subtitle: "Secondary 3B"
+	quest.51F030004DBA106F.title: "Tunnel Quantification"
+	quest.529357DE6DF80BD9.title: "Crushing Wheels (2x)"
+	quest.52DCF15145DE4732.title: "Millstone (1.2x)"
+	quest.5322ABEEF5DC2312.quest_desc: ["Craft and place a &6Compressor&r. Use pipes to insert resin and a campfire underneath, lastly power using the shaft on the side, use a depot, belt or chute to extract the output."]
+	quest.5322ABEEF5DC2312.quest_subtitle: "Contraption 8-4"
+	quest.532EFE32C3A515B5.quest_desc: [
+		"Automatic processing of wood is required for a fully automated factory."
+		""
+		"The first step is stripping the logs in an upward facing &6Mechanical Saw&r."
+	]
+	quest.532EFE32C3A515B5.quest_subtitle: "Contraption 4-1"
+	quest.532EFE32C3A515B5.title: "Log Stripper"
+	quest.5351AF6CA73CB8E0.quest_desc: ["Insert the red gem carefully with a &6Deployer&r to create this funny tube that's incredibly useful."]
+	quest.5351AF6CA73CB8E0.quest_subtitle: "Contraption 19-3"
+	quest.5351AF6CA73CB8E0.title: "Precision Insert"
+	quest.53708965E1F0A88E.title: "Refined Diesel"
+	quest.53735DC4231AB566.quest_desc: ["Washing the Gravel with an &6Encased Fan&r leaves you with Iron Nuggets and Flint."]
+	quest.53735DC4231AB566.quest_subtitle: "Contraption 18-3"
+	quest.53735DC4231AB566.title: "Ferric Traces"
+	quest.53B8F626824C1ED8.quest_desc: ["And there you have it, a conductor, but a pretty terrible conductor, and that's what we want."]
+	quest.53B8F626824C1ED8.quest_subtitle: "Contraption 56-2"
+	quest.53B8F626824C1ED8.title: "Carbonic Solid"
+	quest.53C5D183F9F513D8.quest_desc: ["It does NOT grow faster on sand."]
+	quest.53C5D183F9F513D8.quest_subtitle: "Contraption 28-1"
+	quest.53C5D183F9F513D8.title: "Cane, of Sugar"
+	quest.53DC0F8CD09A0DC0.quest_subtitle: "20 Silver"
+	quest.53DC0F8CD09A0DC0.title: "1x Blaze Rod"
+	quest.53E0207A5CD7974C.quest_desc: ["Sell some of these aswell for more quick money."]
+	quest.53E0207A5CD7974C.quest_subtitle: "20 Silver"
+	quest.53E0207A5CD7974C.title: "Plumbing Funds"
+	quest.54324AF50D307D62.quest_desc: ["Cut into even smaller chunks and forward to more cleansing. You can use either a &6Deployer&r or &6Slicer&r"]
+	quest.54324AF50D307D62.quest_subtitle: "Contraption 14-3"
+	quest.54324AF50D307D62.title: "Chef's Cut"
+	quest.5449FAB57D627B5D.quest_desc: ["Rolling a piece of wire around the core will allow it to generate a big and strong electromagnetic field around it."]
+	quest.5449FAB57D627B5D.title: "Rollover"
+	quest.54C5900FA1D351E9.quest_desc: ["At last combine the quantified materials to kickstart the tunneling revolution."]
+	quest.54C5900FA1D351E9.quest_subtitle: "Contraption &650&r"
+	quest.550F1F8DA0F6F8C1.quest_desc: ["You really deserve a reward for using exactly 100% of your power, no more no less."]
+	quest.550F1F8DA0F6F8C1.quest_subtitle: "10 Silver"
+	quest.550F1F8DA0F6F8C1.title: "Peak Efficiency"
+	quest.552FD6D527EA2CE3.quest_desc: ["For this time the plastic will be the base of the resistor component."]
+	quest.552FD6D527EA2CE3.title: "Polymer Base"
+	quest.553CBFEE1FF3773A.quest_desc: ["Who wouldn't want these delicious treats? Submit some to get a nice reward for it."]
+	quest.553CBFEE1FF3773A.quest_subtitle: "76 Silver"
+	quest.553CBFEE1FF3773A.title: "Sweet Deals"
+	quest.55975EAB3EFBDFD2.quest_subtitle: "24 Silver"
+	quest.55975EAB3EFBDFD2.title: "4x Slime Ball"
+	quest.55FD63A9DABE468B.quest_subtitle: "9 Silver"
+	quest.55FD63A9DABE468B.title: "4x Bramble"
+	quest.56F4ADFC8DB86BFA.quest_desc: ["React all the reagents together with a "]
+	quest.56F4ADFC8DB86BFA.title: "React"
+	quest.572BF9C3AD667A69.quest_desc: ["Again the classical grind comes here."]
+	quest.572BF9C3AD667A69.quest_subtitle: "Contraption 57"
+	quest.572BF9C3AD667A69.title: "Ceramilling"
+	quest.5736452A5C6A319C.quest_desc: ["What would you do if you bricked something? Of course mill it down to a powder."]
+	quest.5736452A5C6A319C.quest_subtitle: "Contraption 57-1"
+	quest.576041A5B3ACFAEF.quest_desc: ["Kill those pesky spiders from this land and receive a bounty for that."]
+	quest.576041A5B3ACFAEF.quest_subtitle: "30 Silver"
+	quest.576041A5B3ACFAEF.title: "Pesky Arthropods"
+	quest.577A18A2CDF91066.quest_desc: ["Can even see the press marks."]
+	quest.577A18A2CDF91066.quest_subtitle: "Contraption 59-2"
+	quest.577A18A2CDF91066.title: "Clean Brickapacitor"
+	quest.577F73962B0DA8AD.quest_subtitle: "16 Silver"
+	quest.577F73962B0DA8AD.title: "4x Cinnabar"
+	quest.578E71008DB5251C.quest_desc: ["Combine all the materials and ores you already know how to obtain, and craft a bronze ingot."]
+	quest.5799D55BB26BA52C.quest_desc: [
+		"Welcome to the Factory Guide!"
+		""
+		"This guide will explain all the processes required to achieve your current end goal: \\n"
+		"The &6&lRotation Mechanism&r"
+		""
+		"This guide is &lnot mandatory&r for progression, although very helpful navigating the recipe madness"
+		""
+		""
+	]
+	quest.5799D55BB26BA52C.title: "And So It Begins!"
+	quest.57D3C69D7F9B7F49.quest_subtitle: "24 Silver"
+	quest.57D3C69D7F9B7F49.title: "8x Nether Quartz"
+	quest.57D690457B087CAB.quest_desc: ["Diorite is composed of many sharp crystals useful for cleansing your rocks, automate it using another Mechanical Extruder."]
+	quest.57D690457B087CAB.quest_subtitle: "Contraption 15-1"
+	quest.57D690457B087CAB.title: "Last Family Member"
+	quest.57EF36B592C45D2C.quest_desc: [
+		"Trains are the cheapest and fastest way to get stuff moving for long distances, you will need quite some sheets to make it happen."
+		""
+		"After hitting the Checkmark above, optional quests will appear in the side bar."
+	]
+	quest.57EF36B592C45D2C.quest_subtitle: "Secondary 1B"
+	quest.57EF36B592C45D2C.title: "Sturdy Production"
+	quest.586B19D70273B10C.quest_desc: ["A turnaround from your regular cobblestone generator, this time using desh it will generate a cubic meter of &omica&r."]
+	quest.586B19D70273B10C.quest_subtitle: "Contraption 54-1"
+	quest.587CDA54F432AA4E.quest_desc: [
+		"To accomplish this subtask, you must travel to the farthest dimension: The End."
+		""
+		"The chorus plants are the key component of the mysterious chromatic compound."
+	]
+	quest.587CDA54F432AA4E.title: "Chromatic endeavours"
+	quest.58965B4FA083AD88.quest_desc: ["Coat the outer layer of the board with insulative plastic."]
+	quest.59D37D0BF8D94515.quest_desc: ["Put work to the oven and make some coke."]
+	quest.59D37D0BF8D94515.title: "Pyrolize"
+	quest.59E4A6163753BC12.quest_desc: ["Cutting even further yields slabs..."]
+	quest.59E4A6163753BC12.quest_subtitle: "Contraption 4-3"
+	quest.59E4A6163753BC12.title: "Cutter of Cut Planks"
+	quest.5A045E7A94C03FC0.quest_desc: ["Pour the steel onto a cast to create the base for the next mechanism."]
+	quest.5A045E7A94C03FC0.title: "Steel Ringing"
+	quest.5A0A02386C57453E.quest_subtitle: "16 Silver"
+	quest.5A0A02386C57453E.title: "2x Scorched Bricks"
+	quest.5A2809890BB83531.quest_desc: ["How gases do not escape the basin remains a mystery, but it is better to not think too much about it."]
+	quest.5A2809890BB83531.title: "Basin Boiler"
+	quest.5A48ACD1E1A2D736.quest_desc: ["Milking can be automating by using a deployer on a cow, a bucket will have to be emptied and re-inserted into the deployer for continous milking."]
+	quest.5A48ACD1E1A2D736.quest_subtitle: "Contraption 29"
+	quest.5A48ACD1E1A2D736.title: "Milked"
+	quest.5A58143EF3AB6555.quest_desc: ["Dive right into teleportation tech, as you can now transport items around anywhere in any dimension with the newly acquired technology."]
+	quest.5A58143EF3AB6555.quest_subtitle: "Secondary"
+	quest.5AF91ED1BD145E5F.quest_desc: ["Copper from thin air, how did we get here?"]
+	quest.5AF91ED1BD145E5F.quest_subtitle: "Contraption 52-3"
+	quest.5AF91ED1BD145E5F.title: "Coppery"
+	quest.5B16B822B33975D7.quest_desc: [
+		"&6De-asphalting&r with propane can remove the asphalt content from the fuel oil."
+		""
+		"The asphalt block can be used to create high-speed roads."
+	]
+	quest.5B16B822B33975D7.title: "De-asphalting"
+	quest.5B24ABF49C5FC109.quest_desc: [
+		"Is cannon? Check"
+		"Uses gunpowder? Check"
+		"Destroys? Wrong! This cannon is different, it builds things instead of taking them down. "
+		"Use a blueprint, a bit of gunpowder and an inventory on the side to build whatever you want"
+	]
+	quest.5B24ABF49C5FC109.quest_subtitle: "15 Silver"
+	quest.5B24ABF49C5FC109.title: "Un-Cannon"
+	quest.5B79FEEAEBB4B319.quest_desc: ["Random water source."]
+	quest.5B79FEEAEBB4B319.title: "Water"
+	quest.5BA6722C2A672672.quest_desc: ["Either use leftover netherrack from mining contraptions, or simply use homeopathy to turn netherrack into even more netherrack!"]
+	quest.5BA6722C2A672672.title: "Nether Rack"
+	quest.5BC9DD08C47121C0.quest_desc: ["Pour the lava over the obsidian powder and press it 2 times to create a sturdy sheet."]
+	quest.5BC9DD08C47121C0.quest_subtitle: "Contraption 10"
+	quest.5BC9DD08C47121C0.title: "Sturdying"
+	quest.5C045FD5A602F0A6.title: "6x Nugget"
+	quest.5C706701136292C2.title: "Pulverize"
+	quest.5CFDD5124A7BD459.quest_desc: ["Oil is the bottom fraction of flash distillation, without the volatile compounds after flash distillation it can proceed into the atmospheric distillation column."]
+	quest.5DEBDBB0F76A8E39.quest_desc: ["Compact the desestabilized redstone using a &6Mechanical Press&r to create this tiny seed, that'll become a large red crystal"]
+	quest.5DEBDBB0F76A8E39.quest_subtitle: "Contraption 17-1"
+	quest.5DEBDBB0F76A8E39.title: "Rose Seeding"
+	quest.5DF1FFE7535BEE4B.quest_subtitle: "11 Silver"
+	quest.5DF1FFE7535BEE4B.title: "8x Sweet Berries"
+	quest.5E29260086D6D44C.quest_desc: ["Refining ores in this modpack may be &eunusual&f, this questline will give you an oversight on the diverse ways to refine your ores."]
+	quest.5E29260086D6D44C.title: "Ores And You"
+	quest.5E6A1F7FDEEB3053.quest_desc: [
+		"The questing is fully optional, but it will help you in a number of tasks:"
+		"&cOrganizing Production&r and &2Trading&r"
+	]
+	quest.5E6A1F7FDEEB3053.title: "Secondly"
+	quest.5F120415541E741D.quest_desc: ["Once more use a &6Deployer&r to add even more teeth, creating a &6Large Cogwheel&r"]
+	quest.5F120415541E741D.quest_subtitle: "Contraption 6-3"
+	quest.5F120415541E741D.title: "Extra Teething"
+	quest.5FFB68365F2E821B.quest_desc: ["Assemble the final mechanism."]
+	quest.5FFB68365F2E821B.quest_subtitle: "Contraption 45"
+	quest.5FFB68365F2E821B.title: "Volatile Deploying"
+	quest.6090224FB9CF8269.quest_subtitle: "24 Silver"
+	quest.6090224FB9CF8269.title: "Expensive Machinery"
+	quest.60A00E53A1607353.quest_desc: ["Run, swim, and climb because we ain't got a bike, yet."]
+	quest.60A00E53A1607353.title: "Triathlon"
+	quest.60A7A7C9FA7514A3.quest_desc: ["A bit conductive but not too much, that's why it resists."]
+	quest.60A7A7C9FA7514A3.title: "Semiconductive"
+	quest.60FEA06B49070E51.quest_desc: ["This magnetic piece will increase the magnetic field created by the inductor, very helpful."]
+	quest.60FEA06B49070E51.title: "Magneticore"
+	quest.6108110497418196.quest_desc: ["Dirty was, but dirt is no more."]
+	quest.6108110497418196.quest_subtitle: "Contraption 61-2"
+	quest.6108110497418196.title: "Undirty Magnelectric Device"
+	quest.61147823CC87F711.quest_desc: [
+		"On most times, players hop directly on advanced equipment, but it is different here, the first inventions show how much you can do with low-level equipment, filtering? expensive. auto-crafting? none. Befriend the belt spaggheti before it consumes you"
+		""
+		"After hitting the Checkmark above, the first Chapter of the Factory Guide will become accessible from the Quest Sidebar."
+	]
+	quest.61147823CC87F711.quest_subtitle: "Chapter 1"
+	quest.61147823CC87F711.title: "Mechanic Assimilation"
+	quest.61F47F24DE8AB1D4.quest_desc: ["Firstly &6spout&r some water onto the crystal..."]
+	quest.61F47F24DE8AB1D4.quest_subtitle: "Contraption 17-2"
+	quest.61F47F24DE8AB1D4.title: "Rose Growth"
+	quest.61FC04DA75F6C60D.title: "Crushing Wheels (1.25x)"
+	quest.6206C032EC0EB78A.quest_subtitle: "16 Silver"
+	quest.6206C032EC0EB78A.title: "8x Copper Ingot"
+	quest.6282C6F32D014D28.quest_subtitle: "8 Silver"
+	quest.6282C6F32D014D28.title: "1x Obsidian"
+	quest.62B8F282B95487F3.quest_desc: [
+		"Most quests are organized in &ocontraptions&r, these are logical blocks to aid you in organizing your factory."
+		""
+		"As always, nothing in this guide is mandatory, you may reorganize them if you so desire."
+	]
+	quest.62B8F282B95487F3.title: "Contraptions"
+	quest.6303106D8E0A3ABD.quest_desc: [
+		"The chapter ahead involves working with lasers, here's a few things you should know:"
+		""
+		"- Lasers require energy, make sure to have enough of it!"
+		"- Lasers are &opowerful&r, stand on front and face death in an instant."
+		"-Lasers have 2 properties: &l&6Power&r and &l&aColor&r. You can change the color of your laser with &cRedstone power&r"
+	]
+	quest.6303106D8E0A3ABD.title: "Lasers!"
+	quest.63091234CD1DDC49.quest_desc: ["Collect 5 samples of the nether flora for further research of this seeminly impossible environment blooming with fungi."]
+	quest.63091234CD1DDC49.quest_subtitle: "25 Silver"
+	quest.63091234CD1DDC49.title: "Nether Botanic Collection"
+	quest.631619EDBE434506.title: "Recycle"
+	quest.63407E78ED94DCF9.quest_desc: ["Press the beans"]
+	quest.63407E78ED94DCF9.quest_subtitle: "Contraption 30-2"
+	quest.63DF805C4CA2FA54.quest_subtitle: "3 Silver"
+	quest.63DF805C4CA2FA54.title: "4x Rotten Flesh"
+	quest.643428B7261FC3FA.quest_subtitle: "8 Silver"
+	quest.643428B7261FC3FA.title: "16x Warped Stem"
+	quest.647796D563859B83.quest_desc: ["Buy this legendary relic to buff your armor with an extra slot."]
+	quest.647796D563859B83.quest_subtitle: "12 Gold + Anvil"
+	quest.647796D563859B83.title: "Unlimited Defense"
+	quest.64F3352725385210.quest_desc: [
+		"Just one last note:"
+		""
+		"The modpack is in constant improvement, always check the latest updates for &5new features&f and &6bug fixes&f, also don't forget our &bDiscord Server&f for some interaction! "
+		""
+		"I hope you enjoy! Happy engineering!"
+	]
+	quest.64F3352725385210.title: "Time to go..."
+	quest.655E2D6AC67987AC.quest_subtitle: "4 Silver"
+	quest.655E2D6AC67987AC.title: "16x Flint"
+	quest.65A3ADBC7B498FE3.quest_desc: ["Sulfuric acid not only can be used to etch copper, it can also serve as an electrolyte, just not a great one..."]
+	quest.65A3ADBC7B498FE3.quest_subtitle: "Contraption 53-4"
+	quest.65A3ADBC7B498FE3.title: "Electrolyte"
+	quest.65C29BD4394DC2BB.quest_desc: [
+		"One must overcharge the chromatic compound with light to obtain what is essentially solid light."
+		""
+		"Accomplishing this will either consume a plethora of lights, or something stronger than solid light itself..."
+		""
+		"Perhaps a &lstar&r would suffice."
+	]
+	quest.65C29BD4394DC2BB.quest_subtitle: " "
+	quest.65C29BD4394DC2BB.title: "Essence of light"
+	quest.66107B39B6257697.quest_desc: ["You now have the Logistic Mechanism. With it, you gain access to all of Create’s logistics — use it in moderation."]
+	quest.661D4CE5A41F0079.quest_desc: ["This is just the tip of the iceberg of transmutation technology, try exotic recipes and you will be greatly compensated."]
+	quest.661D4CE5A41F0079.title: "Transmutation maze"
+	quest.665344D0E292B115.quest_subtitle: "Contraption 51-3"
+	quest.665344D0E292B115.title: "Irony Traces"
+	quest.668BA7CCEDC37181.quest_subtitle: "8 Silver"
+	quest.668BA7CCEDC37181.title: "32x Limestone"
+	quest.675C395B2074C24C.quest_desc: [
+		"Bring the &6Mechanism Base&r along with &6Cogwheels&r, &6Large Cogwheels&r and &6Andesite Alloy&r into the final contraption of this chapter."
+		""
+		"&6Deploy&r both cogwheels and alloy into the base, finally, use a &6Mechanical Press&r to assemble the &l&dRotation Mechanism&r"
+	]
+	quest.675C395B2074C24C.quest_subtitle: "Contraption 7"
+	quest.675C395B2074C24C.title: "Deploy, Deploy, Deploy."
+	quest.688094E68417A7E6.quest_subtitle: "8 Silver"
+	quest.688094E68417A7E6.title: "1x Experience"
+	quest.6892AE55581393C6.quest_desc: [
+		"The flowgraph of this guide may suggest that items aren't accessible without automation."
+		""
+		"But be free to use machines from later chapters with a some manual grind."
+	]
+	quest.6892AE55581393C6.title: "Speedrun"
+	quest.68C032BE0D4AF710.quest_desc: ["Buy this pack and go diving right now! Comes with fully filled backtank."]
+	quest.68C032BE0D4AF710.quest_subtitle: "15 Silver"
+	quest.68C032BE0D4AF710.title: "Pro Diving Pack"
+	quest.69275ECFC147E15B.quest_desc: [
+		"With Precision Mechanisms automated, a large number of great tools become accessible. Both for automation and quality of life."
+		""
+		"This will also open up the way for the steel and oil age, industry 2.0!"
+	]
+	quest.69275ECFC147E15B.quest_subtitle: "Milestone"
+	quest.69275ECFC147E15B.title: "Precise Machinery"
+	quest.69680A79A7513674.quest_subtitle: "8 Silver"
+	quest.69680A79A7513674.title: "4x Leather"
+	quest.6988EE9FA809F774.quest_desc: ["Sell uncommon crops for even more profit!"]
+	quest.6988EE9FA809F774.quest_subtitle: "15 Silver"
+	quest.6988EE9FA809F774.title: "Demanding Croprofit"
+	quest.69EF649B1ED3E0F2.quest_subtitle: "4 Silver"
+	quest.69EF649B1ED3E0F2.title: "16x Acacia Log"
+	quest.6A09B720008898E5.quest_desc: ["You know the drill."]
+	quest.6A09B720008898E5.quest_subtitle: "Contraption 51-1"
+	quest.6A09B720008898E5.title: "Cobbling"
+	quest.6A0D07E7BCFDC84A.quest_desc: ["Grind down the netherrack to obtain the hell's version of flour, this is also useful for feeding blazes."]
+	quest.6A0D07E7BCFDC84A.quest_subtitle: "Contraption 27-1"
+	quest.6A0D07E7BCFDC84A.title: "Hell Flour"
+	quest.6AC1CED0D341150E.quest_desc: [
+		"&6Shipments&r are the Automated way to exchange coin for resources. Here you can buy Import Cards for use in the Exchange."
+		""
+		"Each import card comes with a cost up front. Once that is paid you can limitlessly buy the respective goods priced at what's stated in the subtitle."
+		""
+		"Taking on a &6Profession&r gives you access to a more consistent source of income."
+		""
+		"The Profession Cards bought here act as a \"Permit\". All they do is unlock the respective recipes in the Trading Machine. You can absolutely have multiple of these."
+	]
+	quest.6ACF361A63D8457E.title: "Campfire"
+	quest.6B2906589AF69071.quest_subtitle: "8 Silver"
+	quest.6B2906589AF69071.title: "8x Apatite"
+	quest.6B5785E94F8F0EE1.quest_desc: ["Produce the yellow variant of the tube by &6Spouting&r some gold in it."]
+	quest.6B5785E94F8F0EE1.quest_subtitle: "Contraption 19-4"
+	quest.6C3258881A44FA46.quest_desc: ["Do not let be fooled by the sheer size of this chapter's questing. It revolves around creating common materials and distributing them to each of the 4 component's production."]
+	quest.6C3258881A44FA46.title: "Zappin' Start"
+	quest.6C5432493CB78405.quest_desc: [
+		"Unlock new high power machinery to ramp up your production."
+		""
+		"After hitting the Checkmark above, optional quests will appear in the side bar."
+	]
+	quest.6C5432493CB78405.quest_subtitle: "Secondary 4A"
+	quest.6C5432493CB78405.title: "Thermodynamic Expansion"
+	quest.6C86FC851C35282E.quest_desc: ["Butane is the lesser abundant fraction in volatile gas, it is an ingredient in LPG."]
+	quest.6C86FC851C35282E.title: "Butane"
+	quest.6DD4379FE9AE1B6F.quest_desc: [
+		"Your factory may be thousands of blocks away from the nearest sky stone deposit."
+		""
+		"The only way to easily transfer items through huge distances is by train, which will need some amount of brass, sturdy sheets and iron."
+		""
+		"Complete &6Chapter 1B&r to produce the machinery needed for a transport network."
+	]
+	quest.6DD4379FE9AE1B6F.title: "Train Network"
+	quest.6E7750CE254894B4.quest_desc: ["This new branch of technology will allow for compact power generation and pointless wars with your friends!"]
+	quest.6E7750CE254894B4.title: "Chapter 3 Complete!"
+	quest.6E7D547C3BEEFA3A.quest_subtitle: "7 Silver"
+	quest.6E7D547C3BEEFA3A.title: "4x Vines"
+	quest.6E957A7222259ACD.quest_desc: ["Shining a &bblue&r laser on silver will yield this unique and exotic metal, geld. For some reason, it tastes like metal to be around it..."]
+	quest.6E957A7222259ACD.title: "Transform"
+	quest.6E986DBE2535EE36.quest_desc: ["The factory must grow! And it can't stop, get some quick money while we maintain the factory going..."]
+	quest.6E986DBE2535EE36.quest_subtitle: "12 Silver"
+	quest.6E986DBE2535EE36.title: "Coalition"
+	quest.6EA090187D648228.quest_desc: ["Removing sulfur is crucial as it could poison catalysts and damage machinery further in the refinery."]
+	quest.6EA090187D648228.title: "Desulfurizer #3"
+	quest.6EA62E9C1FCAA9C9.quest_subtitle: "8 Silver"
+	quest.6EA62E9C1FCAA9C9.title: "1x Wool"
+	quest.6F268CBBD5B358B9.quest_desc: [
+		"Heavy diesel requires one extra step into becoming refined diesel, that is &6Hydrocracking&r. "
+		""
+		"Cracking is essentially breaking heavy hydrocarbons into light hydrocarbons, in this case, with the aid of hydrogen and a catalyst."
+	]
+	quest.6F268CBBD5B358B9.title: "Diesel Hydrocracking"
+	quest.6F71D92945FAC16E.title: "1x Ore Dust"
+	quest.6FC605221CB21F2E.quest_desc: ["Melt down 3 ingots, these will serve as a catalyst, so, this time automation is not required."]
+	quest.6FC605221CB21F2E.quest_subtitle: "Contraption 48-1"
+	quest.702C4877D3DE961F.quest_desc: ["Sell some empty glassware for quick and easy money."]
+	quest.702C4877D3DE961F.quest_subtitle: "15 Silver"
+	quest.702C4877D3DE961F.title: "Glassware Liquidation"
+	quest.7093258BE7F2C010.quest_desc: ["Only for pro railworkers, comes with one kilometer of track and enough for a simple rail network."]
+	quest.7093258BE7F2C010.quest_subtitle: "4 Gold"
+	quest.7093258BE7F2C010.title: "Railway Pro Kit"
+	quest.70BBDAF3644B10ED.title: "Kinetic Oven"
+	quest.70F3E0AC7223655E.quest_subtitle: "1 Silver"
+	quest.70F3E0AC7223655E.title: "1x Lantern"
+	quest.711E78390CD71082.quest_desc: ["You should have a train for charcoal at this point..."]
+	quest.711E78390CD71082.title: "Carbonize"
+	quest.718B4AEA38DD5EEB.quest_desc: ["If you want to keep the grind away for now, you can buy machines to accelerate your progression."]
+	quest.718B4AEA38DD5EEB.quest_subtitle: "8 Silver"
+	quest.718B4AEA38DD5EEB.title: "Cheap Machines"
+	quest.719BE99EF09045A7.quest_desc: ["Enduring enemies early on is difficult, this armor can protect you for some time until you get better gear, can be upgraded to steel aswell."]
+	quest.719BE99EF09045A7.quest_subtitle: "3 Silver"
+	quest.719BE99EF09045A7.title: "Cheap Armor"
+	quest.719EB0042823754D.quest_subtitle: "me ajuda a te ajudar help me to help you"
+	quest.719EB0042823754D.title: "O Poder Do Roxo!"
+	quest.71B89604C10BA6BD.quest_subtitle: "3 Silver"
+	quest.71B89604C10BA6BD.title: "16x Tuff"
+	quest.71F74B9556AEC85F.quest_desc: ["Sediment buildup over millions of years requires profound cleansing of the rocks, start the process by using an ash solution in a &6Mechanical Mixer&r"]
+	quest.71F74B9556AEC85F.quest_subtitle: "Contraption 14-2"
+	quest.71F74B9556AEC85F.title: "Alien Rock Cleansing"
+	quest.720D9695AAA696C3.quest_subtitle: "8 Silver"
+	quest.720D9695AAA696C3.title: "1x Tree Fertilizer"
+	quest.727B43FD95C4A512.quest_desc: [
+		"The next target of your machinations will be the Electron Tube, deploying it among other ingredients over the rotation mechanism will propel you into the next tier of engineering."
+		""
+		"This is the first large scale production line in the progression, so be ware of even greater upcoming challenges."
+		""
+		"Happy Engineering!"
+	]
+	quest.727B43FD95C4A512.title: "Chapter 2 Start!"
+	quest.7299A14015C4B195.quest_desc: ["The final step is to convert &6Rotation Mechanisms&r into &dPressure Mechanisms&r. This may be done manually for now, later with autocrafters, this can be fully automated."]
+	quest.72A119B48FA97E82.quest_desc: ["This cute cannon may not be able to open a hole in a castle, however it can kill a dragon... And the munition is as cheap as it can get: the food you carry around with you."]
+	quest.72A119B48FA97E82.quest_subtitle: "20 Silver"
+	quest.72A119B48FA97E82.title: "Self Defense Mechanism"
+	quest.72F722A73353093E.quest_subtitle: "4 Silver"
+	quest.72F722A73353093E.title: "1x Rice"
+	quest.730771BF0E2F329D.quest_subtitle: "&5Ultimate Milestone&r"
+	quest.730771BF0E2F329D.title: "&5The End?&f"
+	quest.736FC31210F334F2.quest_desc: [
+		"Write an application telling how will your organization change the world."
+		""
+		"&4Stream chat&f, tell your streamer to write an actual application instead of writing bogus and submitting."
+		""
+		"We raised the money, but also the standards."
+	]
+	quest.736FC31210F334F2.quest_subtitle: "30 Silver"
+	quest.736FC31210F334F2.title: "Investors are Investing"
+	quest.73A8CFEC89D668E6.quest_desc: [
+		"The pre-flash drum uses flash distillation to remove the lightest fractions of petroleum before the main atmospheric distillation."
+		""
+		"Flash distillation separates fluids by pressure rather than heat, therefore, insert steam into the controller along with desalted petroleum."
+		""
+		"Bear in mind that pipes will not connect to the steel tanks in distillation mode, use this for your advantage."
+	]
+	quest.73A8CFEC89D668E6.title: "Pre-Flash Drum"
+	quest.73CF11A2C0D4A9E5.quest_desc: ["You have unlocked the power of the power machines, now with this power go optmize factories before hopping in the new planet."]
+	quest.73CF11A2C0D4A9E5.quest_subtitle: "Milestone"
+	quest.73CF11A2C0D4A9E5.title: "Power Machinery"
+	quest.73E7812C04BE5CFF.quest_desc: ["Also wash red sand with an &6Encased Fan&r to filter the gold pellets within, soon after melt them."]
+	quest.73E7812C04BE5CFF.quest_subtitle: "Contraption 20"
+	quest.73E7812C04BE5CFF.title: "Gold Rush"
+	quest.73F4BDB63821883C.quest_subtitle: "3 Silver"
+	quest.73F4BDB63821883C.title: "4x Sugar Cane"
+	quest.73FCA432DEFC1DED.quest_desc: ["Combine the &o&7andesitic blend&r with &o&bzinc&r to create &6&oAndesite Alloy&r, the base material for all your kinetic endeavours."]
+	quest.73FCA432DEFC1DED.quest_subtitle: "Contraption 5"
+	quest.73FCA432DEFC1DED.title: "Andezinc Mixer"
+	quest.7429AB56C82CB25C.quest_desc: ["Lastly alloy iron and coke to obtain the steel alloy."]
+	quest.7429AB56C82CB25C.quest_subtitle: "Contraption 18-4"
+	quest.7429AB56C82CB25C.title: "Get Alloyed"
+	quest.74F2578D520DAC49.quest_desc: ["Less sulfur also means better fuel performance."]
+	quest.74F2578D520DAC49.title: "Desulfurizer #4"
+	quest.75CCE64B8BFBCF69.title: "Induction Smelter"
+	quest.75DE779C3E9E8E81.title: "1x Ingot"
+	quest.75FB28B253B14876.quest_desc: ["From a humble onset, you'll achieve greatness by thy intelligence."]
+	quest.75FB28B253B14876.title: "From a tree puncher..."
+	quest.76598864ACE6867B.quest_desc: ["We’re almost there — compress everything until it forms a solid block."]
+	quest.76FB4B8873FA74A8.quest_subtitle: "4 Silver"
+	quest.76FB4B8873FA74A8.title: "16x Oak Log"
+	quest.77D4BFD83C7B4F82.quest_desc: ["This time there is not much secret, either kill endermen on buy them out."]
+	quest.77D4BFD83C7B4F82.quest_subtitle: "Contraption 47-1"
+	quest.77D4BFD83C7B4F82.title: "Endless Grind"
+	quest.780E8AE86250C73D.quest_desc: [
+		"Desh can be used as catalyst for the next great goal: &6electronics&r. Create diverse electronic components to produce electric and later digital machines."
+		""
+		"After hitting the Checkmark above, the fourth Chapter of the Factory Guide will become accessible from the Quest Sidebar."
+	]
+	quest.780E8AE86250C73D.quest_subtitle: "Chapter 4"
+	quest.780E8AE86250C73D.title: "Power Processing"
+	quest.78244A6DF8EA141F.quest_subtitle: "7 Silver"
+	quest.78244A6DF8EA141F.title: "4x Willow Vine"
+	quest.783BE4C5C95DD297.quest_desc: ["Sell some basic crops for 10 silver coins"]
+	quest.783BE4C5C95DD297.quest_subtitle: "10 Silver"
+	quest.783BE4C5C95DD297.title: "Croprofit"
+	quest.788484AEA85F4978.quest_desc: ["Redirect a propane line to this section for de-asphalting."]
+	quest.788484AEA85F4978.title: "Propane Solvent"
+	quest.7888F9129E9FE517.quest_desc: [
+		"We need to go Deeper!"
+		""
+		"A steady supply of lava will be a must for scorch brick making, and for scorch mechanisms themselves, you'll probably want a train in the nether or a factory right there..."
+		""
+		"After hitting the Checkmark above, optional quests will appear in the side bar."
+	]
+	quest.7888F9129E9FE517.quest_subtitle: "Secondary 2A"
+	quest.7888F9129E9FE517.title: "Hell Processing"
+	quest.78C29DB493B1B701.quest_desc: ["Crunchy crystals pinki-fy the chocolate, resonance cascade not included."]
+	quest.78C29DB493B1B701.quest_subtitle: "Contraption 31-1"
+	quest.78C29DB493B1B701.title: "Pink Crystal Chocolate"
+	quest.78F2683FDF9C62D9.quest_desc: [
+		"Transport the byproduct waste water from your previous factory into this one, it's better than dumping on a river..."
+		""
+		"You can also generate with a palm tree."
+	]
+	quest.78F2683FDF9C62D9.title: "Not garbage anymore"
+	quest.7920C5415DCC4A11.quest_desc: ["Gasoline is not a singular fraction of petroleum, it is a mixture of many compounds to achieve best fuel performance."]
+	quest.7920C5415DCC4A11.title: "Hydrocracked Gasoline"
+	quest.79A332DDEE5D12FE.quest_subtitle: "7 Silver"
+	quest.79A332DDEE5D12FE.title: "4x Spanish Moss"
+	quest.79D607EC86F741A4.quest_desc: ["Charcoal is a cheap source of carbon and can also be used for pigment!"]
+	quest.79D607EC86F741A4.quest_subtitle: "Contraption 59-1"
+	quest.79D607EC86F741A4.title: "Charcoal"
+	quest.79E7F382504D965F.quest_subtitle: "32 Silver"
+	quest.79E7F382504D965F.title: "8x Lead Ingot"
+	quest.7A4CA5CF1CEFE8CA.quest_desc: ["&6Spout&r molten iron over a block of glass to produce a casing for the &otubes&r."]
+	quest.7A4CA5CF1CEFE8CA.quest_subtitle: "Contraption 19-2"
+	quest.7A7E7AF244BF2259.quest_desc: ["Don't demolish your old factories, they'll be put into test in the final delivery, every step of the process is linked to the last one, so you will want to restructure your foundations as as you get new &6*shiny technology*"]
+	quest.7A7E7AF244BF2259.title: "Thirdly"
+	quest.7A80B449DD525F7D.quest_desc: ["Congratulations! You have just finished Chapter 2b! Now you may not worry about food, forever."]
+	quest.7A80B449DD525F7D.quest_subtitle: "Contraption 32"
+	quest.7A80B449DD525F7D.title: "Chapter 2B Complete!"
+	quest.7B0B8F7CA8DD7432.quest_desc: ["Clay is an essential part of almost every chapter, incredibly useful for ceramics, bindings, etc..."]
+	quest.7B0B8F7CA8DD7432.quest_subtitle: "Contraption 51-5"
+	quest.7B0B8F7CA8DD7432.title: "Clayton"
+	quest.7B4A431D5930B0F9.quest_desc: ["Can be used to make a nice insulating shell for your precious ceramic capacitors."]
+	quest.7B4A431D5930B0F9.quest_subtitle: "Contraption 57-2"
+	quest.7B56EFFB4E69C63D.quest_desc: ["The soul separated from the sand can now be further tortured for increased shareholder value."]
+	quest.7B56EFFB4E69C63D.quest_subtitle: "Contraption 23-1"
+	quest.7B86CDFAEE2EAD0D.quest_desc: ["Niter, also known as saltpeter or potassium nitrate, can be unrealistically taken from dirt and make most of the gunpowder."]
+	quest.7B86CDFAEE2EAD0D.quest_subtitle: "Contraption 34-2"
+	quest.7C08D832EEA6483E.quest_desc: ["Use a &6Kiln&r to melt down andesite into andesite blend for mixing."]
+	quest.7C08D832EEA6483E.quest_subtitle: "Contraption 2-2"
+	quest.7C08D832EEA6483E.title: "Kinetic Burning"
+	quest.7C47EB918D24A315.quest_subtitle: "32 Silver"
+	quest.7C47EB918D24A315.title: "16x Seared Stone"
+	quest.7C47F1567965A5DE.quest_desc: ["Burn the charcoal in a &6Mechanical Oven&r, all that's left are ashes, so wake up Mr. Freeman, wake up and smell the ashes."]
+	quest.7C47F1567965A5DE.quest_subtitle: "Contraption 13-3"
+	quest.7C47F1567965A5DE.title: "Automatic Bonfiring"
+	quest.7C5FCC8E94C3D498.quest_subtitle: "8 Silver"
+	quest.7C5FCC8E94C3D498.title: "4x Niter"
+	quest.7C6435C9ACEFA985.title: "Induction Smelter"
+	quest.7C969FDB65165999.quest_desc: ["In the edge of \"I made it up\" and actual industrial processes."]
+	quest.7C969FDB65165999.title: "Inert"
+	quest.7CD3D075A2C03DD2.quest_desc: ["Crushing obsidian into powder requires a loop to fully grind the obsidian."]
+	quest.7CD3D075A2C03DD2.quest_subtitle: "Contraption 9-3"
+	quest.7CD3D075A2C03DD2.title: "Crushing Looper"
+	quest.7CEECCE931AFBD11.quest_desc: ["Still have your sticks? Perfect! Now take all of them and turn them into dust — you’re going to need plenty of organic material from here on out!"]
+	quest.7D22E40B56B54A84.quest_subtitle: "3 Silver"
+	quest.7D22E40B56B54A84.title: "16x Calcite"
+	quest.7D2CA161E369E971.quest_subtitle: "3 Silver"
+	quest.7D2CA161E369E971.title: "16x Copper Shingles"
+	quest.7D39082B4300E6F4.title: "Kinetic Oven"
+	quest.7D6BC99CCCB29924.quest_desc: ["This journey won't be easy without being prepared with the basics, here are some of the essential machines to progress into automation."]
+	quest.7D6BC99CCCB29924.title: "Preparations"
+	quest.7D872F933F45809B.quest_desc: [
+		"Pressure Machinery is certainly needed for the progression, however, it's full automation is fully optional, but fully recommended."
+		""
+		"After hitting the Checkmark above, optional quests will appear in the side bar."
+	]
+	quest.7D872F933F45809B.quest_subtitle: "Secondary 1A"
+	quest.7D872F933F45809B.title: "Sap Gaming"
+	quest.7DF7AB0501717B99.title: "Rework"
+	quest.7E0FF9A2B11B63B8.quest_desc: ["Shocking! Discharging the crystal into the skystone makes redstone! How original."]
+	quest.7E0FF9A2B11B63B8.quest_subtitle: "Contraption 16-3"
+	quest.7E5BC41A120BDC34.quest_desc: ["These copper rods will turn into the terminals for connecting the components into the actual board. True Thru Hole."]
+	quest.7E5BC41A120BDC34.title: "Terminals"
+	quest.7E5FEF9DFE88E273.quest_subtitle: "4 Silver"
+	quest.7E5FEF9DFE88E273.title: "4x Barley"
+	quest.7E731B1828E6925C.quest_subtitle: "4 Silver"
+	quest.7E731B1828E6925C.title: "16x Birch Log"
+	quest.7EABB23C5C6218F7.quest_desc: ["This piece of clay basically glues everything together inside the resistor."]
+	quest.7EABB23C5C6218F7.title: "Binding of Resistor"
+	quest.7EEC92FEA597272F.quest_desc: ["The newly extracted resin can now be processed."]
+	quest.7EEC92FEA597272F.quest_subtitle: "Contraption 8-3"
+	quest.7F5AB6D3CF3BC396.quest_desc: ["Pressing the heavy oil residue yields petroleum coke, replacing a previously unautomatable ingredient in steel."]
+	quest.7F5AB6D3CF3BC396.title: "Delayed Coking"
+	quest.7FAF53ED1A6FE99E.quest_subtitle: "1 Silver"
+	quest.7FAF53ED1A6FE99E.title: "16x Cobblestone"
+	quest.7FC4D1E69377271D.quest_desc: [
+		"Congrats! Now you have a passive supply of Precision Mechanisms. Think of all the options you have access to!"
+		""
+		"After cleaning up and briefly scanning for bottlenecks, go ahead and check back with the Overview section."
+	]
+	quest.7FC4D1E69377271D.title: "Chapter 2 Complete!"
+	quest.7FD1691711FA169F.quest_subtitle: "5 Silver"
+	quest.7FD1691711FA169F.title: "8x Bamboo"
+	quest.7FD22E964BC59A3A.quest_desc: ["Fantastic Work! You have mastered the challenges of the nether; you couldn't be more well-prepared for the upcoming Assembly Line."]
+	quest.7FD22E964BC59A3A.title: "Chapter 2A Complete!"
+	quest.7FF09369AE5B37A0.title: "1x Raw Ore"
+	task.002032AE65148DBD.title: "Automated"
+	task.009197105F43EE59.title: "Done"
+	task.0182ABFFCE9556DD.title: "Done"
+	task.01DD4C0D7836A01B.title: "Automated"
+	task.022B5817DB551FAA.title: "Automated"
+	task.025F0365D53A9847.title: "Automated"
+	task.02FA53051D623509.title: "Automated"
+	task.0348DD36052C8B1D.title: "Automated"
+	task.0359823024BFA9F4.title: "Any #minecraft:planks"
+	task.036BD6F297FC5973.title: "Automated"
+	task.04AD0244D9AD7B72.title: "Automated"
+	task.0534437B5695E3CC.title: "Automated"
+	task.05DDA1591DC9692C.title: "Done"
+	task.0625E7C98C2281C0.title: "Automated"
+	task.0693E79D9F668E69.title: "Swimming"
+	task.099FFF89413CBD69.title: "Automated"
+	task.09AE46E3C89127E0.title: "Chapter 3 Start!"
+	task.0A9B1428BC6F7778.title: "Automated"
+	task.0B72F1A44E58A5A7.title: "Automated"
+	task.0C3128C8CA451A88.title: "Unlock Chapter 3B"
+	task.0DA92CA9A123AD5D.title: "Aknowleged"
+	task.0DB4E4B4A41445F8.title: "Aknowleged"
+	task.0E36D3BF28EB2DDE.title: "Automated"
+	task.0E52C83C9619A6BE.title: "Automated"
+	task.0F6DB8FCC5C16A94.title: "Automated"
+	task.0FF38BBE3B19D9C2.title: "Complete Chapter 2"
+	task.1050D0630F8A5E22.title: "Automated"
+	task.1157FDBE86B0FF93.title: "Automated"
+	task.11818E20FA9EE362.title: "Automated"
+	task.12168AF666D98918.title: "Automated"
+	task.125A9E4D59DA92FF.title: "Automated"
+	task.12CFC84D3F01F49F.title: "Complete Bonus 2A"
+	task.1353A7E2F2637B55.title: "Automated"
+	task.13ABA90197E2653F.title: "Automated"
+	task.1473F890A2018F9C.title: "Automated"
+	task.1601B823B0D5AB1C.title: "Automated"
+	task.160A4B609960F9CB.title: "Automated"
+	task.1652CB6C64D910FD.title: "Automated"
+	task.16D3186DA29557E2.title: "Automated"
+	task.17A322E2474637CD.title: "Automated"
+	task.17F5826780E170D0.title: "Automated"
+	task.1834D6B65DB3BB48.title: "Automated"
+	task.183D3C861D73661B.title: "Any #minecraft:logs"
+	task.18FD21CD52B7F1C1.title: "Automated"
+	task.19EB662DCA394703.title: "Automated"
+	task.1A24FAE20B578CC2.title: "Automated"
+	task.1D781155F62AF296.title: "Automated"
+	task.1D7C84803766FD04.title: "Automated"
+	task.1D9E1A9EB47E1D7A.title: "Automated"
+	task.1F5A647329CEB074.title: "Complete Bonus 2B"
+	task.1FB00AA66548299C.title: "Automated"
+	task.209277DFECF40580.title: "Automated"
+	task.209ECBC32AC466E8.title: "Automated"
+	task.20E99F58E2319059.title: "Automated"
+	task.214DB99A627A6689.title: "Automated"
+	task.214F623C75A92809.title: "Shipments"
+	task.21753CBB528EAADF.title: "Unlock Bonus 3A"
+	task.219681BEB000C930.title: "Automated"
+	task.225BEE371C25E916.title: "Any #c:stripped_logs"
+	task.22FF303235CCCE27.title: "Find Skystone"
+	task.233A16D2C53578E0.title: "automated"
+	task.235B4E5F326BC176.title: "Automated"
+	task.24A052954CC4304E.title: "Automated"
+	task.256958FDA4350613.title: "Automated"
+	task.25D9F75B44333CD1.title: "Complete Chapter 3"
+	task.2638B6CA90CD2E08.title: "Automated"
+	task.2650AD3F94ECF2A7.title: "Automated"
+	task.26E9D6D0DE6132D4.title: "Automated"
+	task.2746113B0E842F5A.title: "Automated"
+	task.2777A3203F3676C7.title: "Automated"
+	task.27B07858A6018539.title: "Complete Secondary 1a"
+	task.27E65842F3FC296C.title: "Automated"
+	task.280565D8BE31D2EA.title: "Automated"
+	task.286BADB87ADB8F1C.title: "Automated"
+	task.287ED3FA986796B9.title: "Automated"
+	task.28C41C062843C2CA.title: "Unlock Chapter 2"
+	task.29B78BB983BE39FC.title: "Automated"
+	task.29DD41B88DA78ACA.title: "Automated"
+	task.2A9404BE0F298989.title: "Automated"
+	task.2B261D8A44226679.title: "Automated"
+	task.2D717898A9E99AC0.title: "Automated"
+	task.2E17712605227B6C.title: "Automated"
+	task.2E22CA533E238585.title: "Automated"
+	task.2F6FEDBB1BDCB36C.title: "Unlock Chapter 4"
+	task.2FDD5AFD194E3578.title: "Any #minecraft:logs"
+	task.30609735BDA37412.title: "Automated"
+	task.3095AF90757EA8AA.title: "Automated"
+	task.309E72A7068227DA.title: "Automated"
+	task.31C116FDDC36CBE8.title: "Automated"
+	task.31DDDED7C3A18520.title: "Automated"
+	task.326577E6B3BE53B3.title: "Automated"
+	task.3288FFB5F1D9311B.title: "aknowleged"
+	task.32B87628F2969EB8.title: "Automated"
+	task.332417F3AE46C42B.title: "Automated"
+	task.340F6CB97B66CD1B.title: "Automated"
+	task.34C54664AB22ECFD.title: "Automated"
+	task.350FFBD33D29D05D.title: "Climbing"
+	task.3555FD6EA8F8DCC5.title: "Automated"
+	task.356F4B9A9F29C0E1.title: "Automated"
+	task.3587DFBFD7C31290.title: "Automated"
+	task.3685DEAE7018900F.title: "Automated"
+	task.37B148236DC436A2.title: "Automated"
+	task.37BB7D202E712503.title: "Automated"
+	task.38ABAE686606C105.title: "automated"
+	task.38B4DC54ED14C013.title: "Automated"
+	task.38D16EE235A88EA7.title: "Unlock Bonus 2B"
+	task.38E73589848A2E3B.title: "Automated"
+	task.39047E578C2B5C6F.title: "Unlock Chapter 4B"
+	task.3907E9A8AC7ED178.title: "Any #c:raw_materials"
+	task.3A323185739E9129.title: "Automated"
+	task.3AB336044FFD3A43.title: "Automated"
+	task.3AC59E20E3122EB2.title: "Automated"
+	task.3BDB6D2A6AC3776E.title: "Complete Secondary 1b"
+	task.3BEC577B5B431B67.title: "Automated"
+	task.3C5FE29042C17538.title: "Automated"
+	task.3DA9015FF1E8CD30.title: "Automated"
+	task.3DEBA9536D7E5F40.title: "Automated"
+	task.3F229170BA8C6DCE.title: "Automated"
+	task.3F2FE363A6730390.title: "Automated"
+	task.3FB9705853938183.title: "Automated"
+	task.4162F391CBC5028A.title: "Automated"
+	task.4185F38DD73A6FE2.title: "Automated"
+	task.4271164BEEF096DF.title: "Automated"
+	task.427EF8926CAFA096.title: "Automated"
+	task.43953DAC3482D4BB.title: "Automated"
+	task.43BBC388993CD4B5.title: "Automated"
+	task.43C6E5ADE52CE877.title: "Complete Chapter 2B"
+	task.44831176CB3C26D6.title: "Observe Any Log"
+	task.44B8CD98C0AB6C2C.title: "Automated"
+	task.44FCF5527F72FD5D.title: "Unlock Bonus 4B"
+	task.45A63C9122BF91B8.title: "Automated"
+	task.464682D9092A6B1D.title: "Automated"
+	task.469935D19D6A5BDD.title: "Automated"
+	task.46BF3E7A823B8BA3.title: "Automated"
+	task.471606F04061749A.title: "Automated"
+	task.4748953AE79EB5B7.title: "Automated"
+	task.47514C2AAFA9C3C4.title: "Automated"
+	task.4814BD5027E5FD29.title: "Automated"
+	task.48DB6FC232C201D5.title: "Automated"
+	task.48E652D2F95661E0.title: "Automated"
+	task.48F6B0AB6A93AD30.title: "Molten Iron Bucket"
+	task.49A1C92DD50F6DE5.title: "automated"
+	task.49D01A6D74931DD9.title: "Automated"
+	task.4A04DF0B104C0CAB.title: "Automated"
+	task.4A1667B2CF2F898F.title: "Automated"
+	task.4A1D7B266C967C51.title: "Automated"
+	task.4A7D9B25D8D1A314.title: "Automated"
+	task.4B3947CAC6E1D82E.title: "Complete Chapter 4"
+	task.4BA486A23E9FD3AE.title: "Automated"
+	task.4BD6DBBD2DF166D3.title: "Automated"
+	task.4D03A526B844FF77.title: "Automated"
+	task.4D88228713B76EC4.title: "Automated"
+	task.4DC8401029AFAB82.title: "unlock "
+	task.4F2B2E6DF8CAE794.title: "Automated"
+	task.4FFD688308B097FB.title: "Automated"
+	task.513F5E41CE37A494.title: "Aknowleged"
+	task.525A455E88DF8747.title: "Automated"
+	task.53454C88FF102D09.title: "Automated"
+	task.53B320B396503BA4.title: "unlock"
+	task.53E8CE0CA1DF328E.title: "Automated"
+	task.558A25C046E7228F.title: "Automated"
+	task.563F6D1A64EC6F8C.title: "Any #minecraft:logs"
+	task.570062261F5B8323.title: "Automated"
+	task.5715E5391FDF63BC.title: "Automated"
+	task.577CEE16D64E8F11.title: "Automated"
+	task.57859D03F79815B2.title: "Automated"
+	task.5786D1CDCFC7CF8C.title: "Automated"
+	task.57CE37E700D92887.title: "Automated"
+	task.585BE608CC065057.title: "Automated"
+	task.58AA56590DC1A62C.title: "Automated"
+	task.5908497949517A8E.title: "Automated"
+	task.591DCE5124A2C4C6.title: "Complete Chapter 1"
+	task.596ACBBAAE20681E.title: "Automated"
+	task.59730E52FE4E1A19.title: "Automated"
+	task.59AA99EBBE644D5F.title: "Automated"
+	task.59ABB61749AE043A.title: "Automated"
+	task.59B9A83ADF0ACCB8.title: "Automated"
+	task.5A16000B1B1BBE2B.title: "Automated"
+	task.5A449EF0B76721D7.title: "Automated"
+	task.5A66577A02B6A237.title: "Complete Chapter 4A"
+	task.5A8DF2D8553904BF.title: "Unlock Chapter 1"
+	task.5BBF863C6FF8EFBB.title: "Automated"
+	task.5C2000D1678B4896.title: "Automated"
+	task.5C7AEC35288BD987.title: "Automated"
+	task.5CADBAF7CAD2B3B7.title: "Automated"
+	task.5CD909E6FD20D6E4.title: "Automated"
+	task.5D38A6D45AC1EDDD.title: "Automated"
+	task.5E288E6DFCC2CEA4.title: "Automated"
+	task.5E676D2CC5975AEA.title: "Automated"
+	task.5E9C04BC5A8DB459.title: "Automated"
+	task.5F0E2C373A6A6983.title: "Automated"
+	task.5F34323D1457ADF6.title: "Automated"
+	task.5F4A4B669C1A115D.title: "Aknowleged"
+	task.600F22C2959E9C3B.title: "Automated"
+	task.607A284FA5833DA9.title: "Automated"
+	task.609EFE269887DF31.title: "Automated"
+	task.60FEB43AA1F0EC18.title: "Automated"
+	task.61A44338C020C2CD.title: "Automated"
+	task.62263EB8FF0A6F44.title: "Automated"
+	task.625D065139849C70.title: "Automated"
+	task.62C0544ADF5E7795.title: "Automated"
+	task.6341672246BC564B.title: "automated"
+	task.6370578A24EF9D3E.title: "Automated"
+	task.63F3877902E01590.title: "Automated"
+	task.64B405696E96FFCD.title: "Automated"
+	task.64DA2B088AC5F579.title: "Automated"
+	task.65328F6A305DE9E5.title: "Automated"
+	task.65AB59FC5A0FB646.title: "Automated"
+	task.65EEE10FDB6FDB97.title: "Complete Chapter 4B"
+	task.66A27366098C82A4.title: "Automated"
+	task.66F586C5A5CDAADB.title: "Automated"
+	task.6753429E98E580F4.title: "Automated"
+	task.67BD3BF5A94408A7.title: "Automated"
+	task.67F4D326696126CD.title: "Unlock Bonus 2B"
+	task.681DACF11F193771.title: "Unlock Bonus 1A"
+	task.6822266D058EA63E.title: "Automated"
+	task.683C088558516F65.title: "Automated"
+	task.686E6A5A13545BBF.title: "Automated"
+	task.68870CF284A89954.title: "Automated"
+	task.698C434EC72C47A0.title: "Automated"
+	task.69F7ADBE17EFCA43.title: "Automated"
+	task.6A7E0B666C691376.title: "Automated"
+	task.6AA98FC4680D6521.title: "Automated"
+	task.6B765C2DAD5E1096.title: "Automated"
+	task.6B80756AABDD37BC.title: "Automated"
+	task.6B898FCA45D600B4.title: "Forest Seed"
+	task.6BA9DC8828FB6355.title: "Automated"
+	task.6C7CD4361F998FC6.title: "Automated"
+	task.6CBF0FE31DFEC5A0.title: "Automated"
+	task.6D9261354CB0E481.title: "Automated"
+	task.6D9D56D78CF6651A.title: "Complete Bonus 3B"
+	task.6E60CAEB9B29DF9F.title: "Automated"
+	task.7015FA496760E7DC.title: "Copper Can (Molten Iron)"
+	task.7083B8FA631CF245.title: "Automated"
+	task.71A1C2D82009C191.title: "Automated"
+	task.71F725B338681043.title: "soon available"
+	task.721CBD4B8CECEBF9.title: "Unlock Bonus 2B"
+	task.73382953C5AD7EB8.title: "Automated"
+	task.73DEF6FF2FA988EF.title: "I Want Heads"
+	task.74228EEA60FEC01B.title: "Automated"
+	task.74D2C321B2176675.title: "Automated"
+	task.74D50E2FA488DA46.title: "Automated"
+	task.74E775A8523D106C.title: "Done"
+	task.752F3520E5CA3D68.title: "Automated"
+	task.754AAB44D7AC4D94.title: "Automated"
+	task.76A7A8DDB4279510.title: "Automated"
+	task.7765DEB8D3FCB4B4.title: "Automated"
+	task.7820064ECCCB74C6.title: "Automated"
+	task.783257519872A5D0.title: "Automated"
+	task.784F7FB5192D5C78.title: "Automated"
+	task.78714BA1137C5DF1.title: "Automated"
+	task.78BFCCE400870B9F.title: "Automated"
+	task.79744DCCB52AA7F5.title: "Any #minecraft:logs"
+	task.7A194578829237BE.title: "Automated"
+	task.7B0827D7F90DEE9D.title: "Automated"
+	task.7B7DABD5AD6DE83A.title: "Automated"
+	task.7BD0C634EC365E05.title: "Automated"
+	task.7CAF02C31F552018.title: "Automated"
+	task.7D6D26490D623465.title: "Copper Can (Molten Iron)"
+	task.7E4785727F478623.title: "Automated"
+	task.7E5CD514BDEF8A4F.title: "Any #minecraft:wooden_slabs"
+	task.7E670A813CC2C6DD.title: "Automated"
+	task.7E6A15A16914EABD.title: "Automated"
+	task.7F400B45865F3EA3.title: "Automated"
+	task.7FFE3EC72FCBBF9A.title: "Automated"
+}

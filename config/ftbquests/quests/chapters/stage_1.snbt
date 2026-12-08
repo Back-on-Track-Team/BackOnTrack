@@ -3,12 +3,14 @@
 	default_quest_shape: "diamond"
 	filename: "stage_1"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:rotation_mechanism"
+	icon: {
+		id: "kubejs:rotation_mechanism"
+	}
 	id: "45AEDCD3B795E95A"
 	images: [
 		{
 			height: 2.0d
-			hover: ["Factory Investments"]
+			id: "7B5C053274E03D23"
 			image: "kubejs:textures/gui/shelf_smol.png"
 			rotation: 0.0d
 			width: 6.0d
@@ -17,6 +19,7 @@
 		}
 		{
 			height: 4.0d
+			id: "06D9027A7D928429"
 			image: "kubejs:textures/images/chapter1.png"
 			rotation: 0.0d
 			width: 20.0d
@@ -29,164 +32,113 @@
 	quests: [
 		{
 			dependencies: ["5799D55BB26BA52C"]
-			description: [
-				"The first and best contraption to kickstart the automation revolution is an automatic tree farm!"
-				""
-				"A simple tree farm can be made with a &6Mechanical Bearing&r, some &6Mechanical Saws&r and &6Deployers&r."
-				""
-				"The farm will not only provide crafting material, but also food and fuel for your industrialization."
-				""
-				"&lTip: only press the checkmarck once the item has been &o&6automated&r"
-			]
 			hide_dependency_lines: true
-			icon: "minecraft:spruce_log"
+			icon: {
+				id: "minecraft:oak_log"
+			}
 			id: "2CB570195DA7E106"
 			shape: "diamond"
-			subtitle: "Contraption 1"
 			tasks: [
 				{
-					id: "2CE84BAB16018E31"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "minecraft:logs"
-						}
+					icon: {
+						id: "minecraft:oak_log"
 					}
-					only_from_crafting: false
-					title: "Any #minecraft:logs"
+					id: "563F6D1A64EC6F8C"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "5F0E2C373A6A6983"
-					title: "Automated"
 					type: "checkmark"
 				}
+				{
+					id: "183D3C861D73661B"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
 			]
-			title: "Automatic Forest"
 			x: 2.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["5799D55BB26BA52C"]
-			description: [
-				"As the name implies, &6&oandesite alloy&r requires &7&oandesite&r."
-				""
-				"A factory cannot be manually fed forever, to automate andesite production, use a &6Mechanical Extruder&r."
-			]
 			hide_dependency_lines: true
-			icon: "minecraft:andesite"
+			icon: {
+				id: "minecraft:andesite"
+			}
 			id: "106C6DFDCB97327C"
-			subtitle: "Contraption 2-1"
 			tasks: [
 				{
 					consume_items: false
 					id: "5E14AA73F8E1AFE4"
-					item: "minecraft:andesite"
+					item: { count: 1, id: "minecraft:andesite" }
 					type: "item"
 				}
 				{
 					id: "29B78BB983BE39FC"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Stone Replicator"
 			x: 4.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2CB570195DA7E106"]
-			description: [
-				"Automatic processing of wood is required for a fully automated factory."
-				""
-				"The first step is stripping the logs in an upward facing &6Mechanical Saw&r."
-			]
-			icon: "minecraft:stripped_spruce_log"
+			icon: {
+				id: "minecraft:stripped_oak_log"
+			}
 			id: "532EFE32C3A515B5"
-			subtitle: "Contraption 4-1"
 			tasks: [
 				{
-					id: "53006D3936A3820C"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:stripped_logs"
-						}
-					}
-					title: "Any #forge:stripped_logs"
+					id: "225BEE371C25E916"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:stripped_logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "356F4B9A9F29C0E1"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Log Stripper"
 			x: 2.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["532EFE32C3A515B5"]
-			description: [
-				"Cut even further for &6planks&r..."
-				""
-				"This time you will need to split for 3 different paths."
-			]
-			icon: "minecraft:spruce_planks"
+			icon: {
+				id: "minecraft:oak_planks"
+			}
 			id: "19921941321965A4"
-			subtitle: "Contraption 4-2"
 			tasks: [
 				{
-					id: "04D4FB03F3118AFC"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "minecraft:planks"
-						}
-					}
-					title: "Any #minecraft:planks"
+					id: "0359823024BFA9F4"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "19EB662DCA394703"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Plank Cutter"
 			x: 2.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["19921941321965A4"]
-			description: ["Cutting even further yields slabs..."]
-			icon: "minecraft:spruce_slab"
+			icon: {
+				id: "minecraft:oak_slab"
+			}
 			id: "59E4A6163753BC12"
-			subtitle: "Contraption 4-3"
 			tasks: [
 				{
-					id: "6D5B894276285C20"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "minecraft:slabs"
-						}
-					}
-					title: "Any #minecraft:slabs"
+					id: "7E5CD514BDEF8A4F"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:wooden_slabs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "235B4E5F326BC176"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Cutter of Cut Planks"
 			x: 1.0d
 			y: 8.0d
 		}
@@ -195,24 +147,22 @@
 				"2E7021512C3B8841"
 				"7C08D832EEA6483E"
 			]
-			description: ["Combine the &o&7andesitic blend&r with &o&bzinc&r to create &6&oAndesite Alloy&r, the base material for all your kinetic endeavours."]
-			icon: "create:andesite_alloy"
+			icon: {
+				id: "create:andesite_alloy"
+			}
 			id: "73FCA432DEFC1DED"
-			subtitle: "Contraption 5"
 			tasks: [
 				{
 					consume_items: false
 					id: "4F50D847118D6E62"
-					item: "create:andesite_alloy"
+					item: { count: 1, id: "create:andesite_alloy" }
 					type: "item"
 				}
 				{
 					id: "6AA98FC4680D6521"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Andezinc Mixer"
 			x: 5.5d
 			y: 8.0d
 		}
@@ -223,49 +173,38 @@
 				"378374260932467B"
 				"73FCA432DEFC1DED"
 			]
-			description: [
-				"Bring the &6Mechanism Base&r along with &6Cogwheels&r, &6Large Cogwheels&r and &6Andesite Alloy&r into the final contraption of this chapter."
-				""
-				"&6Deploy&r both cogwheels and alloy into the base, finally, use a &6Mechanical Press&r to assemble the &l&dRotation Mechanism&r"
-			]
-			icon: "kubejs:rotation_mechanism"
+			icon: {
+				id: "kubejs:rotation_mechanism"
+			}
 			id: "675C395B2074C24C"
-			subtitle: "Contraption 7"
 			tasks: [
 				{
 					consume_items: false
 					id: "68B67FDC410885B3"
-					item: "kubejs:rotation_mechanism"
+					item: { count: 1, id: "kubejs:rotation_mechanism" }
 					type: "item"
 				}
 				{
 					id: "34C54664AB22ECFD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Deploy, Deploy, Deploy."
 			x: 4.0d
 			y: 11.0d
 		}
 		{
 			dependencies: ["5A8DF2D8553904BF"]
-			description: [
-				"Welcome to the Factory Guide!"
-				""
-				"This guide will explain all the processes required to achieve your current end goal: \\n"
-				"The &6&lRotation Mechanism&r"
-				""
-				"This guide is &lnot mandatory&r for progression, although very helpful navigating the recipe madness"
-				""
-				""
-			]
 			hide_until_deps_complete: true
-			icon: "create:wrench"
+			icon: {
+				id: "create:wrench"
+			}
 			id: "5799D55BB26BA52C"
 			rewards: [{
 				id: "49A9C8798141C302"
-				item: "create:builders_tea"
+				item: {
+					count: 1
+					id: "create:builders_tea"
+				}
 				type: "item"
 			}]
 			shape: "diamond"
@@ -274,36 +213,40 @@
 				id: "1B5F1E9F5EE6EB2C"
 				type: "checkmark"
 			}]
-			title: "And So It Begins!"
 			x: 4.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["675C395B2074C24C"]
-			description: [
-				"Congratulations, you have finished &lChapter 1&r.\\n\\nThe passive income of &6Rotation Mechanisms&r is bound to accelerate the pace of automation."
-				""
-				"Before moving on, check back through your factory and search for any major bottlenecks."
-				"It'd be a shame if a really efficient andesitic blend generator is held back only by the zinc not coming in quickly enough."
-			]
-			icon: "gearbox:kinetic_machine"
+			icon: {
+				id: "gearbox:kinetic_machine"
+			}
 			id: "3F45DFEF31838A00"
 			rewards: [
 				{
 					count: 16
 					id: "30E03E42611E5613"
-					item: "kubejs:rotation_mechanism"
+					item: {
+						count: 1
+						id: "kubejs:rotation_mechanism"
+					}
 					type: "item"
 				}
 				{
 					id: "006F556964FDC753"
-					item: "minecraft:redstone"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
 					random_bonus: 4
 					type: "item"
 				}
 				{
 					id: "641C2EF6193736A1"
-					item: "minecraft:iron_ingot"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
 					random_bonus: 4
 					type: "item"
 				}
@@ -314,108 +257,92 @@
 				{
 					consume_items: false
 					id: "2D4BB6A2E22A86E3"
-					item: "gearbox:kinetic_machine"
+					item: { count: 1, id: "gearbox:kinetic_machine" }
 					type: "item"
 				}
 				{
 					id: "209277DFECF40580"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Chapter 1 Complete!"
 			x: 4.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["5799D55BB26BA52C"]
-			description: [
-				"The flowgraph of this guide may suggest that items aren't accessible without automation."
-				""
-				"But be free to use machines from later chapters with a some manual grind."
-			]
-			icon: "ae2:speed_card"
+			icon: {
+				id: "ae2:speed_card"
+			}
 			id: "6892AE55581393C6"
 			shape: "diamond"
 			tasks: [{
 				id: "4DC18CB3A19686E5"
 				type: "checkmark"
 			}]
-			title: "Speedrun"
 			x: 6.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["5799D55BB26BA52C"]
-			description: [
-				"The igneous brother of andesite is also required for the production of &oAndesite Alloy&r"
-				""
-				"You can also produce &cGranite&r with &6Mechanical Extruders&r"
-			]
 			hide_dependency_lines: true
-			icon: "minecraft:granite"
+			icon: {
+				id: "minecraft:granite"
+			}
 			id: "501BEE898CF72C5B"
-			subtitle: "Contraption 3-1"
 			tasks: [
 				{
 					consume_items: false
 					id: "6C9129CE6FB2DAAA"
-					item: "minecraft:granite"
+					item: { count: 1, id: "minecraft:granite" }
 					type: "item"
 				}
 				{
 					id: "49A1C92DD50F6DE5"
-					title: "automated"
 					type: "checkmark"
 				}
 			]
-			title: "Stone Replicator #2"
 			x: 5.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["501BEE898CF72C5B"]
-			description: ["The tiny portion of &bAsurine&r contained in &cgranite&r can be extracted by milling with a &6Millstone&r"]
-			icon: "kubejs:asurine_bits"
+			icon: {
+				id: "kubejs:asurine_bits"
+			}
 			id: "2487B7A0428E624C"
-			subtitle: "Contraption 3-2"
 			tasks: [
 				{
 					consume_items: false
 					id: "329F7A550D362F67"
-					item: "kubejs:asurine_bits"
+					item: { count: 1, id: "kubejs:asurine_bits" }
 					type: "item"
 				}
 				{
 					id: "6341672246BC564B"
-					title: "automated"
 					type: "checkmark"
 				}
 			]
-			title: "Granitic milling"
 			x: 5.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2487B7A0428E624C"]
-			description: ["To further down purify the zinc content of asurine, wash it using a &6Mechanical Fan&r with &bWater&r"]
-			icon: "create:zinc_nugget"
+			icon: {
+				id: "create:zinc_nugget"
+			}
 			id: "2E7021512C3B8841"
-			subtitle: "Contraption 3-3"
 			tasks: [
 				{
 					consume_items: false
 					id: "69FDC8DB1463BB7A"
-					item: "create:zinc_nugget"
+					item: { count: 1, id: "ftbmaterials:zinc_nugget" }
 					type: "item"
 				}
 				{
 					id: "233A16D2C53578E0"
-					title: "automated"
 					type: "checkmark"
 				}
 			]
-			title: "Azure Washing"
 			x: 5.5d
 			y: 5.5d
 		}
@@ -424,23 +351,21 @@
 				"19921941321965A4"
 				"330C6063A4E78765"
 			]
-			description: ["Use a &6Deployer&r to insert teeth onto a &7&oshaft&r to create a &6Cogwheel&r"]
-			icon: "create:cogwheel"
+			icon: {
+				id: "create:cogwheel"
+			}
 			id: "267DD6A6E01F3B26"
-			subtitle: "Contraption 6-2"
 			tasks: [
 				{
 					id: "3D7540C2D2D55F5B"
-					item: "create:cogwheel"
+					item: { count: 1, id: "create:cogwheel" }
 					type: "item"
 				}
 				{
 					id: "5BBF863C6FF8EFBB"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Teething"
 			x: 4.0d
 			y: 9.5d
 		}
@@ -449,161 +374,177 @@
 				"19921941321965A4"
 				"267DD6A6E01F3B26"
 			]
-			description: ["Once more use a &6Deployer&r to add even more teeth, creating a &6Large Cogwheel&r"]
-			icon: "create:large_cogwheel"
+			icon: {
+				id: "create:large_cogwheel"
+			}
 			id: "5F120415541E741D"
-			subtitle: "Contraption 6-3"
 			tasks: [
 				{
 					id: "1F92D4C8C97B6C50"
-					item: "create:large_cogwheel"
+					item: { count: 1, id: "create:large_cogwheel" }
 					type: "item"
 				}
 				{
 					id: "7E4785727F478623"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Extra Teething"
 			x: 2.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["73FCA432DEFC1DED"]
-			description: ["The &6Rotation Mechanism&r production demands &6Cogwheels&r, which in turn require &6Shafts&r, saw &7&oandesite alloy&r in an upwards facing &6Mechanical Saw&r to produce shafts."]
-			icon: "create:shaft"
+			icon: {
+				id: "create:shaft"
+			}
 			id: "330C6063A4E78765"
-			subtitle: "Contraption 6-1"
 			tasks: [
 				{
 					id: "318E66111D02E9C6"
-					item: "create:shaft"
+					item: { count: 1, id: "create:shaft" }
 					type: "item"
 				}
 				{
 					id: "3DA9015FF1E8CD30"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Shifting Alloy"
 			x: 4.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["5799D55BB26BA52C"]
-			description: ["If you want to keep the grind away for now, you can buy machines to accelerate your progression."]
 			hide_dependency_lines: true
-			icon: "kubejs:andesite_machine"
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "718B4AEA38DD5EEB"
 			rewards: [{
 				count: 5
 				id: "754E1E6C48D39C13"
-				item: "gearbox:kinetic_machine"
+				item: {
+					count: 1
+					id: "gearbox:kinetic_machine"
+				}
 				type: "item"
 			}]
 			shape: "diamond"
-			subtitle: "8 Silver"
 			tasks: [{
 				consume_items: true
 				count: 8L
-				icon: { Count: 8, id: "thermal:silver_coin" }
+				icon: {
+					components: {
+						"ftbquests:missing_item": "8x thermal:silver_coin"
+					}
+					id: "ftbquests:missing_item"
+				}
 				id: "0F58372CBE6CC0C0"
-				item: "thermal:silver_coin"
+				item: { components: { "ftbquests:missing_item": "thermal:silver_coin" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			title: "Cheap Machines"
 			x: -4.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["718B4AEA38DD5EEB"]
 			hide_dependency_lines: true
-			icon: "kubejs:andesite_machine"
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "05092C227E729611"
 			rewards: [{
 				count: 4
 				id: "043FB5805C0930A7"
-				item: "gearbox:kinetic_machine"
+				item: {
+					count: 1
+					id: "gearbox:kinetic_machine"
+				}
 				type: "item"
 			}]
 			shape: "diamond"
-			subtitle: "16 Silver"
 			tasks: [{
 				consume_items: true
 				count: 16L
-				icon: { Count: 16, id: "thermal:silver_coin" }
+				icon: {
+					components: {
+						"ftbquests:missing_item": "16x thermal:silver_coin"
+					}
+					id: "ftbquests:missing_item"
+				}
 				id: "3D623D6AC2A7DA95"
-				item: "thermal:silver_coin"
+				item: { components: { "ftbquests:missing_item": "thermal:silver_coin" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			title: "Extra Machinery"
 			x: -3.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["05092C227E729611"]
 			hide_dependency_lines: true
-			icon: "kubejs:andesite_machine"
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "6090224FB9CF8269"
 			rewards: [{
 				count: 4
 				id: "2B2EF95550149AEC"
-				item: "gearbox:kinetic_machine"
+				item: {
+					count: 1
+					id: "gearbox:kinetic_machine"
+				}
 				type: "item"
 			}]
 			shape: "diamond"
-			subtitle: "24 Silver"
 			tasks: [{
 				consume_items: true
 				count: 24L
-				icon: { Count: 24, id: "thermal:silver_coin" }
+				icon: {
+					components: {
+						"ftbquests:missing_item": "24x thermal:silver_coin"
+					}
+					id: "ftbquests:missing_item"
+				}
 				id: "7AEDDACF12DF0CF9"
-				item: "thermal:silver_coin"
+				item: { components: { "ftbquests:missing_item": "thermal:silver_coin" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			title: "Expensive Machinery"
 			x: -1.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["106C6DFDCB97327C"]
-			description: ["Use a &6Kiln&r to melt down andesite into andesite blend for mixing."]
-			icon: "kubejs:andesite_blend"
+			icon: {
+				id: "kubejs:andesite_blend"
+			}
 			id: "7C08D832EEA6483E"
-			subtitle: "Contraption 2-2"
 			tasks: [
 				{
 					id: "1D9BA8FEA65D7C0A"
-					item: "kubejs:andesite_blend"
+					item: { count: 1, id: "kubejs:andesite_blend" }
 					type: "item"
 				}
 				{
 					id: "59ABB61749AE043A"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Kinetic Burning"
 			x: 4.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["59E4A6163753BC12"]
-			description: ["... and now you have a base for your future machinations."]
-			icon: "kubejs:rotation_mechanism_base"
+			icon: {
+				id: "kubejs:rotation_mechanism_base"
+			}
 			id: "378374260932467B"
-			subtitle: "Contraption 4-4"
 			tasks: [
 				{
 					id: "21AA91C94E91E492"
-					item: "kubejs:rotation_mechanism_base"
+					item: { count: 1, id: "kubejs:rotation_mechanism_base" }
 					type: "item"
 				}
 				{
 					id: "0A9B1428BC6F7778"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -612,22 +553,17 @@
 		}
 		{
 			dependencies: ["5799D55BB26BA52C"]
-			description: [
-				"Most quests are organized in &ocontraptions&r, these are logical blocks to aid you in organizing your factory."
-				""
-				"As always, nothing in this guide is mandatory, you may reorganize them if you so desire."
-			]
-			icon: "create:cogwheel"
+			icon: {
+				id: "create:cogwheel"
+			}
 			id: "62B8F282B95487F3"
 			shape: "diamond"
 			tasks: [{
 				id: "31EF7249526AF252"
 				type: "checkmark"
 			}]
-			title: "Contraptions"
 			x: 6.0d
 			y: -1.5d
 		}
 	]
-	title: "&f1&r Mechanic Assimilation"
 }

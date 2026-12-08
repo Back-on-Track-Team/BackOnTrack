@@ -3,10 +3,13 @@
 	default_quest_shape: "diamond"
 	filename: "stage_3b"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:ender_mechanism"
+	icon: {
+		id: "kubejs:ender_mechanism"
+	}
 	id: "74115F735EEC5F67"
 	images: [{
 		height: 2.0d
+		id: "380CDF0F885D0BEC"
 		image: "kubejs:textures/images/chapter3.png"
 		rotation: 0.0d
 		width: 10.0d
@@ -18,33 +21,47 @@
 	quests: [
 		{
 			dependencies: ["54C5900FA1D351E9"]
-			description: ["Quantum Machinery allows for new ways of long range transdimensional transport of items and fluids, however without the same coolness factor of trains..."]
+			icon: {
+				id: "kubejs:enderium_machine"
+			}
 			id: "1800781724560123"
 			rewards: [
 				{
 					count: 8
 					id: "3161CDC9A6FB3259"
-					item: "kubejs:ender_mechanism"
+					item: {
+						count: 1
+						id: "kubejs:ender_mechanism"
+					}
 					random_bonus: 8
 					type: "item"
 				}
 				{
 					count: 5
 					id: "22E52BC773E30D49"
-					item: "thermal:enderium_ingot"
+					item: {
+						components: {
+							"ftbquests:missing_item": "thermal:enderium_ingot"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
 					type: "item"
 				}
 				{
 					count: 3
 					id: "552F45B3D2E964AC"
-					item: "minecraft:ender_pearl"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
 					type: "item"
 				}
 			]
 			size: 1.5d
 			tasks: [{
 				id: "3A178DD51CDC3C31"
-				item: "kubejs:enderium_machine"
+				item: { count: 1, id: "kubejs:enderium_machine" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -52,19 +69,18 @@
 		}
 		{
 			dependencies: ["3D02415BDBC492AA"]
-			description: ["One of the finest materials in the whole world, use wisely."]
-			icon: "thermal:enderium_ingot"
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "2924B038389DFE3D"
-			subtitle: "Contraption 47-4"
 			tasks: [
 				{
 					id: "13221A4CD05B24F7"
-					item: "thermal:enderium_ingot"
+					item: { components: { "ftbquests:missing_item": "thermal:enderium_ingot" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "469935D19D6A5BDD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -73,43 +89,40 @@
 		}
 		{
 			dependencies: ["51F030004DBA106F"]
-			description: ["This time there is not much secret, either kill endermen on buy them out."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "minecraft:ender_pearl"
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
 			id: "77D4BFD83C7B4F82"
-			subtitle: "Contraption 47-1"
 			tasks: [
 				{
 					id: "258C3ECE214532D4"
-					item: "minecraft:ender_pearl"
+					item: { count: 1, id: "minecraft:ender_pearl" }
 					type: "item"
 				}
 				{
 					id: "256958FDA4350613"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Endless Grind"
 			x: -2.5d
 			y: -2.0d
 		}
 		{
 			dependencies: ["316D4E8D569C1441"]
-			description: ["Finally grind down the bits into a fine dust, ready to be turned into enderium."]
-			icon: "ae2:ender_dust"
+			icon: {
+				id: "ae2:ender_dust"
+			}
 			id: "3D02415BDBC492AA"
-			subtitle: "Contraption 47-3"
 			tasks: [
 				{
 					id: "2BCA2EB19D6B52BF"
-					item: "ae2:ender_dust"
+					item: { count: 1, id: "ae2:ender_dust" }
 					type: "item"
 				}
 				{
 					id: "1D781155F62AF296"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -122,19 +135,18 @@
 				"171B8663C68FA3A5"
 				"197F7868DAF44740"
 			]
-			description: ["At last combine the quantified materials to kickstart the tunneling revolution."]
-			icon: "kubejs:ender_mechanism"
+			icon: {
+				id: "kubejs:ender_mechanism"
+			}
 			id: "54C5900FA1D351E9"
-			subtitle: "Contraption &650&r"
 			tasks: [
 				{
 					id: "422ACFBE90E2A553"
-					item: "kubejs:ender_mechanism"
+					item: { count: 1, id: "kubejs:ender_mechanism" }
 					type: "item"
 				}
 				{
 					id: "3AC59E20E3122EB2"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -146,41 +158,38 @@
 				"6FC605221CB21F2E"
 				"17F72BBAC47B3731"
 			]
-			description: ["The end, in a bucket."]
-			icon: "kubejs:endstone_fluid_bucket"
+			icon: {
+				id: "kubejs:endstone_fluid_bucket"
+			}
 			id: "197F7868DAF44740"
-			subtitle: "Contraption 48-3"
 			tasks: [
 				{
 					id: "6B75C1A71FA0D1EE"
-					item: "kubejs:endstone_fluid_bucket"
+					item: { count: 1, id: "kubejs:endstone_fluid_bucket" }
 					type: "item"
 				}
 				{
 					id: "74228EEA60FEC01B"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Liquid Ending"
 			x: -2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2924B038389DFE3D"]
-			description: ["Cut the enderium into a gear, for further machination."]
-			icon: "thermal:enderium_gear"
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "171B8663C68FA3A5"
-			subtitle: "Contraption 47-5"
 			tasks: [
 				{
 					id: "7875CFA87CCC1045"
-					item: "thermal:enderium_gear"
+					item: { components: { "ftbquests:missing_item": "thermal:enderium_gear" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "2746113B0E842F5A"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -189,19 +198,18 @@
 		}
 		{
 			dependencies: ["77D4BFD83C7B4F82"]
-			description: ["Crush the pearls into smaller bits."]
-			icon: "endersdelight:ender_shard"
+			icon: {
+				id: "endersdelight:ender_shard"
+			}
 			id: "316D4E8D569C1441"
-			subtitle: "Contraption 47-2"
 			tasks: [
 				{
 					id: "059F052EDB3B85B5"
-					item: "endersdelight:ender_shard"
+					item: { count: 1, id: "endersdelight:ender_shard" }
 					type: "item"
 				}
 				{
 					id: "125A9E4D59DA92FF"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -210,41 +218,38 @@
 		}
 		{
 			dependencies: ["2A2AEE76BAB22ADD"]
-			description: ["Cast the cast iron without a cast into a casted iron ring."]
-			icon: "kubejs:coal_ring"
+			icon: {
+				id: "kubejs:coal_ring"
+			}
 			id: "0EB3BFB1D2D6D8CC"
-			subtitle: "Contraption 49-2"
 			tasks: [
 				{
 					id: "67ED60C6B5479165"
-					item: "kubejs:coal_ring"
+					item: { count: 1, id: "kubejs:coal_ring" }
 					type: "item"
 				}
 				{
 					id: "309E72A7068227DA"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Dark Ringing"
 			x: -1.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["2775946163E178D8"]
-			description: ["Press the iron into cast iron, the darker brother of steel."]
-			icon: "tfmg:cast_iron_ingot"
+			icon: {
+				id: "createbigcannons:cast_iron_ingot"
+			}
 			id: "2A2AEE76BAB22ADD"
-			subtitle: "Contraption 49-1"
 			tasks: [
 				{
 					id: "611743D54F700A2A"
-					item: "tfmg:cast_iron_ingot"
+					item: { count: 1, id: "createbigcannons:cast_iron_ingot" }
 					type: "item"
 				}
 				{
 					id: "1652CB6C64D910FD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -253,42 +258,40 @@
 		}
 		{
 			dependencies: ["51F030004DBA106F"]
-			description: ["Your usual iron generator goes here."]
 			hide_until_deps_complete: true
-			icon: "minecraft:iron_ingot"
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
 			id: "2775946163E178D8"
 			tasks: [
 				{
 					id: "0C5F0B6A900FBCE3"
-					item: "minecraft:iron_ingot"
+					item: { count: 1, id: "minecraft:iron_ingot" }
 					type: "item"
 				}
 				{
 					id: "754AAB44D7AC4D94"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Iron Ingot"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["51F030004DBA106F"]
-			description: ["The usual cobblestone generator should suffice."]
 			hide_until_deps_complete: true
-			icon: "minecraft:cobblestone"
+			icon: {
+				id: "minecraft:cobblestone"
+			}
 			id: "17F72BBAC47B3731"
-			subtitle: "Contraption 48-2"
 			tasks: [
 				{
 					id: "362F103A61A02C92"
-					item: "minecraft:cobblestone"
+					item: { count: 1, id: "minecraft:cobblestone" }
 					type: "item"
 				}
 				{
 					id: "60FEB43AA1F0EC18"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -297,25 +300,18 @@
 		}
 		{
 			dependencies: ["2924B038389DFE3D"]
-			description: ["Melt down 3 ingots, these will serve as a catalyst, so, this time automation is not required."]
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "6FC605221CB21F2E"
-			subtitle: "Contraption 48-1"
 			tasks: [{
 				consume_items: false
 				id: "7015FA496760E7DC"
-				item: {
-					Count: 1
-					id: "tconstruct:copper_can"
-					tag: {
-						fluid: "tconstruct:molten_enderium"
-					}
-				}
-				title: "Copper Can (Molten Iron)"
+				item: { components: { "ftbquests:missing_item": "tconstruct:copper_can" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -3.5d
 			y: 0.5d
 		}
 	]
-	title: "&f3b&r Tunnel Quantification"
 }

@@ -1,5 +1,5 @@
 {
-  "parent": "thermal:block/frame_base",
+  "parent": "kubejs:block/frame_base",
   "textures": {
     "particle": "kubejs:block/zinc_machine_top",
     "down": "kubejs:block/zinc_machine_bottom",

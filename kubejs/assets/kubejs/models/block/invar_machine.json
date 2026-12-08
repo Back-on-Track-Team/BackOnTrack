@@ -3,7 +3,7 @@
 	"parent": "block/block",
 	"texture_size": [32, 32],
 	"textures": {
-		"3": "thermal:block/machines/machine_top",
+		"3": "kubejs:block/machine_top",
 		"4": "kubejs:block/high_power_machine",
 		"7": "kubejs:block/invar_casing_bottom",
 		"particle": "kubejs:item/inductor_core"

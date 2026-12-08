@@ -40,6 +40,7 @@ const removeByMod = [
   'gearbox',
   'toms_storage',
   'tfmg',
+  "ae2",
   'create_factory_logistics', //voce quer re-colocar o factory logistics, eu nao botei esse mod pq ele esta bugado, ou seja, voce e um idiota se apagar isso.
 ];
 
@@ -61,7 +62,7 @@ const recipeIdsToRemove = [
   TC("smeltery/casting/metal/silver/block"),
   'thermal:machines/refinery/refinery_heavy_oil',
   'thermal:machines/refinery/refinery_light_oil',
-  CR('crafting/kinetics/belt_connector'),
+  //CR('crafting/kinetics/belt_connector'),
   'thermal:rubber_3',
   'thermal:rubber_from_dandelion',
   'thermal:rubber_from_vine',
@@ -217,6 +218,7 @@ const recipeIdsToRemove = [
 ];
 
 const recipeTypesToRemove = [
+  'create_mechanical_extruder:extruding',
   AD("oxygen_loader"),
   AD("oxygen_bubble_distributor"),
   "tconstruct:entity_melting",
@@ -245,6 +247,11 @@ const removeByInput = [
 ];
 
 const removeByOutput = [
+  'hooked:redstone_hook',
+  'hooked:ender_hook',
+  CR('brass_funnel'),
+  CR('brass_tunnel'),
+  CR('brass_hand'),
   "rehooked:red_hook",
   "rehooked:blaze_hook",
   "rehooked:ender_hook",
@@ -252,7 +259,6 @@ const removeByOutput = [
   RW('compressor'),
   RW('sapper'),
   GB('compressor'),
-  GB('sapper'),
   CR('cardboard'),
   CR('pulp'),
   TE('device_nullifier'),
@@ -480,6 +486,15 @@ const native_metals = [
 ];
 
 ServerEvents.recipes((event) => {
+
+  event.remove({ type: 'minecraft:smelting', input: '#c:ores' })
+  event.remove({ type: 'minecraft:smelting', input: '#c:dusts' })
+  event.remove({ type: 'minecraft:smelting', input: '#c:clusters' })
+  event.remove({ type: 'minecraft:smelting', input: '#c:raw_materials' })
+  event.remove({ type: 'minecraft:blasting', input: '#c:ores' })
+  event.remove({ type: 'minecraft:blasting', input: '#c:dusts' })
+  event.remove({ type: 'minecraft:blasting', input: '#c:clusters' })
+  event.remove({ type: 'minecraft:blasting', input: '#c:raw_materials' })
 
   native_metals.forEach(e => {
 		event.remove({ type: MC("smelting"), input: F("#dusts/" + e) })

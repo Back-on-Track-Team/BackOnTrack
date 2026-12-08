@@ -1,4 +1,3 @@
-
 # General mod configuration
 [General]
 	# Enables excessive logging around certain parts of the mod.
@@ -183,7 +182,7 @@
 		# 
 		# Each type will be combined with each material to create a set of allow list entries.
 		# This is mainly a convenience for common ore-based materials.
-		oreTypeAllowList = ["forge:storage_blocks", "forge:ingots", "forge:nuggets"]
+		oreTypeAllowList = ["c:storage_blocks", "c:ingots", "c:nuggets"]
 		# 
 		# Each type will be combined with each material to create a set of allow list entries.
 		# This is mainly a convenience for common ore-based materials.
@@ -219,11 +218,13 @@
 		enableUpgrade = true
 		# 
 		# Renders labels at minimum light level between 0 - 15
-		#Range: 0 ~ 15
+		# Default: 13
+		# Range: 0 ~ 15
 		illuminationLevel = 13
 		# 
 		# Renders labels without upgrade at minimum light level between 0 - 15
-		#Range: 0 ~ 15
+		# Default: 1
+		# Range: 0 ~ 15
 		minIlluminationLevel = 1
 
 	# Collects matching items through its top like a vanilla hopper.
@@ -354,12 +355,6 @@
 # Configuration around integration with third party mods.
 [Integration]
 
-	# Configuration around the CoFH Core mod.
-	# Adds support for a CoFH groups personal key.
-	[Integration.CoFHCore]
-		# Enables CoFH Core integration if mod is present.
-		enable = true
-
 	# Configuration around the FTB Chunks mod.
 	# Improves support for claimed chunks.
 	[Integration.FTBChunks]
@@ -384,4 +379,3 @@
 		# 
 		# When true, does not show current quantities unless quantify key was used
 		respectQuantifyKey = false
-

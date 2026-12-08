@@ -1,0 +1,256 @@
+{
+  "id": "colors",
+  "name": {
+    "translate": "collapsible_groups.group.colors",
+    "fallback": "colors"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "simulated:black_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:green_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:brown_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:blue_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:purple_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:cyan_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:light_gray_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:gray_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:pink_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:lime_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:yellow_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:light_blue_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:magenta_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:orange_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:white_portable_engine"
+      },
+      {
+        "type": "item",
+        "id": "simulated:red_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:green_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:brown_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:blue_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:purple_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:cyan_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:light_gray_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:gray_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:pink_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:lime_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:yellow_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:light_blue_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:magenta_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:orange_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:white_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:copper_handle"
+      },
+      {
+        "type": "item",
+        "id": "simulated:purple_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:cyan_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:light_gray_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:gray_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:pink_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:lime_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:yellow_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:light_blue_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:magenta_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:orange_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:black_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:red_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:green_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:brown_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "simulated:blue_nameplate"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:black_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:red_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:green_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:brown_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:blue_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:purple_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:cyan_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:light_gray_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:gray_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:pink_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:lime_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:yellow_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:light_blue_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:magenta_envelope"
+      },
+      {
+        "type": "item",
+        "id": "aeronautics:orange_envelope"
+      }
+    ]
+  }
+}

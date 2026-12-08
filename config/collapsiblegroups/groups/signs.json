@@ -1,0 +1,436 @@
+{
+  "id": "signs",
+  "name": {
+    "translate": "collapsible_groups.group.signs",
+    "fallback": "signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "farmersdelight:gray_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:black_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:black_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:brown_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:brown_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:red_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:red_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:orange_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:orange_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:yellow_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:yellow_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:empyreal_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:empyreal_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:hellbark_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:hellbark_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:umbran_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:umbran_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:magic_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:magic_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:dead_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:dead_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:willow_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:willow_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:palm_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:palm_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:jacaranda_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:jacaranda_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:mahogany_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:mahogany_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:redwood_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:redwood_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:maple_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:maple_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:pine_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:pine_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:fir_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "biomesoplenty:fir_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:pink_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:pink_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:magenta_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:magenta_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:purple_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:purple_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:blue_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:blue_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_blue_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_blue_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cyan_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cyan_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:green_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:green_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:lime_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:lime_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:gray_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_gray_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_gray_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:white_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:white_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_sign"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_umbran"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:architects_palette/way_sign_twisted"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_redwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_magic"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_jacaranda"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_hellbark"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_fir"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_empyreal"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomesoplenty/way_sign_dead"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_warped"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_crimson"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_cherry"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_acacia"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_jungle"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_birch"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_spruce"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_oak"
+      }
+    ]
+  }
+}

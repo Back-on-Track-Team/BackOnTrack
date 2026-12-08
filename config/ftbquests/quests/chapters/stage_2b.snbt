@@ -3,10 +3,13 @@
 	default_quest_shape: "diamond"
 	filename: "stage_2b"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:logistic_mechanism"
+	icon: {
+		id: "kubejs:logistic_mechanism"
+	}
 	id: "05C7C7CD29EBFAB9"
 	images: [{
 		height: 2.0d
+		id: "05D597BDFD863251"
 		image: "kubejs:textures/images/chapter2.png"
 		rotation: 0.0d
 		width: 10.5d
@@ -18,19 +21,19 @@
 	quests: [
 		{
 			dependencies: ["66107B39B6257697"]
-			description: ["With this machine, you have access to all the recipes available through it, so don’t use it carelessly — it’s quite difficult to make."]
-			icon: "kubejs:logistic_machine"
+			icon: {
+				id: "kubejs:logistic_machine"
+			}
 			id: "2F4948D507C18B70"
 			size: 2.0d
 			tasks: [
 				{
 					id: "13889FD39A9C2899"
-					item: "kubejs:logistic_machine"
+					item: { count: 1, id: "kubejs:logistic_machine" }
 					type: "item"
 				}
 				{
 					id: "5A449EF0B76721D7"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -44,18 +47,18 @@
 				"0C50D46146553240"
 				"578E71008DB5251C"
 			]
-			description: ["You now have the Logistic Mechanism. With it, you gain access to all of Create’s logistics — use it in moderation."]
-			icon: "kubejs:logistic_mechanism"
+			icon: {
+				id: "kubejs:logistic_mechanism"
+			}
 			id: "66107B39B6257697"
 			tasks: [
 				{
 					id: "2628BB4126676203"
-					item: "kubejs:logistic_mechanism"
+					item: { count: 1, id: "kubejs:logistic_mechanism" }
 					type: "item"
 				}
 				{
 					id: "31C116FDDC36CBE8"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -64,18 +67,18 @@
 		}
 		{
 			dependencies: ["4B4CBB7C0D380568"]
-			description: ["Still have your sticks? Perfect! Now take all of them and turn them into dust — you’re going to need plenty of organic material from here on out!"]
-			icon: "thermal:sawdust"
+			icon: {
+				id: "ftbmaterials:saw_dust"
+			}
 			id: "7CEECCE931AFBD11"
 			tasks: [
 				{
-					id: "60014CF192529AE3"
-					item: "thermal:sawdust"
+					id: "1C131F439BB72101"
+					item: { count: 1, id: "ftbmaterials:saw_dust" }
 					type: "item"
 				}
 				{
 					id: "6822266D058EA63E"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -84,19 +87,19 @@
 		}
 		{
 			dependencies: ["072F6BA76ABDAC10"]
-			description: ["Everything starts with basic materials. Look for &6Sticks&r as you explore the world and keep every single one — you’ll need them later."]
 			hide_dependency_lines: true
-			icon: "minecraft:stick"
+			icon: {
+				id: "minecraft:stick"
+			}
 			id: "4B4CBB7C0D380568"
 			tasks: [
 				{
 					id: "6679654B624ECAB5"
-					item: "minecraft:stick"
+					item: { count: 1, id: "minecraft:stick" }
 					type: "item"
 				}
 				{
 					id: "18FD21CD52B7F1C1"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -105,18 +108,18 @@
 		}
 		{
 			dependencies: ["76598864ACE6867B"]
-			description: ["Now comes the final step: cut everything into thin layers and you’ll end up with our precious cardboard."]
-			icon: "create:cardboard"
+			icon: {
+				id: "create:cardboard"
+			}
 			id: "3894987A1FB4E1DA"
 			tasks: [
 				{
 					id: "379C711D478A31A9"
-					item: "create:cardboard"
+					item: { count: 1, id: "create:cardboard" }
 					type: "item"
 				}
 				{
 					id: "7E6A15A16914EABD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -125,18 +128,18 @@
 		}
 		{
 			dependencies: ["32B06467D05542D4"]
-			description: ["We’re almost there — compress everything until it forms a solid block."]
-			icon: "create:bound_cardboard_block"
+			icon: {
+				id: "create:bound_cardboard_block"
+			}
 			id: "76598864ACE6867B"
 			tasks: [
 				{
 					id: "16FA6D59BEC94E9B"
-					item: "create:bound_cardboard_block"
+					item: { count: 1, id: "create:bound_cardboard_block" }
 					type: "item"
 				}
 				{
 					id: "0E52C83C9619A6BE"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -145,18 +148,18 @@
 		}
 		{
 			dependencies: ["4F3A3501CC34253F"]
-			description: ["Great, you already have almost everything. It’s still too damp to work with, though — toss it into a furnace to dry it out and make it uniform."]
-			icon: "kubejs:dry_pulp"
+			icon: {
+				id: "kubejs:dry_pulp"
+			}
 			id: "32B06467D05542D4"
 			tasks: [
 				{
 					id: "67E4429D176598F1"
-					item: "kubejs:dry_pulp"
+					item: { count: 1, id: "kubejs:dry_pulp" }
 					type: "item"
 				}
 				{
 					id: "17A322E2474637CD"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -165,18 +168,18 @@
 		}
 		{
 			dependencies: ["02723E5F073AB1F0"]
-			description: ["You already have the base mixture, but there’s still nothing holding it together. Remember the resin used to make rubber? Great — combine that paste with plenty of resin and you’ll get the raw material we’re looking for."]
-			icon: "kubejs:resin_pulp"
+			icon: {
+				id: "kubejs:resin_pulp"
+			}
 			id: "4F3A3501CC34253F"
 			tasks: [
 				{
 					id: "0CAC8F6E02CC48EF"
-					item: "kubejs:resin_pulp"
+					item: { count: 1, id: "kubejs:resin_pulp" }
 					type: "item"
 				}
 				{
 					id: "1A24FAE20B578CC2"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -185,18 +188,18 @@
 		}
 		{
 			dependencies: ["7CEECCE931AFBD11"]
-			description: ["This is where things start to get messy. Take all the organic material you just processed and soak it until it turns into a wet paste."]
-			icon: "create:pulp"
+			icon: {
+				id: "create:pulp"
+			}
 			id: "02723E5F073AB1F0"
 			tasks: [
 				{
 					id: "1658A90EB82949F1"
-					item: "create:pulp"
+					item: { count: 1, id: "create:pulp" }
 					type: "item"
 				}
 				{
 					id: "471606F04061749A"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -205,19 +208,19 @@
 		}
 		{
 			dependencies: ["072F6BA76ABDAC10"]
-			description: ["You already know how to produce this, so set aside a stockpile and redirect it here."]
 			hide_dependency_lines: true
-			icon: "create:electron_tube"
+			icon: {
+				id: "create:electron_tube"
+			}
 			id: "4B8DEF81CE54A316"
 			tasks: [
 				{
 					id: "56907BAF79010E4E"
-					item: "create:electron_tube"
+					item: { count: 1, id: "create:electron_tube" }
 					type: "item"
 				}
 				{
 					id: "326577E6B3BE53B3"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -228,28 +231,17 @@
 			dependencies: ["072F6BA76ABDAC10"]
 			hide_dependency_lines: true
 			icon: {
-				Count: 1
 				id: "create:super_glue"
-				tag: {
-					Damage: 0
-				}
 			}
 			id: "0C50D46146553240"
 			tasks: [
 				{
 					id: "1E1690C3B0614369"
-					item: {
-						Count: 1
-						id: "create:super_glue"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "create:super_glue" }
 					type: "item"
 				}
 				{
 					id: "214DB99A627A6689"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -262,23 +254,23 @@
 				"057CD05A226E1D88"
 				"03FAC9A5972F0F3B"
 			]
-			description: ["Combine all the materials and ores you already know how to obtain, and craft a bronze ingot."]
-			icon: "alloyed:bronze_ingot"
+			icon: {
+				id: "alloyed:bronze_ingot"
+			}
 			id: "578E71008DB5251C"
 			tasks: [
 				{
 					id: "59EFDB2E88DF0C15"
-					item: "alloyed:bronze_nugget"
+					item: { count: 1, id: "alloyed:bronze_nugget" }
 					type: "item"
 				}
 				{
 					id: "2FE1CA8D1B239194"
-					item: "alloyed:bronze_ingot"
+					item: { count: 1, id: "alloyed:bronze_ingot" }
 					type: "item"
 				}
 				{
 					id: "600F22C2959E9C3B"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -288,17 +280,18 @@
 		{
 			dependencies: ["072F6BA76ABDAC10"]
 			hide_dependency_lines: true
-			icon: "minecraft:copper_ingot"
+			icon: {
+				id: "minecraft:copper_ingot"
+			}
 			id: "6D4542A5DFB651B8"
 			tasks: [
 				{
 					id: "24B9B9B13B819692"
-					item: "minecraft:copper_ingot"
+					item: { count: 1, id: "minecraft:copper_ingot" }
 					type: "item"
 				}
 				{
 					id: "16D3186DA29557E2"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -308,17 +301,18 @@
 		{
 			dependencies: ["072F6BA76ABDAC10"]
 			hide_dependency_lines: true
-			icon: "create:zinc_ingot"
+			icon: {
+				id: "create:zinc_ingot"
+			}
 			id: "057CD05A226E1D88"
 			tasks: [
 				{
 					id: "3903E3604F8A4200"
-					item: "create:zinc_ingot"
+					item: { count: 1, id: "create:zinc_ingot" }
 					type: "item"
 				}
 				{
 					id: "6E60CAEB9B29DF9F"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -327,19 +321,19 @@
 		}
 		{
 			dependencies: ["072F6BA76ABDAC10"]
-			description: ["To get this, you’ll need to crush some netherrack — you should already know where to find it."]
 			hide_dependency_lines: true
-			icon: "create:cinder_flour"
+			icon: {
+				id: "create:cinder_flour"
+			}
 			id: "03FAC9A5972F0F3B"
 			tasks: [
 				{
 					id: "464827A3182976C0"
-					item: "create:cinder_flour"
+					item: { count: 1, id: "create:cinder_flour" }
 					type: "item"
 				}
 				{
 					id: "2E17712605227B6C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -347,5 +341,4 @@
 			y: 4.5d
 		}
 	]
-	title: "&f2b&r Logistics Boost"
 }

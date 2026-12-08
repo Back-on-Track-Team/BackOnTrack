@@ -3,12 +3,14 @@
 	default_quest_shape: "diamond"
 	filename: "stage_4"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:power_mechanism"
+	icon: {
+		id: "kubejs:power_mechanism"
+	}
 	id: "2FDA7DFC0C684E58"
 	images: [
 		{
 			height: 2.0d
-			hover: ["High Voltage"]
+			id: "1D3F945C7D4758D1"
 			image: "createdeco:textures/block/palettes/decal/yellow_decal.png"
 			rotation: 0.0d
 			width: 2.0d
@@ -17,7 +19,7 @@
 		}
 		{
 			height: 2.0d
-			hover: ["Potential Harm"]
+			id: "4B4DF759BAF22DA0"
 			image: "createdeco:textures/block/palettes/decal/black_decal.png"
 			rotation: 0.0d
 			width: 2.0d
@@ -26,7 +28,7 @@
 		}
 		{
 			height: 4.0d
-			hover: ["chapter 4"]
+			id: "0EFBE4E98E466F84"
 			image: "kubejs:textures/images/chapter4.png"
 			rotation: 0.0d
 			width: 20.0d
@@ -39,61 +41,66 @@
 	quests: [
 		{
 			dependencies: ["780E8AE86250C73D"]
-			description: ["Do not let be fooled by the sheer size of this chapter's questing. It revolves around creating common materials and distributing them to each of the 4 component's production."]
 			hide_until_deps_complete: true
-			icon: "kubejs:explosive_mechanism"
+			icon: {
+				id: "kubejs:explosive_mechanism"
+			}
 			id: "6C3258881A44FA46"
 			size: 2.0d
 			tasks: [{
 				id: "7EDB86424742184C"
 				type: "checkmark"
 			}]
-			title: "Zappin' Start"
 			x: 0.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: [
-				"Plastic is the main resource used in the new assembly lines."
-				""
-				"The oil deposits may be enough for now, but in the future renewable ways of producing it will be required."
-			]
-			icon: "kubejs:plastic"
+			icon: {
+				id: "kubejs:plastic"
+			}
 			id: "49DBAD39FC47605C"
 			tasks: [{
 				id: "0DA92CA9A123AD5D"
-				title: "Aknowleged"
 				type: "checkmark"
 			}]
-			title: "Plastically"
 			x: 0.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["3E67BA828E888EC5"]
-			description: ["Unfathomable job! The new power machine unlocks a range of new possibilities, and opens the way to lasers."]
 			hide_until_deps_visible: true
-			icon: "kubejs:power_machine"
+			icon: {
+				id: "kubejs:power_machine"
+			}
 			id: "4E549678E05D7FA8"
 			rewards: [
 				{
 					count: 16
 					id: "0592F316F23CCF08"
-					item: "kubejs:power_mechanism"
+					item: {
+						count: 1
+						id: "kubejs:power_mechanism"
+					}
 					random_bonus: 16
 					type: "item"
 				}
 				{
 					count: 16
 					id: "09BBF5E725A90CDD"
-					item: "createaddition:connector"
+					item: {
+						count: 1
+						id: "createaddition:connector"
+					}
 					type: "item"
 				}
 				{
 					count: 32
 					id: "5F49B09B1FDB6047"
-					item: "createaddition:gold_spool"
+					item: {
+						count: 1
+						id: "createaddition:gold_spool"
+					}
 					type: "item"
 				}
 			]
@@ -102,10 +109,9 @@
 			tasks: [{
 				consume_items: false
 				id: "16ECBFD01F1B11DD"
-				item: "kubejs:power_machine"
+				item: { count: 1, id: "kubejs:power_machine" }
 				type: "item"
 			}]
-			title: "Chapter 4 Complete!"
 			x: 0.0d
 			y: 37.5d
 		}
@@ -118,25 +124,23 @@
 				"6108110497418196"
 				"201402493BBB283C"
 			]
-			description: ["The whole factory converges as you enter the electronic phase of progression, the future shines ahead of you."]
-			icon: "kubejs:power_mechanism"
+			icon: {
+				id: "kubejs:power_mechanism"
+			}
 			id: "3E67BA828E888EC5"
 			size: 2.0d
-			subtitle: "Contraption 63"
 			tasks: [
 				{
 					consume_items: false
 					id: "681B767EBFC1C30B"
-					item: "kubejs:power_mechanism"
+					item: { count: 1, id: "kubejs:power_mechanism" }
 					type: "item"
 				}
 				{
 					id: "69F7ADBE17EFCA43"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Analog Circuitry"
 			x: 0.0d
 			y: 33.5d
 		}
@@ -145,28 +149,24 @@
 				"1B692F49BB495B9A"
 				"430006C9D3CFD042"
 			]
-			description: ["As shocking as it may be, this tesla coil can do serious shocking, it can turn that piece of cast iron into a full blown magnet."]
 			id: "4960207A06C7E636"
 			shape: "diamond"
-			subtitle: "Contraption 55/56"
 			tasks: [{
 				consume_items: false
 				id: "021393C5B5FF0AF3"
-				item: "createaddition:tesla_coil"
+				item: { count: 1, id: "createaddition:tesla_coil" }
 				type: "item"
 			}]
-			title: "Inducing: &6Teslas&r!"
 			x: -3.0d
 			y: 21.5d
 		}
 		{
 			dependencies: ["278539C35D960C51"]
-			description: ["Coat the outer layer of the board with insulative plastic."]
 			hide_dependency_lines: true
 			id: "58965B4FA083AD88"
 			tasks: [{
 				id: "51C3E408887B7A1C"
-				item: "petrochem:plastic_bucket"
+				item: { count: 1, id: "petrochem:plastic_bucket" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -174,89 +174,81 @@
 		}
 		{
 			dependencies: ["0F0E47D59BFEB77C"]
-			description: ["Can even see the press marks."]
-			icon: "kubejs:ceramic_capacitor"
+			icon: {
+				id: "kubejs:ceramic_capacitor"
+			}
 			id: "577A18A2CDF91066"
-			subtitle: "Contraption 59-2"
 			tasks: [
 				{
 					id: "144B83C6F4C7C183"
-					item: "kubejs:ceramic_capacitor"
+					item: { count: 1, id: "kubejs:ceramic_capacitor" }
 					type: "item"
 				}
 				{
 					id: "04AD0244D9AD7B72"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Clean Brickapacitor"
 			x: -1.5d
 			y: 31.5d
 		}
 		{
 			dependencies: ["20F23B79D5F7B70E"]
-			description: ["Successfully power washed resistor."]
-			icon: "kubejs:resistor"
+			icon: {
+				id: "kubejs:resistor"
+			}
 			id: "3CB6C1CA88F0CBE2"
-			subtitle: "Contraption 49-2"
 			tasks: [
 				{
 					id: "29EBF5733F7A5B0D"
-					item: "kubejs:resistor"
+					item: { count: 1, id: "kubejs:resistor" }
 					type: "item"
 				}
 				{
 					id: "4A1667B2CF2F898F"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Washed Quasisulator"
 			x: -4.0d
 			y: 31.5d
 		}
 		{
 			dependencies: ["08C16E14AEE5DB20"]
-			description: ["Shiny newly made capacitor."]
-			icon: "kubejs:electrolytic_capacitor"
+			icon: {
+				id: "kubejs:electrolytic_capacitor"
+			}
 			id: "2589FD16FDDC6953"
-			subtitle: "Contraption 60-2"
 			tasks: [
 				{
 					id: "7CCA43C12FEF616C"
-					item: "kubejs:electrolytic_capacitor"
+					item: { count: 1, id: "kubejs:electrolytic_capacitor" }
 					type: "item"
 				}
 				{
 					id: "1601B823B0D5AB1C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Cleansed Capacitor"
 			x: 1.5d
 			y: 31.5d
 		}
 		{
 			dependencies: ["15252FE3C58A3343"]
-			description: ["Dirty was, but dirt is no more."]
-			icon: "kubejs:inductor"
+			icon: {
+				id: "kubejs:inductor"
+			}
 			id: "6108110497418196"
-			subtitle: "Contraption 61-2"
 			tasks: [
 				{
 					id: "134F6848CF35FFAC"
-					item: "kubejs:inductor"
+					item: { count: 1, id: "kubejs:inductor" }
 					type: "item"
 				}
 				{
 					id: "7B7DABD5AD6DE83A"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Undirty Magnelectric Device"
 			x: 4.0d
 			y: 31.5d
 		}
@@ -267,23 +259,21 @@
 				"1EA971556B42BD12"
 				"49FDB6ECC1F20CAF"
 			]
-			description: ["This piece of bri... Capacitor can securely hold a bit of energy in it, useful in many cases."]
-			icon: "kubejs:dirt_ceramic_capacitor"
+			icon: {
+				id: "kubejs:dirt_ceramic_capacitor"
+			}
 			id: "0F0E47D59BFEB77C"
-			subtitle: "Contraption 59-1"
 			tasks: [
 				{
 					id: "5AC06046D6B6E96E"
-					item: "kubejs:dirt_ceramic_capacitor"
+					item: { count: 1, id: "kubejs:dirt_ceramic_capacitor" }
 					type: "item"
 				}
 				{
 					id: "59730E52FE4E1A19"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Brickapacitor"
 			x: -1.5d
 			y: 29.0d
 		}
@@ -293,23 +283,21 @@
 				"60FEA06B49070E51"
 				"5449FAB57D627B5D"
 			]
-			description: ["This device generates electromagnetic fields, can be used in motors, alternators, cool gadgets, and weird electric circuits."]
-			icon: "kubejs:dirt_inductor"
+			icon: {
+				id: "kubejs:dirt_inductor"
+			}
 			id: "15252FE3C58A3343"
-			subtitle: "Contraption 61-1"
 			tasks: [
 				{
 					id: "14091D9D5410CBD5"
-					item: "kubejs:dirt_inductor"
+					item: { count: 1, id: "kubejs:dirt_inductor" }
 					type: "item"
 				}
 				{
 					id: "2E22CA533E238585"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Magnelectric Device"
 			x: 5.5d
 			y: 29.0d
 		}
@@ -320,23 +308,21 @@
 				"60A7A7C9FA7514A3"
 				"7EABB23C5C6218F7"
 			]
-			description: ["A high quality resistor can now be assembled from the materials, at exactly (±5%) 350kΩ"]
-			icon: "kubejs:dirt_resistor"
+			icon: {
+				id: "kubejs:dirt_resistor"
+			}
 			id: "20F23B79D5F7B70E"
-			subtitle: "Contraption 58-1"
 			tasks: [
 				{
 					id: "79EA4285208912C1"
-					item: "kubejs:dirt_resistor"
+					item: { count: 1, id: "kubejs:dirt_resistor" }
 					type: "item"
 				}
 				{
 					id: "4271164BEEF096DF"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Quasisulator"
 			x: -5.5d
 			y: 29.0d
 		}
@@ -347,241 +333,212 @@
 				"3E5E54C79E0F1585"
 				"3A4D6F9BDD149EF5"
 			]
-			description: ["This capacitor can hold a ton of energy, truly a lot, but there's a catch: use it wrongly and it explodes."]
-			icon: "kubejs:dirt_electrolytic_capacitor"
+			icon: {
+				id: "kubejs:dirt_electrolytic_capacitor"
+			}
 			id: "08C16E14AEE5DB20"
-			subtitle: "Contraption 60-1"
 			tasks: [
 				{
 					id: "490F92DCE1395E90"
-					item: "kubejs:dirt_electrolytic_capacitor"
+					item: { count: 1, id: "kubejs:dirt_electrolytic_capacitor" }
 					type: "item"
 				}
 				{
 					id: "0534437B5695E3CC"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Boomer Capacitor"
 			x: 1.5d
 			y: 29.0d
 		}
 		{
 			dependencies: ["32A4925F476AF97E"]
-			description: ["In this case the plastic will insulate and serve as an ourter casing."]
 			hide_dependency_lines: true
 			id: "372B49AA8F00707B"
 			tasks: [{
 				id: "52409485B461EEC6"
-				item: "kubejs:plastic"
+				item: { count: 1, id: "kubejs:plastic" }
 				type: "item"
 			}]
-			title: "Insucasing"
 			x: 3.5d
 			y: 26.5d
 		}
 		{
 			dependencies: ["370E2874A398E456"]
-			description: ["These copper rods will turn into the terminals for connecting the components into the actual board. True Thru Hole."]
 			hide_dependency_lines: true
 			id: "7E5BC41A120BDC34"
 			tasks: [{
 				id: "1AEE6EADEBB1B46E"
-				item: "createaddition:copper_rod"
+				item: { count: 1, id: "createaddition:copper_rod" }
 				type: "item"
 			}]
-			title: "Terminals"
 			x: -1.0d
 			y: 26.5d
 		}
 		{
 			dependencies: ["4675B02BF0D4C34D"]
-			description: ["Both capacitor types rely on very close plates that store energy because they are close, but not so close that the energy flows through."]
 			hide_dependency_lines: true
 			id: "3E5E54C79E0F1585"
 			tasks: [{
 				id: "05F822A5A360A828"
-				item: "create:copper_sheet"
+				item: { count: 1, id: "create:copper_sheet" }
 				type: "item"
 			}]
-			title: "Conduction Area"
 			x: 1.0d
 			y: 26.5d
 		}
 		{
 			dependencies: ["41DFDBF803C96569"]
-			description: ["This magnetic piece will increase the magnetic field created by the inductor, very helpful."]
 			hide_dependency_lines: true
 			id: "60FEA06B49070E51"
 			tasks: [{
 				id: "0696B25DE2D07B44"
-				item: "kubejs:inductor_core"
+				item: { count: 1, id: "kubejs:inductor_core" }
 				type: "item"
 			}]
-			title: "Magneticore"
 			x: 3.5d
 			y: 30.0d
 		}
 		{
 			dependencies: ["235FD291165EE222"]
-			description: ["This rough sheet has a lot more area than normal sheets, and why is this good? Well, more area means more capacity, which also means bigger booms."]
 			hide_dependency_lines: true
 			id: "3A4D6F9BDD149EF5"
 			tasks: [{
 				id: "283B55716AC04D20"
-				item: "kubejs:rough_sheet"
+				item: { count: 1, id: "kubejs:rough_sheet" }
 				type: "item"
 			}]
-			title: "Roughly Enough Area"
 			x: 3.5d
 			y: 28.5d
 		}
 		{
 			dependencies: ["7B4A431D5930B0F9"]
-			description: ["Milled brick is used in the outer shell of the ceramic capacitor component."]
 			hide_dependency_lines: true
 			id: "1EA971556B42BD12"
 			tasks: [{
 				id: "6B83F74E90037399"
-				item: "kubejs:ceramic_powder"
+				item: { count: 1, id: "kubejs:ceramic_powder" }
 				type: "item"
 			}]
-			title: "Ceramics"
 			x: -3.0d
 			y: 28.5d
 		}
 		{
 			dependencies: ["32A4925F476AF97E"]
-			description: ["For this time the plastic will be the base of the resistor component."]
 			hide_dependency_lines: true
 			id: "552FD6D527EA2CE3"
 			tasks: [{
 				id: "2BAC806DE957695A"
-				item: "kubejs:plastic"
+				item: { count: 1, id: "kubejs:plastic" }
 				type: "item"
 			}]
-			title: "Polymer Base"
 			x: -3.0d
 			y: 30.0d
 		}
 		{
 			dependencies: ["2B16EE336CC23F70"]
-			description: ["Rolling a piece of wire around the core will allow it to generate a big and strong electromagnetic field around it."]
 			hide_dependency_lines: true
 			id: "5449FAB57D627B5D"
 			tasks: [{
 				id: "26DBB836D235C2E2"
-				item: "createaddition:copper_wire"
+				item: { count: 1, id: "createaddition:copper_wire" }
 				type: "item"
 			}]
-			title: "Rollover"
 			x: 6.5d
 			y: 26.5d
 		}
 		{
 			dependencies: ["53B8F626824C1ED8"]
-			description: ["A bit conductive but not too much, that's why it resists."]
 			hide_dependency_lines: true
 			id: "60A7A7C9FA7514A3"
 			tasks: [{
 				id: "1C58032FCA4842DB"
-				item: "kubejs:carbon_sheet"
+				item: { count: 1, id: "kubejs:carbon_sheet" }
 				type: "item"
 			}]
-			title: "Semiconductive"
 			x: -4.5d
 			y: 26.5d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["This piece of clay basically glues everything together inside the resistor."]
 			hide_dependency_lines: true
 			id: "7EABB23C5C6218F7"
 			tasks: [{
 				id: "4162241405F5D7FB"
-				item: "minecraft:clay_ball"
+				item: { count: 1, id: "minecraft:clay_ball" }
 				type: "item"
 			}]
-			title: "Binding of Resistor"
 			x: -6.5d
 			y: 26.5d
 		}
 		{
 			dependencies: ["411D59426F3D3B98"]
-			description: ["Use the mica's insulating properties to make ceramic capacitors."]
 			hide_dependency_lines: true
 			id: "49FDB6ECC1F20CAF"
 			tasks: [{
 				id: "65F917FC027AFC75"
-				item: "kubejs:mica_sheet"
+				item: { count: 1, id: "kubejs:mica_sheet" }
 				type: "item"
 			}]
-			title: "Insulativing"
 			x: -3.0d
 			y: 26.5d
 		}
 		{
 			dependencies: ["4960207A06C7E636"]
-			description: ["A rough surface means more area, more area is more capacity, therefore more powah!"]
-			icon: "kubejs:rough_sheet"
+			icon: {
+				id: "kubejs:rough_sheet"
+			}
 			id: "235FD291165EE222"
-			subtitle: "Contraption 55-2"
 			tasks: [
 				{
 					id: "0695121E9CAEA4C2"
-					item: "kubejs:rough_sheet"
+					item: { count: 1, id: "kubejs:rough_sheet" }
 					type: "item"
 				}
 				{
 					id: "01DD4C0D7836A01B"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Roughly Copper"
 			x: -1.5d
 			y: 23.0d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["After taking a bath in acid, this sheet can proceed to be shocked by the tesla."]
 			hide_dependency_lines: true
-			icon: "kubejs:soaked_sheet"
+			icon: {
+				id: "kubejs:soaked_sheet"
+			}
 			id: "430006C9D3CFD042"
-			subtitle: "Contraption 55-1"
 			tasks: [
 				{
 					id: "6E5809E12A14378D"
-					item: "kubejs:soaked_sheet"
+					item: { count: 1, id: "kubejs:soaked_sheet" }
 					type: "item"
 				}
 				{
 					id: "62263EB8FF0A6F44"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Soaked Sheet"
 			x: -4.5d
 			y: 20.0d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["After getting beaten a bit by a press, this cast iron ingot can be electrified and turn into a full blown magnet."]
 			hide_dependency_lines: true
-			icon: "createbigcannons:cast_iron_ingot"
+			icon: {
+				id: "createbigcannons:cast_iron_ingot"
+			}
 			id: "1B692F49BB495B9A"
-			subtitle: "Contraption 56-1"
 			tasks: [
 				{
 					id: "451A0ECDB19D916D"
-					item: "createbigcannons:cast_iron_ingot"
+					item: { count: 1, id: "createbigcannons:cast_iron_ingot" }
 					type: "item"
 				}
 				{
 					id: "76A7A8DDB4279510"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -590,75 +547,65 @@
 		}
 		{
 			dependencies: ["4960207A06C7E636"]
-			description: ["The cast iron is now magnetic and can be used in the inductor component."]
-			icon: "kubejs:inductor_core"
+			icon: {
+				id: "kubejs:inductor_core"
+			}
 			id: "41DFDBF803C96569"
-			subtitle: "Contraption 56-2"
 			tasks: [
 				{
 					id: "5C8437F036362857"
-					item: "kubejs:inductor_core"
+					item: { count: 1, id: "kubejs:inductor_core" }
 					type: "item"
 				}
 				{
 					id: "570062261F5B8323"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Magneticored"
 			x: -4.5d
 			y: 23.0d
 		}
 		{
 			dependencies: ["513120696EBEEE02"]
-			description: ["What it does? Squishes metals until they turn into a rod, then a wire."]
 			id: "49C384FD09135F64"
 			shape: "diamond"
-			subtitle: "57"
 			tasks: [{
 				id: "3310788A1C0A601B"
-				item: "createaddition:rolling_mill"
+				item: { count: 1, id: "createaddition:rolling_mill" }
 				type: "item"
 			}]
-			title: "Milling: &6Rolls&r!"
 			x: 1.5d
 			y: 21.5d
 		}
 		{
 			dependencies: ["4675B02BF0D4C34D"]
-			description: ["good old copper bar to be processed"]
 			hide_dependency_lines: true
 			id: "513120696EBEEE02"
-			subtitle: "Contraption 57-1"
 			tasks: [{
 				id: "5E81574BDEE95420"
-				item: "minecraft:copper_ingot"
+				item: { count: 1, id: "minecraft:copper_ingot" }
 				type: "item"
 			}]
-			title: "Copper Thinning"
 			x: 1.5d
 			y: 20.0d
 		}
 		{
 			dependencies: ["49C384FD09135F64"]
-			description: ["The component insertion component composed of copper"]
-			icon: "createaddition:copper_rod"
+			icon: {
+				id: "createaddition:copper_rod"
+			}
 			id: "370E2874A398E456"
-			subtitle: "Contraption 57-2"
 			tasks: [
 				{
 					id: "257BEDC729EA1F3B"
-					item: "createaddition:copper_rod"
+					item: { count: 1, id: "createaddition:copper_rod" }
 					type: "item"
 				}
 				{
 					id: "43953DAC3482D4BB"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "A Rod"
 			x: 0.0d
 			y: 23.0d
 		}
@@ -667,94 +614,86 @@
 				"49C384FD09135F64"
 				"370E2874A398E456"
 			]
-			description: ["Flex copper to flex on the electromagnetic fields."]
-			icon: "createaddition:copper_wire"
+			icon: {
+				id: "createaddition:copper_wire"
+			}
 			id: "2B16EE336CC23F70"
-			subtitle: "Contraption 57-3"
 			tasks: [
 				{
 					id: "597729513AFEED71"
-					item: "createaddition:copper_wire"
+					item: { count: 1, id: "createaddition:copper_wire" }
 					type: "item"
 				}
 				{
 					id: "65328F6A305DE9E5"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Flex Copper"
 			x: 3.0d
 			y: 23.0d
 		}
 		{
 			dependencies: ["278539C35D960C51"]
-			icon: "kubejs:plastic"
+			icon: {
+				id: "kubejs:plastic"
+			}
 			id: "32A4925F476AF97E"
-			subtitle: "Contraption 58-3"
 			tasks: [
 				{
 					id: "18B5CCB90F5AB6E8"
-					item: "kubejs:plastic"
+					item: { count: 1, id: "kubejs:plastic" }
 					type: "item"
 				}
 				{
 					id: "7CAF02C31F552018"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Solidification"
 			x: 5.0d
 			y: 23.0d
 		}
 		{
 			dependencies: ["2533C066FCDEF5BA"]
-			description: ["And there you have it, a conductor, but a pretty terrible conductor, and that's what we want."]
-			icon: "kubejs:carbon_sheet"
+			icon: {
+				id: "kubejs:carbon_sheet"
+			}
 			id: "53B8F626824C1ED8"
-			subtitle: "Contraption 56-2"
 			tasks: [
 				{
 					id: "55A125B275016300"
-					item: "kubejs:carbon_sheet"
+					item: { count: 1, id: "kubejs:carbon_sheet" }
 					type: "item"
 				}
 				{
 					id: "596ACBBAAE20681E"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Carbonic Solid"
 			x: 7.5d
 			y: 23.0d
 		}
 		{
 			dependencies: ["79D607EC86F741A4"]
-			description: ["Press charcoal until it turns into a fine sheet of carbon."]
 			id: "2533C066FCDEF5BA"
 			shape: "diamond"
-			subtitle: "Contraption 56"
 			tasks: [{
 				id: "43580CED67BCCD83"
-				item: "create:mechanical_press"
+				item: { count: 1, id: "create:mechanical_press" }
 				type: "item"
 			}]
-			title: "Carbonking"
 			x: 7.5d
 			y: 21.5d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["What would you do if you bricked something? Of course mill it down to a powder."]
 			hide_dependency_lines: true
-			icon: "minecraft:brick"
+			icon: {
+				id: "minecraft:brick"
+			}
 			id: "5736452A5C6A319C"
-			subtitle: "Contraption 57-1"
 			tasks: [{
 				id: "6259E47935330877"
-				item: "minecraft:brick"
+				item: { count: 1, id: "minecraft:brick" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -762,19 +701,18 @@
 		}
 		{
 			dependencies: ["572BF9C3AD667A69"]
-			description: ["Can be used to make a nice insulating shell for your precious ceramic capacitors."]
-			icon: "kubejs:ceramic_powder"
+			icon: {
+				id: "kubejs:ceramic_powder"
+			}
 			id: "7B4A431D5930B0F9"
-			subtitle: "Contraption 57-2"
 			tasks: [
 				{
 					id: "12F317E01BA217BE"
-					item: "kubejs:ceramic_powder"
+					item: { count: 1, id: "kubejs:ceramic_powder" }
 					type: "item"
 				}
 				{
 					id: "1353A7E2F2637B55"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -783,42 +721,39 @@
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["Redirect liquid plastic from your previous factory into this one."]
 			hide_dependency_lines: true
-			icon: "petrochem:plastic_bucket"
+			icon: {
+				id: "petrochem:plastic_bucket"
+			}
 			id: "278539C35D960C51"
-			subtitle: "Contraption 58-2"
 			tasks: [
 				{
 					id: "184E40994192CB84"
-					item: "petrochem:plastic_bucket"
+					item: { count: 1, id: "petrochem:plastic_bucket" }
 					type: "item"
 				}
 				{
 					id: "49D01A6D74931DD9"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Fluid Plastic"
 			x: 5.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["1B600F92F27C8C74"]
-			description: ["A turnaround from your regular cobblestone generator, this time using desh it will generate a cubic meter of &omica&r."]
-			icon: "kubejs:mica_block"
+			icon: {
+				id: "kubejs:mica_block"
+			}
 			id: "586B19D70273B10C"
-			subtitle: "Contraption 54-1"
 			tasks: [
 				{
 					id: "7D3291C672BB502C"
-					item: "kubejs:mica_block"
+					item: { count: 1, id: "kubejs:mica_block" }
 					type: "item"
 				}
 				{
 					id: "332417F3AE46C42B"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -827,19 +762,18 @@
 		}
 		{
 			dependencies: ["586B19D70273B10C"]
-			description: ["Mica is great at not conducting, that's it. Also, it's a type of silica, contains &6silicon&r."]
-			icon: "kubejs:mica_sheet"
+			icon: {
+				id: "kubejs:mica_sheet"
+			}
 			id: "411D59426F3D3B98"
-			subtitle: "Contraption  54-2"
 			tasks: [
 				{
 					id: "22AF74CB02CC318C"
-					item: "kubejs:mica_sheet"
+					item: { count: 1, id: "kubejs:mica_sheet" }
 					type: "item"
 				}
 				{
 					id: "2A9404BE0F298989"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -848,16 +782,14 @@
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: [
-				"Never ask how it happens."
-				""
-				"This time i'm sorry for geology professionals, but desh somehow generates mica out of thin air."
-			]
 			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:molten_desh_bucket"
+			}
 			id: "1B600F92F27C8C74"
 			tasks: [{
 				id: "3FECAB41D317CD16"
-				item: "kubejs:molten_desh_bucket"
+				item: { count: 1, id: "kubejs:molten_desh_bucket" }
 				type: "item"
 			}]
 			x: -6.0d
@@ -865,222 +797,203 @@
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["You know the drill."]
 			hide_dependency_lines: true
-			icon: "minecraft:cobblestone"
+			icon: {
+				id: "minecraft:cobblestone"
+			}
 			id: "6A09B720008898E5"
-			subtitle: "Contraption 51-1"
 			tasks: [
 				{
 					id: "486C7EA8E35A27CA"
-					item: "minecraft:cobblestone"
+					item: { count: 1, id: "minecraft:cobblestone" }
 					type: "item"
 				}
 				{
 					id: "7765DEB8D3FCB4B4"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Cobbling"
 			x: -8.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["6A09B720008898E5"]
-			description: ["Usual grind, you can't mistake this"]
-			icon: "minecraft:gravel"
+			icon: {
+				id: "minecraft:gravel"
+			}
 			id: "19951A07520C3E63"
-			subtitle: "Contraption 51-2"
 			tasks: [
 				{
 					id: "5F44E3A4294F2757"
-					item: "minecraft:gravel"
+					item: { count: 1, id: "minecraft:gravel" }
 					type: "item"
 				}
 				{
 					id: "73382953C5AD7EB8"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Grave Unmistake"
 			x: -6.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["19951A07520C3E63"]
-			description: ["This is totally fine, not the finest, but still very fine and ready for the next stage which is not grinding anymore."]
-			icon: "minecraft:sand"
+			icon: {
+				id: "minecraft:sand"
+			}
 			id: "26D82F2F761CACEC"
-			subtitle: "Contraption 51-4"
 			tasks: [
 				{
 					id: "7D7469F2E7ECE0B6"
-					item: "minecraft:sand"
+					item: { count: 1, id: "minecraft:sand" }
 					type: "item"
 				}
 				{
 					id: "698C434EC72C47A0"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Sanding"
 			x: -4.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["26D82F2F761CACEC"]
-			description: ["Clay is an essential part of almost every chapter, incredibly useful for ceramics, bindings, etc..."]
-			icon: "minecraft:clay_ball"
+			icon: {
+				id: "minecraft:clay_ball"
+			}
 			id: "7B0B8F7CA8DD7432"
-			subtitle: "Contraption 51-5"
 			tasks: [
 				{
 					id: "4824901758C0CF37"
-					item: "minecraft:clay_ball"
+					item: { count: 1, id: "minecraft:clay_ball" }
 					type: "item"
 				}
 				{
 					id: "57CE37E700D92887"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Clayton"
 			x: -1.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["7B0B8F7CA8DD7432"]
-			description: ["Seems our friend Clayton got dense, now he can hold the drip."]
-			icon: "minecraft:clay"
+			icon: {
+				id: "minecraft:clay"
+			}
 			id: "2B75DFDCDF51EEE8"
-			subtitle: "Contraption 52-1"
 			tasks: [
 				{
 					id: "0D3020E29454FEE7"
-					item: "minecraft:clay"
+					item: { count: 1, id: "minecraft:clay" }
 					type: "item"
 				}
 				{
 					id: "0B72F1A44E58A5A7"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "CLTN"
 			x: 1.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["2B75DFDCDF51EEE8"]
-			description: ["CLTN has the drip, and copper for some reason, assume it works."]
-			icon: "minecraft:dripstone_block"
+			icon: {
+				id: "minecraft:dripstone_block"
+			}
 			id: "259296CC233792E4"
-			subtitle: "Contraption 52-2"
 			tasks: [
 				{
 					id: "5A7C1A7562F53F4A"
-					item: "minecraft:dripstone_block"
+					item: { count: 1, id: "minecraft:dripstone_block" }
 					type: "item"
 				}
 				{
 					id: "4BA486A23E9FD3AE"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Hold My Drip"
 			x: 3.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["259296CC233792E4"]
-			description: ["Copper from thin air, how did we get here?"]
-			icon: "create:copper_nugget"
+			icon: {
+				id: "create:copper_nugget"
+			}
 			id: "5AF91ED1BD145E5F"
-			subtitle: "Contraption 52-3"
 			tasks: [
 				{
 					id: "0E058F3E157B9858"
-					item: "create:copper_nugget"
+					item: { count: 1, id: "create:copper_nugget" }
 					type: "item"
 				}
 				{
 					id: "609EFE269887DF31"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Coppery"
 			x: 6.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["7B0B8F7CA8DD7432"]
-			icon: "minecraft:brick"
+			icon: {
+				id: "minecraft:brick"
+			}
 			id: "0F395B5393BB198F"
-			subtitle: "Contraption 51-6"
 			tasks: [
 				{
 					id: "76CD5D1E5246A954"
-					item: "minecraft:brick"
+					item: { count: 1, id: "minecraft:brick" }
 					type: "item"
 				}
 				{
 					id: "45A63C9122BF91B8"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Bricked Clay"
 			x: 0.0d
 			y: 17.5d
 		}
 		{
 			dependencies: ["5AF91ED1BD145E5F"]
-			description: ["The best material for our conductive needs at the moment."]
-			icon: "minecraft:copper_ingot"
+			icon: {
+				id: "minecraft:copper_ingot"
+			}
 			id: "4675B02BF0D4C34D"
-			subtitle: "Contraption 52-4"
 			tasks: [
 				{
 					id: "681EB6F4EE3D5046"
-					item: "minecraft:copper_ingot"
+					item: { count: 1, id: "minecraft:copper_ingot" }
 					type: "item"
 				}
 				{
 					id: "5CD909E6FD20D6E4"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Extra Conductive"
 			x: 8.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["Charcoal is a cheap source of carbon and can also be used for pigment!"]
 			hide_dependency_lines: true
-			icon: "minecraft:charcoal"
+			icon: {
+				id: "minecraft:charcoal"
+			}
 			id: "79D607EC86F741A4"
-			subtitle: "Contraption 59-1"
 			tasks: [
 				{
 					id: "6E12C63068D256BA"
-					item: "minecraft:charcoal"
+					item: { count: 1, id: "minecraft:charcoal" }
 					type: "item"
 				}
 				{
 					id: "1473F890A2018F9C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Charcoal"
 			x: 7.5d
 			y: 20.0d
 		}
@@ -1094,172 +1007,153 @@
 			shape: "diamond"
 			tasks: [{
 				id: "07FED41EADD443EF"
-				item: "create:mechanical_mixer"
+				item: { count: 1, id: "create:mechanical_mixer" }
 				type: "item"
 			}]
-			title: "Electrolixing"
 			x: -9.0d
 			y: 21.5d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["Walter makes another appearance."]
 			hide_dependency_lines: true
-			icon: "minecraft:water_bucket"
+			icon: {
+				id: "minecraft:water_bucket"
+			}
 			id: "2B4FE401C0245428"
-			subtitle: "Contraption 53-2"
 			tasks: [
 				{
 					id: "74BDF4D555406EC1"
-					item: "minecraft:water_bucket"
+					item: { count: 1, id: "minecraft:water_bucket" }
 					type: "item"
 				}
 				{
 					id: "099FFF89413CBD69"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Walter"
 			x: -7.5d
 			y: 20.0d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: [
-				"Don't ask how."
-				""
-				""
-				"This modpack team is not responsible for any strokes caused by this process on chemistry professionals."
-			]
 			hide_dependency_lines: true
 			id: "21B807DFB1767669"
-			subtitle: "Contraption  53-3"
 			tasks: [{
 				id: "225CBB93806D1BE3"
-				item: "ad_astra:desh_ingot"
+				item: { count: 1, id: "ad_astra:desh_ingot" }
 				type: "item"
 			}]
-			title: "Desh Catalysis"
 			x: -10.5d
 			y: 23.0d
 		}
 		{
 			dependencies: ["1FC573FAC912A7FC"]
-			description: ["Sulfuric acid not only can be used to etch copper, it can also serve as an electrolyte, just not a great one..."]
-			icon: "kubejs:electrolyte_bucket"
+			icon: {
+				id: "kubejs:electrolyte_bucket"
+			}
 			id: "65A3ADBC7B498FE3"
-			subtitle: "Contraption 53-4"
 			tasks: [
 				{
 					id: "19FF091389E2A237"
-					item: "kubejs:electrolyte_bucket"
+					item: { count: 1, id: "kubejs:electrolyte_bucket" }
 					type: "item"
 				}
 				{
 					id: "5C7AEC35288BD987"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Electrolyte"
 			x: -7.5d
 			y: 23.0d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["Reuse the previously automated sulfur into creation of sulfuric acid."]
 			hide_dependency_lines: true
-			icon: "thermal:sulfur_dust"
+			icon: {
+				id: "ftbmaterials:sulfur_dust"
+			}
 			id: "239389C7D9222180"
-			subtitle: "Contraption 53-1"
 			tasks: [
 				{
 					id: "578794CD576EB375"
-					item: "thermal:sulfur_dust"
+					item: { count: 1, id: "ftbmaterials:sulfur_dust" }
 					type: "item"
 				}
 				{
 					id: "67BD3BF5A94408A7"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Sulfuric Solutions"
 			x: -10.5d
 			y: 20.0d
 		}
 		{
 			dependencies: ["19951A07520C3E63"]
-			icon: "minecraft:iron_nugget"
+			icon: {
+				id: "minecraft:iron_nugget"
+			}
 			id: "665344D0E292B115"
-			subtitle: "Contraption 51-3"
 			tasks: [
 				{
 					id: "38BF0D831266E2FB"
-					item: "minecraft:iron_nugget"
+					item: { count: 1, id: "minecraft:iron_nugget" }
 					type: "item"
 				}
 				{
 					id: "17F5826780E170D0"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Irony Traces"
 			x: -5.0d
 			y: 14.5d
 		}
 		{
 			dependencies: ["5736452A5C6A319C"]
-			description: ["Again the classical grind comes here."]
 			id: "572BF9C3AD667A69"
 			shape: "diamond"
-			subtitle: "Contraption 57"
 			tasks: [{
 				id: "5CFDF4C215931679"
-				item: "create:millstone"
+				item: { count: 1, id: "create:millstone" }
 				type: "item"
 			}]
-			title: "Ceramilling"
 			x: 9.0d
 			y: 21.5d
 		}
 		{
 			dependencies: ["6C3258881A44FA46"]
-			description: ["The basis of the printed circuit board should be deployed first."]
 			hide_dependency_lines: true
-			icon: "create:copper_sheet"
+			icon: {
+				id: "create:copper_sheet"
+			}
 			id: "201402493BBB283C"
 			tasks: [
 				{
 					id: "240FA72D45F6F477"
-					item: "create:copper_sheet"
+					item: { count: 1, id: "create:copper_sheet" }
 					type: "item"
 				}
 				{
 					id: "7083B8FA631CF245"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Plating"
 			x: -2.5d
 			y: 33.5d
 		}
 		{
 			dependencies: ["4FF0EA1027D18993"]
-			icon: "ad_astra:desh_ingot"
+			icon: {
+				id: "ad_astra:desh_ingot"
+			}
 			id: "231115537AFEC5DB"
 			tasks: [
 				{
 					id: "288C21CAC8B66CB9"
-					item: "ad_astra:desh_ingot"
+					item: { count: 1, id: "ad_astra:desh_ingot" }
 					type: "item"
 				}
 				{
 					id: "3C5FE29042C17538"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -1269,75 +1163,45 @@
 		{
 			dependencies: ["743650EB68BECD55"]
 			icon: {
-				Count: 1
 				id: "ad_astra:tier_1_rocket"
-				tag: { }
 			}
 			id: "4FF0EA1027D18993"
 			tasks: [
 				{
 					id: "1EB3DD645C6A08F8"
-					item: {
-						Count: 1
-						id: "ad_astra:tier_1_rocket"
-						tag: { }
-					}
+					item: { count: 1, id: "ad_astra:tier_1_rocket" }
 					type: "item"
 				}
 				{
 					id: "21460745D0C92BF5"
-					item: {
-						Count: 1
-						id: "ad_astra:space_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ad_astra:space_helmet" }
 					type: "item"
 				}
 				{
 					id: "04451C2A373D6150"
-					item: {
-						Count: 1
-						id: "ad_astra:space_suit"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ad_astra:space_suit" }
 					type: "item"
 				}
 				{
 					id: "789B419EABC0D542"
-					item: {
-						Count: 1
-						id: "ad_astra:space_pants"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ad_astra:space_pants" }
 					type: "item"
 				}
 				{
 					id: "2411D4063BD4C9B8"
-					item: {
-						Count: 1
-						id: "ad_astra:space_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ad_astra:space_boots" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "364533D41B6218E9"
-					item: { Count: 2, id: "ad_astra:launch_pad" }
+					item: { count: 1, id: "ad_astra:launch_pad" }
 					type: "item"
 				}
 				{
 					count: 6L
 					id: "415B82C17D715742"
-					item: { Count: 6, id: "ad_astra:fuel_bucket" }
+					item: { count: 1, id: "ad_astra:fuel_bucket" }
 					type: "item"
 				}
 			]
@@ -1347,17 +1211,19 @@
 		{
 			dependencies: ["6C3258881A44FA46"]
 			hide_dependency_lines: true
-			icon: "ad_astra:steel_engine"
+			icon: {
+				id: "ad_astra:steel_engine"
+			}
 			id: "743650EB68BECD55"
 			tasks: [
 				{
 					id: "3CC70F68C6FF590D"
-					item: "ad_astra:steel_engine"
+					item: { count: 1, id: "ad_astra:steel_engine" }
 					type: "item"
 				}
 				{
 					id: "4E7736531EDEB99E"
-					item: "ad_astra:engine_frame"
+					item: { count: 1, id: "ad_astra:engine_frame" }
 					type: "item"
 				}
 			]
@@ -1365,5 +1231,4 @@
 			y: 20.0d
 		}
 	]
-	title: "&f4&r Power Processing"
 }

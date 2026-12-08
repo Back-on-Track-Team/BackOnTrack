@@ -3,10 +3,13 @@
 	default_quest_shape: "diamond"
 	filename: "stage_3a"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:candy_mechanism"
+	icon: {
+		id: "kubejs:candy_mechanism"
+	}
 	id: "1FC13C28BB661DF6"
 	images: [{
 		height: 2.0d
+		id: "1913866697B50ADA"
 		image: "kubejs:textures/images/chapter3.png"
 		rotation: 0.0d
 		width: 10.0d
@@ -23,35 +26,32 @@
 				"106CC397E5472B46"
 				"10690D8E8963D4CB"
 			]
-			description: ["Congratulations! You have just finished Chapter 2b! Now you may not worry about food, forever."]
 			id: "7A80B449DD525F7D"
 			rewards: [
 				{
 					id: "2DF8020BA96C5B9A"
 					item: {
-						Count: 1
+						count: 1
 						id: "create_confectionery:full_chocolate_bar"
-						tag: {
-							Damage: 0
-						}
 					}
 					type: "item"
 				}
 				{
 					id: "73FF5388752814EA"
-					item: "createaddition:chocolate_cake"
+					item: {
+						count: 1
+						id: "createaddition:chocolate_cake"
+					}
 					type: "item"
 				}
 			]
 			shape: "diamond"
 			size: 1.5d
-			subtitle: "Contraption 32"
 			tasks: [{
 				id: "49AA585621C21FBA"
-				item: "kubejs:candy_mechanism"
+				item: { count: 1, id: "kubejs:candy_mechanism" }
 				type: "item"
 			}]
-			title: "Chapter 2B Complete!"
 			x: -4.25d
 			y: 8.0d
 		}
@@ -62,23 +62,21 @@
 				"3BA6DC46EA464C58"
 				"076594A762B3FC88"
 			]
-			description: ["Crunchy crystals pinki-fy the chocolate, resonance cascade not included."]
-			icon: "create_confectionery:ruby_chocolate_bucket"
+			icon: {
+				id: "create_confectionery:ruby_chocolate_bucket"
+			}
 			id: "78C29DB493B1B701"
-			subtitle: "Contraption 31-1"
 			tasks: [
 				{
 					id: "5C0E497EDC5FAFF8"
-					item: "create_confectionery:ruby_chocolate_bucket"
+					item: { count: 1, id: "create_confectionery:ruby_chocolate_bucket" }
 					type: "item"
 				}
 				{
 					id: "625D065139849C70"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Pink Crystal Chocolate"
 			x: -6.0d
 			y: 7.0d
 		}
@@ -88,23 +86,21 @@
 				"191305FFD7E6A12D"
 				"3BA6DC46EA464C58"
 			]
-			description: ["Mix milk, beans and sugar to Create regular old chocolate."]
-			icon: "create:chocolate_bucket"
+			icon: {
+				id: "create:chocolate_bucket"
+			}
 			id: "106CC397E5472B46"
-			subtitle: "Contraption 31-2"
 			tasks: [
 				{
 					id: "53FD389A38A66FC4"
-					item: "create:chocolate_bucket"
+					item: { count: 1, id: "create:chocolate_bucket" }
 					type: "item"
 				}
 				{
 					id: "6D9261354CB0E481"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Just Chocolate"
 			x: -6.0d
 			y: 8.0d
 		}
@@ -115,91 +111,83 @@
 				"5A48ACD1E1A2D736"
 				"3BA6DC46EA464C58"
 			]
-			description: ["More cocoa, less sugar, darker tone."]
-			icon: "create_confectionery:black_chocolate_bucket"
+			icon: {
+				id: "create_confectionery:black_chocolate_bucket"
+			}
 			id: "22517F1E5F84FD8E"
-			subtitle: "Contraption 31-3"
 			tasks: [
 				{
 					id: "2E2C966D37A14D2D"
-					item: "create_confectionery:black_chocolate_bucket"
+					item: { count: 1, id: "create_confectionery:black_chocolate_bucket" }
 					type: "item"
 				}
 				{
 					id: "43BBC388993CD4B5"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Darker Chocolate"
 			x: -6.0d
 			y: 9.0d
 		}
 		{
 			dependencies: ["141CF17F211E6268"]
-			description: ["Milking can be automating by using a deployer on a cow, a bucket will have to be emptied and re-inserted into the deployer for continous milking."]
 			hide_until_deps_complete: true
-			icon: "minecraft:milk_bucket"
+			icon: {
+				id: "minecraft:milk_bucket"
+			}
 			id: "5A48ACD1E1A2D736"
-			subtitle: "Contraption 29"
 			tasks: [
 				{
 					id: "05FAD6AB385D3F34"
-					item: "minecraft:milk_bucket"
+					item: { count: 1, id: "minecraft:milk_bucket" }
 					type: "item"
 				}
 				{
 					id: "5A16000B1B1BBE2B"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Milked"
 			x: -9.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["141CF17F211E6268"]
-			description: ["Set up a simple honey farm by hooking pipes directly into beehives, this method does not anger bees, and is fully automatable."]
 			hide_until_deps_complete: true
-			icon: "create:honey_bucket"
+			icon: {
+				id: "create:honey_bucket"
+			}
 			id: "2742F5B931B4492F"
-			subtitle: "Contraption 26"
 			tasks: [
 				{
 					id: "04B701999E480DD3"
-					item: "create:honey_bucket"
+					item: { count: 1, id: "create:honey_bucket" }
 					type: "item"
 				}
 				{
 					id: "1FB00AA66548299C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Honey"
 			x: -9.5d
 			y: 4.5d
 		}
 		{
 			dependencies: ["5BA6722C2A672672"]
-			description: ["Grind down the netherrack to obtain the hell's version of flour, this is also useful for feeding blazes."]
-			icon: "create:cinder_flour"
+			icon: {
+				id: "create:cinder_flour"
+			}
 			id: "6A0D07E7BCFDC84A"
-			subtitle: "Contraption 27-1"
 			tasks: [
 				{
 					id: "44197E499B33FE1C"
-					item: "create:cinder_flour"
+					item: { count: 1, id: "create:cinder_flour" }
 					type: "item"
 				}
 				{
 					id: "025F0365D53A9847"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Hell Flour"
 			x: -6.0d
 			y: 3.5d
 		}
@@ -210,85 +198,79 @@
 				"6A0D07E7BCFDC84A"
 				"3BA6DC46EA464C58"
 			]
-			description: ["Combine honey, sugar and flour from the overworld with cinder flower from the underworld to obtain the gingerdough mixture, without ginger, or yet bread."]
-			icon: "create_confectionery:gingerdough"
+			icon: {
+				id: "create_confectionery:gingerdough"
+			}
 			id: "3B7A8138E2826809"
-			subtitle: "Contraption 27-2"
 			tasks: [
 				{
 					id: "2934AFF8052A21F1"
-					item: "create_confectionery:gingerdough"
+					item: { count: 1, id: "create_confectionery:gingerdough" }
 					type: "item"
 				}
 				{
 					id: "65AB59FC5A0FB646"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Dough Mix"
 			x: -7.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["4ED21477B5FD4FE7"]
-			icon: "create:wheat_flour"
+			icon: {
+				id: "create:wheat_flour"
+			}
 			id: "452AC768DFA2D931"
-			subtitle: "Contraption 25-2"
 			tasks: [
 				{
 					id: "32699EDEDBD09635"
-					item: "create:wheat_flour"
+					item: { count: 1, id: "create:wheat_flour" }
 					type: "item"
 				}
 				{
 					id: "286BADB87ADB8F1C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Regular Flour"
 			x: -8.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["53C5D183F9F513D8"]
-			description: ["The soul of candies. Also known as saccharose (C₁₂H₂₂O₁₁)"]
-			icon: "minecraft:sugar"
+			icon: {
+				id: "minecraft:sugar"
+			}
 			id: "3BA6DC46EA464C58"
-			subtitle: "Contraption 28-2"
 			tasks: [
 				{
 					id: "08A0B25266B5AA8E"
-					item: "minecraft:sugar"
+					item: { count: 1, id: "minecraft:sugar" }
 					type: "item"
 				}
 				{
 					id: "427EF8926CAFA096"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Saccharose"
 			x: -9.0d
 			y: 6.5d
 		}
 		{
 			dependencies: ["141CF17F211E6268"]
-			description: ["Beans are simple to automate, you may use a vertical harvester instead of regular horizontal ones."]
 			hide_until_deps_complete: true
-			icon: "minecraft:cocoa_beans"
+			icon: {
+				id: "minecraft:cocoa_beans"
+			}
 			id: "191305FFD7E6A12D"
-			subtitle: "Contraption 30-1"
 			tasks: [
 				{
 					id: "3E31669E12DD6348"
-					item: "minecraft:cocoa_beans"
+					item: { count: 1, id: "minecraft:cocoa_beans" }
 					type: "item"
 				}
 				{
 					id: "27E65842F3FC296C"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -297,19 +279,18 @@
 		}
 		{
 			dependencies: ["63407E78ED94DCF9"]
-			description: ["Crushing crushed beans again yields (cocoa) butter."]
-			icon: "create_confectionery:cocoa_butter"
+			icon: {
+				id: "create_confectionery:cocoa_butter"
+			}
 			id: "098744BFA66730E4"
-			subtitle: "Contraption 30-3"
 			tasks: [
 				{
 					id: "6D572CA1B46D395B"
-					item: "create_confectionery:cocoa_butter"
+					item: { count: 1, id: "create_confectionery:cocoa_butter" }
 					type: "item"
 				}
 				{
 					id: "30609735BDA37412"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -318,19 +299,18 @@
 		}
 		{
 			dependencies: ["191305FFD7E6A12D"]
-			description: ["Press the beans"]
-			icon: "create_confectionery:crushed_cocoa"
+			icon: {
+				id: "create_confectionery:crushed_cocoa"
+			}
 			id: "63407E78ED94DCF9"
-			subtitle: "Contraption 30-2"
 			tasks: [
 				{
 					id: "337A8B9842F33D48"
-					item: "create_confectionery:crushed_cocoa"
+					item: { count: 1, id: "create_confectionery:crushed_cocoa" }
 					type: "item"
 				}
 				{
 					id: "37BB7D202E712503"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -339,128 +319,118 @@
 		}
 		{
 			dependencies: ["141CF17F211E6268"]
-			description: ["It does NOT grow faster on sand."]
 			hide_until_deps_complete: true
-			icon: "minecraft:sugar_cane"
+			icon: {
+				id: "minecraft:sugar_cane"
+			}
 			id: "53C5D183F9F513D8"
-			subtitle: "Contraption 28-1"
 			tasks: [
 				{
 					id: "3CDBB7467BF0C8F7"
-					item: "minecraft:sugar_cane"
+					item: { count: 1, id: "minecraft:sugar_cane" }
 					type: "item"
 				}
 				{
 					id: "7F400B45865F3EA3"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Cane, of Sugar"
 			x: -10.5d
 			y: 6.5d
 		}
 		{
 			dependencies: ["141CF17F211E6268"]
-			description: ["Either use leftover netherrack from mining contraptions, or simply use homeopathy to turn netherrack into even more netherrack!"]
 			hide_until_deps_complete: true
-			icon: "minecraft:netherrack"
+			icon: {
+				id: "minecraft:netherrack"
+			}
 			id: "5BA6722C2A672672"
 			tasks: [
 				{
 					id: "450B27FCD9AED84D"
-					item: "minecraft:netherrack"
+					item: { count: 1, id: "minecraft:netherrack" }
 					type: "item"
 				}
 				{
 					id: "74D2C321B2176675"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Nether Rack"
 			x: -7.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["141CF17F211E6268"]
-			description: ["A simple rotary farm should sufice, although the odds of you already having one are big."]
 			hide_until_deps_complete: true
-			icon: "minecraft:wheat"
+			icon: {
+				id: "minecraft:wheat"
+			}
 			id: "4ED21477B5FD4FE7"
-			subtitle: "Contraption 25-1"
 			tasks: [
 				{
 					id: "3914119E40696F13"
-					item: "minecraft:wheat"
+					item: { count: 1, id: "minecraft:wheat" }
 					type: "item"
 				}
 				{
 					id: "4FFD688308B097FB"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Wheatley"
 			x: -9.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["141CF17F211E6268"]
-			description: ["The recipe uses some crunchy crystals you produce already in chapter 2."]
 			hide_until_deps_complete: true
-			icon: "create:polished_rose_quartz"
+			icon: {
+				id: "create:polished_rose_quartz"
+			}
 			id: "076594A762B3FC88"
 			tasks: [
 				{
 					id: "44C51412F7C1BF2C"
-					item: "create:polished_rose_quartz"
+					item: { count: 1, id: "create:polished_rose_quartz" }
 					type: "item"
 				}
 				{
 					id: "5E288E6DFCC2CEA4"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Crunchy Crystals"
 			x: -7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["3B7A8138E2826809"]
-			description: ["Cooking is a delicated method involving multiple steps of chemical reactions, such as baking."]
-			icon: "create_confectionery:gingerbread"
+			icon: {
+				id: "create_confectionery:gingerbread"
+			}
 			id: "10690D8E8963D4CB"
-			subtitle: "Contraption 27-3"
 			tasks: [
 				{
 					id: "60D0E74CDC75888B"
-					item: "create_confectionery:gingerbread"
+					item: { count: 1, id: "create_confectionery:gingerbread" }
 					type: "item"
 				}
 				{
 					id: "66A27366098C82A4"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Baking Bread"
 			x: -6.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["63407E78ED94DCF9"]
-			description: ["This is a byproduct of pressing beans, you can use it in hot chocolate."]
 			id: "4EBA20DD0311AB5E"
 			tasks: [{
 				id: "08F148DC2A9CC12E"
-				item: "create_confectionery:cocoa_powder"
+				item: { count: 1, id: "create_confectionery:cocoa_powder" }
 				type: "item"
 			}]
 			x: -7.5d
 			y: 11.5d
 		}
 	]
-	title: "&f3a&r Sacchariferous Industry"
 }

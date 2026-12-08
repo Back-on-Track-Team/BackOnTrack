@@ -3,10 +3,13 @@
 	default_quest_shape: "diamond"
 	filename: "stage_2a"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:scorch_mechanism"
+	icon: {
+		id: "kubejs:scorch_mechanism"
+	}
 	id: "7BB5C5AB2C3F7E87"
 	images: [{
 		height: 2.0d
+		id: "6B80EDE14BFEA167"
 		image: "kubejs:textures/images/chapter2.png"
 		rotation: 0.0d
 		width: 10.0d
@@ -18,25 +21,35 @@
 	quests: [
 		{
 			dependencies: ["19B36C589AFFBA16"]
-			description: ["Fantastic Work! You have mastered the challenges of the nether; you couldn't be more well-prepared for the upcoming Assembly Line."]
-			icon: "kubejs:zinc_machine"
+			icon: {
+				id: "kubejs:zinc_machine"
+			}
 			id: "7FD22E964BC59A3A"
 			rewards: [
 				{
 					count: 16
 					id: "2610417041D70D35"
-					item: "kubejs:scorch_mechanism"
+					item: {
+						count: 1
+						id: "kubejs:scorch_mechanism"
+					}
 					type: "item"
 				}
 				{
 					id: "13633B848227C3BD"
-					item: "minecraft:blaze_powder"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
 					random_bonus: 4
 					type: "item"
 				}
 				{
 					id: "6F42F6A807BA854C"
-					item: "minecraft:gold_ingot"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
 					random_bonus: 4
 					type: "item"
 				}
@@ -47,16 +60,14 @@
 				{
 					consume_items: false
 					id: "563AE30C7584D0D5"
-					item: "kubejs:zinc_machine"
+					item: { count: 1, id: "kubejs:zinc_machine" }
 					type: "item"
 				}
 				{
 					id: "78714BA1137C5DF1"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Chapter 2A Complete!"
 			x: 0.0d
 			y: 9.0d
 		}
@@ -66,55 +77,46 @@
 				"2F99F54B57DDBC49"
 			]
 			dependency_requirement: "one_completed"
-			description: ["Finally, deploy the infernal bricks onto precision mechanisms, and then spout lava over it."]
-			icon: "kubejs:scorch_mechanism"
+			icon: {
+				id: "kubejs:scorch_mechanism"
+			}
 			id: "19B36C589AFFBA16"
 			shape: "diamond"
-			subtitle: "Contraption 24"
 			tasks: [
 				{
 					consume_items: false
 					id: "1824029D075E21FB"
-					item: "kubejs:scorch_mechanism"
+					item: { count: 1, id: "kubejs:scorch_mechanism" }
 					type: "item"
 				}
 				{
 					id: "6370578A24EF9D3E"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Heated Treatment"
 			x: 0.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["7888F9129E9FE517"]
-			description: [
-				"The deal of this line, lava is a remarkably hard resource to gather in the early chapters, but now there are various methods:"
-				""
-				"Method 1: train from the nether, pump and load huge quantities from the deep nether seas."
-				""
-				"Method 2: sap hellbark, use a sapper to gather a small amount of lava, enough for this chapter."
-			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "minecraft:lava_bucket"
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
 			id: "227A9F0308BBE647"
 			tasks: [
 				{
 					consume_items: false
 					id: "08F3DFE801BA96EA"
-					item: "minecraft:lava_bucket"
+					item: { count: 1, id: "minecraft:lava_bucket" }
 					type: "item"
 				}
 				{
 					id: "4A7D9B25D8D1A314"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "A lot. of. lava"
 			x: 1.5d
 			y: 5.5d
 		}
@@ -123,19 +125,18 @@
 				"0F1B8FCEE040517A"
 				"7B56EFFB4E69C63D"
 			]
-			description: ["Pour hot magma over the pour soul to get magma cream."]
-			icon: "minecraft:magma_cream"
+			icon: {
+				id: "minecraft:magma_cream"
+			}
 			id: "43BED22E6E6B3DE7"
-			subtitle: "Contraption 23-4"
 			tasks: [
 				{
 					id: "1AB6D2A877E0043A"
-					item: "minecraft:magma_cream"
+					item: { count: 1, id: "minecraft:magma_cream" }
 					type: "item"
 				}
 				{
 					id: "4D03A526B844FF77"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -148,42 +149,40 @@
 				"17DDE3C9D26B4F35"
 				"286EFE73EFDF3FC2"
 			]
-			description: ["Lastly compact the unholy ingredients into fiery bricks."]
-			icon: "tconstruct:scorched_brick"
+			icon: {
+				id: "kubejs:scorched_brick"
+			}
 			id: "2F99F54B57DDBC49"
-			subtitle: "Contraption 22-3"
 			tasks: [
 				{
 					id: "17EBC8080F61F41B"
-					item: "tconstruct:scorched_brick"
+					item: { count: 1, id: "kubejs:scorched_brick" }
 					type: "item"
 				}
 				{
 					id: "59AA99EBBE644D5F"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Brownies"
 			x: -1.5d
 			y: 5.5d
 		}
 		{
 			dependencies: ["7888F9129E9FE517"]
-			description: ["Redirect a gravel line for this production line."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "minecraft:gravel"
+			icon: {
+				id: "minecraft:gravel"
+			}
 			id: "17DDE3C9D26B4F35"
 			tasks: [
 				{
 					id: "1ABD68415BBC5077"
-					item: "minecraft:gravel"
+					item: { count: 1, id: "minecraft:gravel" }
 					type: "item"
 				}
 				{
 					id: "71A1C2D82009C191"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -195,21 +194,20 @@
 				"7888F9129E9FE517"
 				"0F1B8FCEE040517A"
 			]
-			description: ["The earliest step into this production line is soul sand, which can be produced by bulk haunting with a fan."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "minecraft:soul_sand"
+			icon: {
+				id: "minecraft:soul_sand"
+			}
 			id: "4A2CE1B515197917"
-			subtitle: "Contraption 22-1"
 			tasks: [
 				{
 					id: "4109AFD751657612"
-					item: "minecraft:soul_sand"
+					item: { count: 1, id: "minecraft:soul_sand" }
 					type: "item"
 				}
 				{
 					id: "48E652D2F95661E0"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -218,19 +216,18 @@
 		}
 		{
 			dependencies: ["4A2CE1B515197917"]
-			description: ["The soul separated from the sand can now be further tortured for increased shareholder value."]
-			icon: "kubejs:soul"
+			icon: {
+				id: "kubejs:soul"
+			}
 			id: "7B56EFFB4E69C63D"
-			subtitle: "Contraption 23-1"
 			tasks: [
 				{
 					id: "708756B9574CBDE3"
-					item: "kubejs:soul"
+					item: { count: 1, id: "kubejs:soul" }
 					type: "item"
 				}
 				{
 					id: "6753429E98E580F4"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -239,23 +236,21 @@
 		}
 		{
 			dependencies: ["4A2CE1B515197917"]
-			description: ["Use the leftover sand to brick production."]
-			icon: "kubejs:soulless_sand"
+			icon: {
+				id: "kubejs:soulless_sand"
+			}
 			id: "286EFE73EFDF3FC2"
-			subtitle: "Contraption 22-2"
 			tasks: [
 				{
 					id: "7F8F32F374BD0461"
-					item: "kubejs:soulless_sand"
+					item: { count: 1, id: "kubejs:soulless_sand" }
 					type: "item"
 				}
 				{
 					id: "160A4B609960F9CB"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Unsoulessed sand"
 			x: -3.0d
 			y: 4.0d
 		}
@@ -265,18 +260,18 @@
 				"47AF956BCE09C5E5"
 				"78F2683FDF9C62D9"
 			]
-			description: ["Combine the materials in a mixer, but now there is a requirement of a &6Blaze Burner&r, there are multiple ways to tackle this problem, use either solid fuel and a deployer or a mechanical arm you now have, or use liquid fuel such as lava from this very same chapter."]
-			icon: "tconstruct:magma_bucket"
+			icon: {
+				id: "hephaestus:molten_magma_cream_bucket"
+			}
 			id: "0F1B8FCEE040517A"
 			tasks: [
 				{
 					id: "1557308262C43EFF"
-					item: "tconstruct:magma_bucket"
+					item: { count: 1, id: "hephaestus:molten_magma_cream_bucket" }
 					type: "item"
 				}
 				{
 					id: "7FFE3EC72FCBBF9A"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -285,47 +280,45 @@
 		}
 		{
 			dependencies: ["7888F9129E9FE517"]
-			description: [
-				"Transport the byproduct waste water from your previous factory into this one, it's better than dumping on a river..."
-				""
-				"You can also generate with a palm tree."
-			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "kubejs:dirt_water_bucket"
+			icon: {
+				id: "kubejs:dirt_water_bucket"
+			}
 			id: "78F2683FDF9C62D9"
 			tasks: [
 				{
+					icon: {
+						id: "kubejs:dirt_water_bucket"
+					}
 					id: "60B70F80D4638200"
-					item: "kubejs:dirt_water_bucket"
+					item: { count: 1, id: "kubejs:dirt_water_bucket" }
 					type: "item"
 				}
 				{
 					id: "340F6CB97B66CD1B"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Not garbage anymore"
 			x: 3.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["7888F9129E9FE517"]
-			description: ["Just like previous igneous generators, calcite can also be created in a mechanical extruder."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "minecraft:calcite"
+			icon: {
+				id: "minecraft:calcite"
+			}
 			id: "47AF956BCE09C5E5"
 			tasks: [
 				{
 					id: "74E6284B282E5F78"
-					item: "minecraft:calcite"
+					item: { count: 1, id: "minecraft:calcite" }
 					type: "item"
 				}
 				{
 					id: "53454C88FF102D09"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
@@ -334,51 +327,36 @@
 		}
 		{
 			dependencies: ["7888F9129E9FE517"]
-			description: ["Redirect some iron from your previous factory."]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "minecraft:iron_nugget"
+			icon: {
+				id: "minecraft:iron_nugget"
+			}
 			id: "27A610B4521DECDE"
 			tasks: [
 				{
 					id: "38386E1A9C6C8053"
-					item: "minecraft:iron_nugget"
+					item: { count: 1, id: "minecraft:iron_nugget" }
 					type: "item"
 				}
 				{
 					id: "38E73589848A2E3B"
-					title: "Automated"
 					type: "checkmark"
 				}
 			]
-			title: "Iron for hours"
 			x: 1.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["587CDA54F432AA4E"]
-			description: [
-				"One must overcharge the chromatic compound with light to obtain what is essentially solid light."
-				""
-				"Accomplishing this will either consume a plethora of lights, or something stronger than solid light itself..."
-				""
-				"Perhaps a &lstar&r would suffice."
-			]
 			icon: {
-				Count: 1
 				id: "create:refined_radiance"
-				tag: { }
 			}
 			id: "65C29BD4394DC2BB"
-			subtitle: " "
 			tasks: [
 				{
 					id: "2F32EED4D10A7532"
-					item: {
-						Count: 1
-						id: "create:refined_radiance"
-						tag: { }
-					}
+					item: { count: 1, id: "create:refined_radiance" }
 					type: "item"
 				}
 				{
@@ -386,28 +364,19 @@
 					type: "checkmark"
 				}
 			]
-			title: "Essence of light"
 			x: -1.0d
 			y: 13.5d
 		}
 		{
 			dependencies: ["587CDA54F432AA4E"]
-			description: ["The very opposite of overcharging with light, is absenting it of all the lights, only the &lvoid&r would create such environment..."]
 			icon: {
-				Count: 1
 				id: "create:shadow_steel"
-				tag: { }
 			}
 			id: "39F3A334BBA5EDAB"
-			subtitle: " "
 			tasks: [
 				{
 					id: "592D4E1D68812DB7"
-					item: {
-						Count: 1
-						id: "create:shadow_steel"
-						tag: { }
-					}
+					item: { count: 1, id: "create:shadow_steel" }
 					type: "item"
 				}
 				{
@@ -415,33 +384,21 @@
 					type: "checkmark"
 				}
 			]
-			title: "Darkest alloy"
 			x: 1.0d
 			y: 13.5d
 		}
 		{
 			dependencies: ["7FD22E964BC59A3A"]
-			description: [
-				"To accomplish this subtask, you must travel to the farthest dimension: The End."
-				""
-				"The chorus plants are the key component of the mysterious chromatic compound."
-			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				Count: 1
 				id: "create:chromatic_compound"
-				tag: { }
 			}
 			id: "587CDA54F432AA4E"
 			tasks: [
 				{
 					id: "1C334A11F13A7312"
-					item: {
-						Count: 1
-						id: "create:chromatic_compound"
-						tag: { }
-					}
+					item: { count: 1, id: "create:chromatic_compound" }
 					type: "item"
 				}
 				{
@@ -449,7 +406,6 @@
 					type: "checkmark"
 				}
 			]
-			title: "Chromatic endeavours"
 			x: 0.0d
 			y: 12.0d
 		}
@@ -458,21 +414,14 @@
 				"65C29BD4394DC2BB"
 				"39F3A334BBA5EDAB"
 			]
-			description: ["Join the power of light and dark into one single compound, capable of transport in an extra dimension."]
 			icon: {
-				Count: 1
 				id: "createqol:shadow_radiance"
-				tag: { }
 			}
 			id: "4F21ED9C5DEBFAF5"
 			tasks: [
 				{
 					id: "72C7C0887591A922"
-					item: {
-						Count: 1
-						id: "createqol:shadow_radiance"
-						tag: { }
-					}
+					item: { count: 1, id: "createqol:shadow_radiance" }
 					type: "item"
 				}
 				{
@@ -480,27 +429,20 @@
 					type: "checkmark"
 				}
 			]
-			title: "Transcendence"
 			x: 0.0d
 			y: 15.5d
 		}
 		{
 			dependencies: ["0AFE8C5B1E2BE9E4"]
 			icon: {
-				Count: 1
 				id: "createqol:ender_packager"
-				tag: { }
 			}
 			id: "3364ADAE97AF5CEA"
 			size: 2.0d
 			tasks: [
 				{
 					id: "33E42D017829996B"
-					item: {
-						Count: 1
-						id: "createqol:ender_packager"
-						tag: { }
-					}
+					item: { count: 1, id: "createqol:ender_packager" }
 					type: "item"
 				}
 				{
@@ -508,27 +450,19 @@
 					type: "checkmark"
 				}
 			]
-			title: "Ender Packager Obtained!"
 			x: 0.0d
 			y: 19.5d
 		}
 		{
 			dependencies: ["4F21ED9C5DEBFAF5"]
-			description: ["Cast the newly created material for proper use in machinery."]
 			icon: {
-				Count: 1
 				id: "createqol:shadow_radiance_casing"
-				tag: { }
 			}
 			id: "0AFE8C5B1E2BE9E4"
 			tasks: [
 				{
 					id: "418BEBD99E4EC476"
-					item: {
-						Count: 1
-						id: "createqol:shadow_radiance_casing"
-						tag: { }
-					}
+					item: { count: 1, id: "createqol:shadow_radiance_casing" }
 					type: "item"
 				}
 				{
@@ -540,5 +474,4 @@
 			y: 17.5d
 		}
 	]
-	title: "&f2a&r Hell Processing"
 }

@@ -3,9 +3,8 @@
 	loot_size: 1
 	order_index: 0
 	rewards: [
-		{ item: "minecraft:purple_bed" }
-		{ item: "create:purple_toolbox" }
-		{ item: "comforts:sleeping_bag_purple" }
+		{ id: "431B9E1338676019", item: { count: 1, id: "minecraft:purple_bed" } }
+		{ id: "2ABE10558BBE7C3B", item: { count: 1, id: "create:purple_toolbox" } }
+		{ id: "16B597C56683552A", item: { components: { "ftbquests:missing_item": "comforts:sleeping_bag_purple" }, count: 1, id: "ftbquests:missing_item" } }
 	]
-	title: "purple"
 }

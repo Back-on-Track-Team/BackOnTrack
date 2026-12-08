@@ -5,8 +5,8 @@
   "proximitySchedule": true,
   "displayBoardModification": true,
   "blazeBurnerUseLiquids": true,
-  "statue": false,
+  "statue": true,
   "trashCan": true,
   "enderPackager": true,
-  "stockManager": false
+  "stockManager": true
 }

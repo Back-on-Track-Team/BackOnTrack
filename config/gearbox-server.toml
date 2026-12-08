@@ -1,0 +1,30 @@
+#.
+#Parameters and abilities of Gearbox's kinetic mechanisms
+[kinetics]
+
+		#.
+		#.
+		#Fine tune the kinetic stats of individual components
+		[kinetics.stressValues.v2]
+
+			#.
+			#.
+			#[in Stress Units]
+			#Configure the individual stress impact of mechanical blocks. Note that this cost is doubled for every speed increase it receives.
+			[kinetics.stressValues.v2.impact]
+				kiln = 4.0
+				kinetic_machine = 0.0
+				compressor = 4.0
+				irradiator = 4.0
+				steel_pump = 3.0
+				sapper = 4.0
+				brass_press = 16.0
+				core_drill = 16.0
+				pumpjack_crank = 32.0
+				centrifuge = 8.0
+
+			#.
+			#[in Stress Units]
+			#Configure how much stress a source can accommodate for.
+			[kinetics.stressValues.v2.capacity]
+				precision_crank = 8.0

@@ -1,0 +1,156 @@
+{
+  "id": "variants",
+  "name": {
+    "translate": "collapsible_groups.group.variants",
+    "fallback": "variants"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "hephaestus:seared_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_square_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_small_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_road_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_creeper_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_triangle_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_fancy_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_cracked_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_paver_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_cobble_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_square_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_small_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_road_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_creeper_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_triangle_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_fancy_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_cracked_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_paver_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_cobble_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_tile_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_square_bricks_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_small_bricks_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_road_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_creeper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_triangle_bricks_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_fancy_bricks_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_cracked_bricks_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_bricks_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_paver_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_cobble_stairs"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:seared_stone_stairs"
+      }
+    ]
+  }
+}

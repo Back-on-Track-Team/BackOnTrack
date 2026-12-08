@@ -1,0 +1,388 @@
+{
+  "id": "bloat",
+  "name": {
+    "translate": "collapsible_groups.group.bloat",
+    "fallback": "bloat"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "stellaris:marcury_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:marcury_polished_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mercury_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mercury_stone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mercury_polished_stone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mercury_stone_brick_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:polished_mercury_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:cracked_mercury_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:chiseled_mercury_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mercury_stone_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mercury_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mercury_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_polished_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_polished_stone_brick_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_stone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_stone_brick_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:polished_moon_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_stone_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:cracked_moon_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_stone_dust"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:desh_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:desh_plating_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:desh_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:desh_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_polished_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_stone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_polished_stone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_stone_brick_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_desh_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_iron_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_steel_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_steel_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_heavy_metal_plate_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_mercury_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_desh_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_venus_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_mars_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:vertical_moon_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:polished_mars_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:mars_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:cracked_mars_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:chiseled_mars_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:polished_conglomorate_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:conglomorate_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:polished_conglomorate_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:conglomorate_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:polished_conglomorate"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:conglomorate"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:iron_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:iron_plating_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:iron_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:iron_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:heavy_metal_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:heavy_metal_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:heavy_metal_casing"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:heavy_metal_plate"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:moon_steel_ore"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:steel_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:steel_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:steel_plating_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:steel_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:steel_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:steel_plating_block"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_smooth_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_smooth_sandstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_sandstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_polished_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_stone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_smooth_sandstone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_smooth_sandstone_brick_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_sandstone_brick_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_polished_stone_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_stone_brick_stairs"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_smooth_sandstone_brick"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_smooth_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_pillar"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_sandstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:venus_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:polished_venus_stone"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:cracked_venus_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:cracked_venus_sandstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "stellaris:chiseled_venus_stone"
+      }
+    ]
+  }
+}

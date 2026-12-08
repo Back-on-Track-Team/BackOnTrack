@@ -3,12 +3,14 @@
 	default_quest_shape: ""
 	filename: "ae"
 	group: "6F42926B3F0C534A"
-	icon: "ae2:engineering_processor"
+	icon: {
+		id: "ae2:engineering_processor"
+	}
 	id: "03AB763E827ABEDB"
 	images: [
 		{
 			height: 2.0d
-			hover: ["chapter 4"]
+			id: "7EAB480E04566DF2"
 			image: "kubejs:textures/images/chapter4.png"
 			rotation: 0.0d
 			width: 12.0d
@@ -17,10 +19,7 @@
 		}
 		{
 			height: 1.5d
-			hover: [
-				"To Be Changed!"
-				"The Semiconductor is soon to come."
-			]
+			id: "57EE8C15AC98860B"
 			image: "createdeco:textures/block/palettes/decal/orange_decal.png"
 			rotation: 0.0d
 			width: 1.5d
@@ -37,7 +36,7 @@
 			id: "71396BE6ABFD23A6"
 			tasks: [{
 				id: "43B8759DA39F59A3"
-				item: "minecraft:sand"
+				item: { count: 1, id: "minecraft:sand" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -49,7 +48,7 @@
 			id: "10CEF83AAD114760"
 			tasks: [{
 				id: "5105D1041F3002C6"
-				item: "minecraft:charcoal"
+				item: { count: 1, id: "minecraft:charcoal" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -57,10 +56,13 @@
 		}
 		{
 			dependencies: ["10CEF83AAD114760"]
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "5394E767BDDA9D77"
 			tasks: [{
 				id: "2580533A6FC93599"
-				item: "thermal:coal_coke"
+				item: { components: { "ftbquests:missing_item": "thermal:coal_coke" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -74,7 +76,7 @@
 			id: "5186E068F742B83A"
 			tasks: [{
 				id: "77959CFEFF640957"
-				item: "kubejs:silicon_compound"
+				item: { count: 1, id: "kubejs:silicon_compound" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -85,7 +87,7 @@
 			id: "1DE06F050CF4F712"
 			tasks: [{
 				id: "27EA2B6F466016B5"
-				item: "kubejs:metallurgic_silicon"
+				item: { count: 1, id: "kubejs:metallurgic_silicon" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -97,7 +99,7 @@
 			id: "0ED9617DEB5738D4"
 			tasks: [{
 				id: "14CE7BA1E6AF4C03"
-				item: "ae2:certus_quartz_dust"
+				item: { count: 1, id: "ae2:certus_quartz_dust" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -109,7 +111,7 @@
 			id: "5002C8BE3CA838E3"
 			tasks: [{
 				id: "0F45B911F3C2CA88"
-				item: "ad_astra:desh_ingot"
+				item: { count: 1, id: "ad_astra:desh_ingot" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -121,7 +123,7 @@
 			id: "0F00A171BA3BD9CB"
 			tasks: [{
 				id: "676EFB6C5817BBE6"
-				item: "thermal:apatite"
+				item: { count: 1, id: "ftbmaterials:apatite_gem" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -132,7 +134,7 @@
 			id: "3F10D4492B0A2F54"
 			tasks: [{
 				id: "5729F088C3EF1075"
-				item: "ae2:silicon"
+				item: { count: 1, id: "ae2:silicon" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -143,7 +145,7 @@
 			id: "0EDCA4434591E1B0"
 			tasks: [{
 				id: "129B696B9DBB3F2B"
-				item: "ae2:printed_silicon"
+				item: { count: 1, id: "ae2:printed_silicon" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -154,7 +156,7 @@
 			id: "4E227A3704CA42FB"
 			tasks: [{
 				id: "33CF29C25083578B"
-				item: "ae2:logic_processor"
+				item: { count: 1, id: "ae2:logic_processor" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -165,7 +167,7 @@
 			id: "12854F6B6793A8E0"
 			tasks: [{
 				id: "00B76D571A46B978"
-				item: "ae2:engineering_processor"
+				item: { count: 1, id: "ae2:engineering_processor" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -176,7 +178,7 @@
 			id: "42EE5C0D570C7071"
 			tasks: [{
 				id: "3C5167670B93502D"
-				item: "ae2:calculation_processor"
+				item: { count: 1, id: "ae2:calculation_processor" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -190,7 +192,7 @@
 			id: "3D21C820D1796234"
 			tasks: [{
 				id: "34825C54B70D6989"
-				item: "kubejs:sif4_bucket"
+				item: { count: 1, id: "kubejs:sif4_bucket" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -205,7 +207,7 @@
 			id: "618F33E789A1DA3D"
 			tasks: [{
 				id: "00205B93F773F203"
-				item: "kubejs:sif2_bucket"
+				item: { count: 1, id: "kubejs:sif2_bucket" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -223,5 +225,4 @@
 			y: -2.5d
 		}
 	]
-	title: "&f4b&r Semiconductor Hammering"
 }

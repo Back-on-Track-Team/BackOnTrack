@@ -3,12 +3,14 @@
 	default_quest_shape: "diamond"
 	filename: "stage_4a"
 	group: "6F42926B3F0C534A"
-	icon: "kubejs:high_power_mechanism"
+	icon: {
+		id: "kubejs:high_power_mechanism"
+	}
 	id: "06E28ED1CDF5590E"
 	images: [
 		{
 			height: 2.0d
-			hover: ["chapter 4"]
+			id: "75CCFA45DFAB9E4C"
 			image: "kubejs:textures/images/chapter4.png"
 			rotation: 0.0d
 			width: 12.0d
@@ -17,10 +19,7 @@
 		}
 		{
 			height: 2.0d
-			hover: [
-				"Work Ahead!"
-				"May include unfinished questing soon to be done."
-			]
+			id: "36E83725A9F941BD"
 			image: "createdeco:textures/block/palettes/decal/orange_decal.png"
 			rotation: 0.0d
 			width: 2.0d
@@ -41,10 +40,9 @@
 			id: "0199FF6088F9DE83"
 			tasks: [{
 				id: "4E1BC34263F67B27"
-				item: "kubejs:high_power_mechanism"
+				item: { count: 1, id: "kubejs:high_power_mechanism" }
 				type: "item"
 			}]
-			title: "Complete Chapter 4b"
 			x: 0.5d
 			y: 2.5d
 		}
@@ -53,7 +51,7 @@
 			id: "505DAC42A5452F93"
 			tasks: [{
 				id: "301AEB6D559A5872"
-				item: "kubejs:faraday_cage"
+				item: { count: 1, id: "kubejs:faraday_cage" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -67,7 +65,7 @@
 			id: "3950BE281741D8B1"
 			tasks: [{
 				id: "0D7DFFA382216BD4"
-				item: "kubejs:golden_tube"
+				item: { count: 1, id: "kubejs:golden_tube" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -81,7 +79,7 @@
 			id: "3F351A36BDBB7495"
 			tasks: [{
 				id: "555077C08048F0DA"
-				item: "kubejs:high_power_coil"
+				item: { count: 1, id: "kubejs:high_power_coil" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -95,7 +93,7 @@
 			id: "7838C2A7CFCD7BB3"
 			tasks: [{
 				id: "1A22CE2D9D87C039"
-				item: "kubejs:smoke_mote"
+				item: { count: 1, id: "kubejs:smoke_mote" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -107,7 +105,7 @@
 			id: "78BC0279C6E6B43F"
 			tasks: [{
 				id: "50FA0D27FE2B0E7F"
-				item: "kubejs:inductor"
+				item: { count: 1, id: "kubejs:inductor" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -118,7 +116,7 @@
 			id: "7DD86D7527EF3EE6"
 			tasks: [{
 				id: "703FD6492ABA4680"
-				item: "kubejs:invar_core"
+				item: { count: 1, id: "kubejs:invar_core" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -129,7 +127,7 @@
 			id: "244CB10A1AA547F0"
 			tasks: [{
 				id: "4D7B90509114730D"
-				item: "thermal:invar_ingot"
+				item: { count: 1, id: "ftbmaterials:invar_ingot" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -141,7 +139,7 @@
 			id: "3140CE63038EF6CA"
 			tasks: [{
 				id: "549EC631C743C379"
-				item: "kubejs:empty_tube"
+				item: { count: 1, id: "kubejs:empty_tube" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -153,7 +151,7 @@
 			id: "08D709506FB3C01F"
 			tasks: [{
 				id: "6E845644EC3C1143"
-				item: "minecraft:gold_ingot"
+				item: { count: 1, id: "minecraft:gold_ingot" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -164,7 +162,7 @@
 			id: "0C45F81EAF59B9A9"
 			tasks: [{
 				id: "154769A0280280E3"
-				item: "thermal:invar_plate"
+				item: { count: 1, id: "ftbmaterials:invar_plate" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -175,7 +173,7 @@
 			id: "1F5E873AE7A7E01C"
 			tasks: [{
 				id: "23021626BAAA6651"
-				item: "kubejs:mica_sheet"
+				item: { count: 1, id: "kubejs:mica_sheet" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -187,7 +185,7 @@
 			id: "31902C0B73018CB1"
 			tasks: [{
 				id: "1E1EF1048DB52884"
-				item: "kubejs:mica_block"
+				item: { count: 1, id: "kubejs:mica_block" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -201,7 +199,7 @@
 			id: "1370144AFE1C48BC"
 			tasks: [{
 				id: "0AA23DC0121DE389"
-				item: "petrochem:plastic_bucket"
+				item: { count: 1, id: "petrochem:plastic_bucket" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -213,7 +211,7 @@
 			id: "2C0022E0770D1627"
 			tasks: [{
 				id: "6D190785276D0274"
-				item: "ad_astra:desh_ingot"
+				item: { count: 1, id: "ad_astra:desh_ingot" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -225,7 +223,7 @@
 			id: "3720D936277E1D1B"
 			tasks: [{
 				id: "60E785C784119DF9"
-				item: "tfmg:heavy_oil_bucket"
+				item: { count: 1, id: "petrochem:heavy_oil_residue_bucket" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -237,21 +235,21 @@
 			size: 1.5d
 			tasks: [{
 				id: "7DEF6020F7CB41DF"
-				item: "kubejs:invar_machine"
+				item: { count: 1, id: "kubejs:invar_machine" }
 				type: "item"
 			}]
-			title: "Inductive Machinery"
 			x: 0.5d
 			y: 4.5d
 		}
 		{
 			dependencies: ["6C5432493CB78405"]
 			hide_until_deps_complete: true
-			icon: "create:clipboard"
+			icon: {
+				id: "create:clipboard"
+			}
 			id: "08EFA7FE3DE9E227"
 			tasks: [{
 				id: "53B320B396503BA4"
-				title: "unlock"
 				type: "checkmark"
 			}]
 			x: -1.5d
@@ -265,7 +263,7 @@
 			id: "4308FC2C5FADEA8B"
 			tasks: [{
 				id: "396472533EA05D78"
-				item: "kubejs:invar_compound"
+				item: { count: 1, id: "kubejs:invar_compound" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -276,7 +274,7 @@
 			id: "3EF7497B4425B773"
 			tasks: [{
 				id: "27FF4697B7FFD0F5"
-				item: "thermal:nickel_ingot"
+				item: { count: 1, id: "ftbmaterials:nickel_ingot" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -287,12 +285,11 @@
 			id: "1B2F0DC421AE55F9"
 			tasks: [{
 				id: "2DEA4825D552C5E0"
-				item: "minecraft:iron_ingot"
+				item: { count: 1, id: "minecraft:iron_ingot" }
 				type: "item"
 			}]
 			x: -0.5d
 			y: -4.5d
 		}
 	]
-	title: "&f4a&r Thermodynamic Expansion"
 }

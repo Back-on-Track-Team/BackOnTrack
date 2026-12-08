@@ -1,0 +1,200 @@
+{
+  "id": "buckets",
+  "name": {
+    "translate": "collapsible_groups.group.buckets",
+    "fallback": "buckets"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "hephaestus:molten_zinc_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_wax_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_uranium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_diamond_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_emerald_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_amethyst_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_blaze_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_seared_stone_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_scorched_stone_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_aluminum_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_ancient_debris_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_brass_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_bronze_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_carbon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_constantan_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_copper_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_enderium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_ender_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_electrum_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_glass_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_glowstone_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_gold_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_heavy_core_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_invar_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_iridium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_iron_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_lapis_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_lead_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_meat_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_lumium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_magma_cream_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_netherite_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_nickel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_obsidian_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_osmium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_platinum_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_redstone_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_refined_glowstone_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_refined_obsidian_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_signalum_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_shulker_shell_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_silver_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_slime_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_steel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_tin_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_quartz_bucket"
+      },
+      {
+        "type": "item",
+        "id": "hephaestus:molten_cobalt_bucket"
+      }
+    ]
+  }
+}

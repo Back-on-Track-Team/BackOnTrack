@@ -1,4 +1,3 @@
-
 #General settings
 [general]
 	#Blacklisted Sounds - add the name of the sounds to blacklist, separated with comma
@@ -9,7 +8,8 @@
 	lawfulAllList = false
 	#Volume set when pressed the mute button by default
 	#Default: 0
-	#Range: 0.0 ~ 0.9
+	# Default: 0.0
+	# Range: 0.0 ~ 0.9
 	defaultMuteVolume = 0.0
 	#Set to true to move the muffle and play buttons to the left side of the GUI
 	#Default: false
@@ -34,12 +34,14 @@
 	#Coordinates for the Muffler button in the player inventory.
 	# You can change this in game by holding the RMB over the button and draging it around
 	#Default: 75
-	#Range: > -2147483648
+	# Default: 75
+	# Range: > -2147483648
 	invButtonX = 75
 	#Coordinates for the Muffler button in the player inventory. 
 	#You can change this in game by holding the RMB over the button and draging it around
 	#Default: 7
-	#Range: > -2147483648
+	# Default: 7
+	# Range: > -2147483648
 	invButtonY = 7
 	#Disable the Muffle button in the creative player inventory?
 	#Default: false
@@ -47,12 +49,14 @@
 	#Coordinates for the Muffler button in the creative player inventory.
 	# You can change this in game by holding the RMB over the button and draging it around
 	#Default: 2
-	#Range: > -2147483648
+	# Default: 2
+	# Range: > -2147483648
 	creativeInvButtonX = 2
 	#Coordinates for the Muffler button in the creative player inventory. 
 	#You can change this in game by holding the RMB over the button and draging it around
 	#Default: 2
-	#Range: > -2147483648
+	# Default: 2
+	# Range: > -2147483648
 	creativeInvButtonY = 2
 
 #Anchor settings
@@ -62,6 +66,6 @@
 	disableAnchors = false
 	#Set max size for anchors (Warning: high values may cause LAG!).
 	#Default: 32
-	#Range: > 1
+	# Default: 32
+	# Range: > 1
 	anchorRange = 32
-

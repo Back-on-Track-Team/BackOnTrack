@@ -1,0 +1,696 @@
+{
+  "id": "bloats",
+  "name": {
+    "translate": "collapsible_groups.group.bloats",
+    "fallback": "bloats"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ftbmaterials:brass_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:chromium_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:plutonium_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:stainless_steel_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:platinum_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:titanium_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tungsten_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iridium_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:zinc_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:uranium_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tin_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:steel_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silver_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:refined_glowstone_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:quartz_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:osmium_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:obsidian_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:nickel_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:netherite_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lumium_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lead_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iron_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:invar_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:graphite_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:gold_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:electrum_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:diamond_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:copper_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:constantan_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:bronze_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:aluminum_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silicon_rod"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:brass_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silicon_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:chromium_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:plutonium_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:platinum_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:titanium_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tungsten_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iridium_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:antimony_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:dimensional_shard_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:zinc_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:uranium_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tin_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:sulfur_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silver_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:quartz_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:osmium_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:nickel_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lumium_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lead_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iron_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:gold_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:diamond_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:copper_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:aluminum_shard"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:brass_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silicon_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:aluminum_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:apatite_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:bronze_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:constantan_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:copper_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:diamond_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:electrum_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:gold_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:graphite_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:invar_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iron_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lead_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lumium_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:netherite_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:nickel_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:obsidian_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:osmium_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:quartz_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:refined_glowstone_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:signalum_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silver_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:steel_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:sulfur_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tin_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:uranium_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:zinc_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:redstone_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:fluorite_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:emerald_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lapis_lazuli_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:resonating_ore_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:antimony_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:bauxite_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iridium_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:monazite_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tungsten_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:titanium_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:platinum_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:stainless_steel_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:plutonium_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:chromium_wire"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:platinum_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lapis_lazuli_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:emerald_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:fluorite_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:redstone_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:zinc_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:uranium_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tin_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silver_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:quartz_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:osmium_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:nickel_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lead_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iron_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:gold_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:diamond_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:copper_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:aluminum_chunk"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:brass_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silicon_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:chromium_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:plutonium_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:platinum_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:titanium_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tungsten_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iridium_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:antimony_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:zinc_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:uranium_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tin_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:sulfur_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:quartz_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:osmium_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:nickel_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lumium_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lead_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iron_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:gold_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:diamond_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:copper_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:aluminum_clump"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:platinum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lapis_lazuli_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:emerald_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:fluorite_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:redstone_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:zinc_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:uranium_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tin_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silver_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:quartz_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:osmium_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:nickel_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:lead_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iron_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:gold_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:diamond_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:copper_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:aluminum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:brass_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silicon_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:chromium_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:plutonium_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:stainless_steel_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:titanium_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:tin_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:silver_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:iron_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:copper_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:bronze_blade"
+      },
+      {
+        "type": "item",
+        "id": "ftbmaterials:aluminum_blade"
+      }
+    ]
+  }
+}

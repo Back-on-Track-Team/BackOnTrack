@@ -1,0 +1,112 @@
+{
+  "id": "cards",
+  "name": {
+    "translate": "collapsible_groups.group.cards",
+    "fallback": "cards"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "advanced_ae:camo_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:pick_craft_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:portable_workbench_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:recharging_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:flight_drift_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:night_vision_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:swim_speed_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:reach_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:luck_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:attack_speed_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:strength_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:regeneration_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:evasion_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:hp_buffer_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:magnet_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:auto_stock_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:auto_feeding_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:water_breathing_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:flight_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:lava_immunity_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:jump_height_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:quantum_upgrade_base"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:step_assist_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:sprint_speed_card"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:walk_speed_card"
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-ignoreUpdate:186
+ignoreUpdate:0
 updateNotification:true
 allowInternetAccess:true
 differentiateByServerAddress:true
@@ -36,7 +36,7 @@ renderWaypoints:true
 partialYTeleportation:true
 displayStainedGlass:true
 caveModeDepth:30
-caveModeStart:-35
+caveModeStart:2147483647
 autoCaveMode:-1
 legibleCaveMaps:false
 displayCaveModeStart:true
@@ -49,7 +49,7 @@ nightExport:false
 highlightsExport:false
 exportScaleDownSquare:20
 mapWritingDistance:-1
-displayClaims:false
+displayClaims:true
 claimsFillOpacity:46
 claimsBorderOpacity:80
 globalVersion:1

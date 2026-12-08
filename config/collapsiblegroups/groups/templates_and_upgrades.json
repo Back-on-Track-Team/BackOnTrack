@@ -1,0 +1,180 @@
+{
+  "id": "templates_and_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.templates_and_upgrades",
+    "fallback": "templates and upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "storagedrawers:upgrade_template"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:remote_group_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:remote_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:magnet_upgrade_3"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:magnet_upgrade_2"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:hopper_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:portability_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:balance_fill_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:fill_level_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:illumination_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:max_redstone_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:min_redstone_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:redstone_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:conversion_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:creative_vending_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:creative_storage_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:void_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:one_stack_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:netherite_storage_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:diamond_storage_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:emerald_storage_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:gold_to_netherite_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_to_netherite_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_to_diamond_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_to_gold_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_netherite_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_diamond_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_gold_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_to_iron_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:basic_to_netherite_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:basic_to_diamond_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:basic_to_gold_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:basic_to_iron_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:basic_to_copper_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:basic_tier_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:gold_storage_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:iron_storage_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:copper_storage_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "storagedrawers:obsidian_storage_upgrade"
+      }
+    ]
+  }
+}
