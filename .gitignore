@@ -84,3 +84,11 @@ config/jei/recipe-category-sort-order.ini
 config/sound_physics_remastered/allowed_sounds.properties
 config/sound_physics_remastered/occlusion.properties
 config/sound_physics_remastered/reflectivity.properties
+config/iris.properties
+config/sodium-fingerprint.json
+config/sodium-options.json
+config/ftbchunks-client.snbt
+config/ftblibrary-client.snbt
+config/ftbobsidian-client.snbt
+config/ftbquests-client.snbt
+config/ftbultimine-client.snbt

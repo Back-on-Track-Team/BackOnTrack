@@ -53409,6 +53409,10 @@
     "maxWaterDepth": 73,
     "implosionChance": 0.330409
   },
+  "kubejs:alkylate": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "kubejs:andesite_machine": {
     "maxWaterDepth": 50,
     "implosionChance": 0.31137055
@@ -53424,6 +53428,10 @@
   "kubejs:copper_machine": {
     "maxWaterDepth": 50,
     "implosionChance": 0.31137055
+  },
+  "kubejs:desulfurized_light_diesel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
   },
   "kubejs:dirt_water": {
     "maxWaterDepth": 400,
