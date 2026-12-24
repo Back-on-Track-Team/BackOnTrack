@@ -2,7 +2,7 @@
 # Default: 2.0
 # Range: 0.1 ~ 600.0
 hitResetSeconds = 2.0
-#How long the damage readout stays on screen/in chat after the last hit, in seconds.
+#How long the damage readout stays on screen after the last hit, in seconds. SCREEN readout only: a chat message stays in the chat.
 # Default: 5.0
 # Range: 0.1 ~ 60.0
 displayDurationSeconds = 5.0

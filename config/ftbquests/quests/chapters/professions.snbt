@@ -45,18 +45,12 @@
 			rewards: [{
 				count: 30
 				icon: {
-					components: {
-						"ftbquests:missing_item": "30x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "6C5F42C1888F0C63"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				team_reward: true
 				type: "item"
@@ -80,18 +74,12 @@
 			rewards: [{
 				count: 20
 				icon: {
-					components: {
-						"ftbquests:missing_item": "20x thermal:gold_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:gold_coin"
 				}
 				id: "1C0512EE817937AC"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:gold_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:gold_coin"
 				}
 				type: "item"
 			}]
@@ -116,18 +104,12 @@
 			rewards: [{
 				count: 5
 				icon: {
-					components: {
-						"ftbquests:missing_item": "5x thermal:gold_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:gold_coin"
 				}
 				id: "3CF028056F7AE881"
 				item: {
-					components: {
-						"ftbquests:missing_item": "5x thermal:gold_coin"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
+					count: 5
+					id: "createdeco:gold_coin"
 				}
 				type: "item"
 			}]
@@ -152,18 +134,12 @@
 			rewards: [{
 				count: 7
 				icon: {
-					components: {
-						"ftbquests:missing_item": "7x thermal:gold_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:gold_coin"
 				}
 				id: "587C2549924ECA48"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:gold_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:gold_coin"
 				}
 				type: "item"
 			}]
@@ -184,18 +160,12 @@
 			rewards: [{
 				count: 16
 				icon: {
-					components: {
-						"ftbquests:missing_item": "16x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "3DD643633E9221C5"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -240,18 +210,12 @@
 			rewards: [{
 				count: 24
 				icon: {
-					components: {
-						"ftbquests:missing_item": "24x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "6CD1B14E01A1C583"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -291,18 +255,12 @@
 			rewards: [{
 				count: 5
 				icon: {
-					components: {
-						"ftbquests:missing_item": "5x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "556A936662487411"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -326,18 +284,12 @@
 			rewards: [{
 				count: 7
 				icon: {
-					components: {
-						"ftbquests:missing_item": "7x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "6768D6E415DF490A"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -374,18 +326,12 @@
 			rewards: [{
 				count: 5
 				icon: {
-					components: {
-						"ftbquests:missing_item": "5x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "49408BEFEFB53485"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -425,18 +371,12 @@
 			rewards: [{
 				count: 30
 				icon: {
-					components: {
-						"ftbquests:missing_item": "30x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "6A260E513210A5EC"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -456,18 +396,12 @@
 			rewards: [{
 				count: 10
 				icon: {
-					components: {
-						"ftbquests:missing_item": "10x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "36B7B24AA3FDC153"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -490,36 +424,24 @@
 				{
 					count: 64
 					icon: {
-						components: {
-							"ftbquests:missing_item": "64x thermal:silver_coin"
-						}
-						id: "ftbquests:missing_item"
+						id: "createdeco:iron_coin"
 					}
 					id: "2D0AE8A50A861041"
 					item: {
-						components: {
-							"ftbquests:missing_item": "thermal:silver_coin"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "createdeco:iron_coin"
 					}
 					type: "item"
 				}
 				{
 					count: 12
 					icon: {
-						components: {
-							"ftbquests:missing_item": "12x thermal:silver_coin"
-						}
-						id: "ftbquests:missing_item"
+						id: "createdeco:iron_coin"
 					}
 					id: "669EBE70B6A20DAD"
 					item: {
-						components: {
-							"ftbquests:missing_item": "thermal:silver_coin"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "createdeco:iron_coin"
 					}
 					type: "item"
 				}
@@ -560,18 +482,12 @@
 			rewards: [{
 				count: 10
 				icon: {
-					components: {
-						"ftbquests:missing_item": "10x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "7E59A7C17A31420B"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -594,18 +510,12 @@
 			rewards: [{
 				count: 15
 				icon: {
-					components: {
-						"ftbquests:missing_item": "15x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "52D6E4A4E899255E"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -629,11 +539,8 @@
 			rewards: [{
 				id: "5129F88AFC59571B"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:gold_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:gold_coin"
 				}
 				type: "item"
 			}]
@@ -666,18 +573,12 @@
 			rewards: [{
 				count: 11
 				icon: {
-					components: {
-						"ftbquests:missing_item": "11x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "6010638D842C0AE0"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -698,18 +599,12 @@
 			rewards: [{
 				count: 35
 				icon: {
-					components: {
-						"ftbquests:missing_item": "35x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "62E8F44BE4F67D59"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				team_reward: true
 				type: "item"
@@ -744,18 +639,12 @@
 			rewards: [{
 				count: 15
 				icon: {
-					components: {
-						"ftbquests:missing_item": "15x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "3B15E4B6D13F5B17"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -784,18 +673,12 @@
 			id: "63091234CD1DDC49"
 			rewards: [{
 				icon: {
-					components: {
-						"ftbquests:missing_item": "25x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "2174769E057594DF"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -867,18 +750,12 @@
 			rewards: [{
 				count: 25
 				icon: {
-					components: {
-						"ftbquests:missing_item": "25x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "70F2CD8FB2C4315B"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -903,18 +780,12 @@
 			rewards: [{
 				count: 15
 				icon: {
-					components: {
-						"ftbquests:missing_item": "12x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "7EF6072CBC8C7E78"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -938,18 +809,12 @@
 			rewards: [{
 				count: 15
 				icon: {
-					components: {
-						"ftbquests:missing_item": "15x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "05CA0F2A134341DA"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -974,18 +839,12 @@
 			rewards: [{
 				count: 20
 				icon: {
-					components: {
-						"ftbquests:missing_item": "20x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "2A95B2F5EFAB71F7"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -1006,18 +865,12 @@
 			rewards: [{
 				count: 10
 				icon: {
-					components: {
-						"ftbquests:missing_item": "10x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "72EF7060B6AC3D43"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -1055,18 +908,12 @@
 			rewards: [{
 				count: 15
 				icon: {
-					components: {
-						"ftbquests:missing_item": "15x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "0B55119EFD8C78B6"
 				item: {
-					components: {
-						"ftbquests:missing_item": "thermal:silver_coin"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				type: "item"
 			}]
@@ -1110,18 +957,12 @@
 					auto: "enabled"
 					count: 6
 					icon: {
-						components: {
-							"ftbquests:missing_item": "7x thermal:silver_coin"
-						}
-						id: "ftbquests:missing_item"
+						id: "createdeco:iron_coin"
 					}
 					id: "1D4772CBE9FA9397"
 					item: {
-						components: {
-							"ftbquests:missing_item": "thermal:silver_coin"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "createdeco:iron_coin"
 					}
 					type: "item"
 				}
@@ -1153,11 +994,8 @@
 				{
 					id: "31DFC14AFF67B16B"
 					item: {
-						components: {
-							"ftbquests:missing_item": "thermal:gold_coin"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "createdeco:gold_coin"
 					}
 					type: "item"
 				}

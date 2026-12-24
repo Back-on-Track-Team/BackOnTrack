@@ -1,103 +1,125 @@
 #===========[ Loot Journal Client Config ]===========
 # Please prefer editing the config through the in-game 
 # configuration screen (available via the mods list),
-# as it includes many hints and quality-of-life improvements.
+# as it includes many hints and features.
+# 
+#-------------------[ Community ]--------------------
+#            Need help or have questions?
+#      Join our Discord: https://dsc.gg/obscuria
 #====================================================
-enableLootJournal = true
-showItemPickups = true
-showXpPickups = true
-showOverflowPickups = true
-abbreviateNumbers = true
-#Allowed Values: TYPE_NAMED, TYPE, STRICT, NONE
-mergeMode = "TYPE_NAMED"
-#Allowed Values: FIXED_SLOTS, SMOOTH_FLOW
-stackingMode = "SMOOTH_FLOW"
-# Default: 100
-# Range: 0 ~ 500
-maxNameWidth = 100
-# Default: 4.0
-# Range: 1.0 ~ 60.0
-displayTime = 4.0
-# Default: 9
-# Range: 1 ~ 64
-displayCapacity = 9
-# Default: 9
-# Range: 0 ~ 256
-queueSize = 9
-activeTheme = "Classic"
-#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
-screenAnchor = "BOTTOM_RIGHT"
-#Allowed Values: NATURAL, UP, DOWN
-growthDirection = "NATURAL"
-# Default: 0
-# Range: -256 ~ 256
-anchorXOffset = 0
-# Default: 32
-# Range: -256 ~ 256
-anchorYOffset = 32
-# Default: 2
-# Range: 0 ~ 16
-separation = 2
-# Default: 1.0
-# Range: 0.1 ~ 3.0
-scale = 1.0
-elementOrder = "COUNT 4px NAME 4px ICON 4px TOTAL"
-# Default: 0
-# Range: 0 ~ 32
-elementPaddingLeft = 0
-# Default: 0
-# Range: 0 ~ 32
-elementPaddingRight = 0
-# Default: 0
-# Range: 0 ~ 16
-elementPaddingTop = 0
-# Default: 0
-# Range: 0 ~ 16
-elementPaddingBottom = 0
-# Default: 0.8
-# Range: 0.0 ~ 5.0
-fadeInTime = 0.8
-# Default: 1.0
-# Range: 0.0 ~ 5.0
-fadeOutTime = 1.0
-#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
-fadeInEasing = "EASE_OUT_BACK"
-#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
-fadeOutEasing = "EASE_IN_CUBIC"
-# Default: 1.0
-# Range: 0.0 ~ 10.0
-pulseStrength = 1.0
-# Default: 0.5
-# Range: 0.0 ~ 5.0
-pulseTime = 0.5
-# Default: 0.1
-# Range: 0.0 ~ 1.0
-pulsePeak = 0.1
-#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
-pulseEaseIn = "EASE_OUT_CUBIC"
-#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
-pulseEaseOut = "EASE_OUT_ELASTIC"
-enableRayGlow = true
-trackItemPickups = false
-trackXpPickups = false
-enablePlayerFiltering = false
-playerWhitelist = []
-enableSounds = true
-soundId = "minecraft:entity.item.pickup"
-# Default: 1.0
-# Range: 0.0 ~ 1.0
-soundVolume = 1.0
-# Default: 1.0
-# Range: 0.0 ~ 2.0
-soundPitch = 1.0
-enableFiltering = false
-hideYourCommonItems = false
-hideOtherCommonItems = false
-#Allowed Values: ALLOW_ALL, DENY_ALL
-defaultFilterRule = "ALLOW_ALL"
-itemIdBlacklist = []
-itemIdWhitelist = []
-itemTagBlacklist = []
-itemTagWhitelist = []
-modIdBlacklist = []
-modIdWhitelist = []
+#
+[general]
+	enable_loot_journal = true
+	show_item_pickups = true
+	show_xp_pickups = true
+	show_overflow_pickups = true
+	abbreviate_numbers = true
+	ignore_server_pickups = false
+	#Allowed Values: TYPE_NAMED, TYPE, STRICT, NONE
+	merge_mode = "TYPE_NAMED"
+	#Allowed Values: FIXED_SLOTS, SMOOTH_FLOW
+	stacking_mode = "SMOOTH_FLOW"
+	# Default: 100
+	# Range: 0 ~ 500
+	max_name_width = 100
+	# Default: 4.0
+	# Range: 1.0 ~ 60.0
+	display_time = 4.0
+	# Default: 9
+	# Range: 1 ~ 64
+	display_capacity = 9
+	# Default: 9
+	# Range: 0 ~ 256
+	queue_size = 9
+
+[themes]
+	active_theme = "loot_journal:classic"
+
+[layout]
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	screen_anchor = "BOTTOM_RIGHT"
+	#Allowed Values: NATURAL, UP, DOWN
+	growth_direction = "NATURAL"
+	# Default: 0
+	# Range: -256 ~ 256
+	anchor_x_offset = 0
+	# Default: 32
+	# Range: -256 ~ 256
+	anchor_y_offset = 32
+	# Default: 2
+	# Range: 0 ~ 16
+	separation = 2
+	# Default: 1.0
+	# Range: 0.1 ~ 3.0
+	scale = 1.0
+	element_order = "COUNT 4px NAME 4px ICON 4px TOTAL"
+	# Default: 0
+	# Range: 0 ~ 32
+	element_padding_left = 0
+	# Default: 0
+	# Range: 0 ~ 32
+	element_padding_right = 0
+	# Default: 0
+	# Range: 0 ~ 16
+	element_padding_top = 0
+	# Default: 0
+	# Range: 0 ~ 16
+	element_padding_bottom = 0
+
+[effects]
+	# Default: 0.8
+	# Range: 0.0 ~ 5.0
+	fade_in_time = 0.8
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	fade_out_time = 1.0
+	#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
+	fade_in_easing = "EASE_OUT_BACK"
+	#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
+	fade_out_easing = "EASE_IN_CUBIC"
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	pulse_strength = 1.0
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	pulse_time = 0.5
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	pulse_peak = 0.1
+	#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
+	pulse_ease_in = "EASE_OUT_CUBIC"
+	#Allowed Values: LINEAR, CEIL, FLOOR, EASE_IN_SINE, EASE_IN_CIRCLE, EASE_IN_QUAD, EASE_IN_CUBIC, EASE_IN_QUART, EASE_IN_QUINT, EASE_IN_EXPO, EASE_IN_BACK, EASE_IN_ELASTIC, EASE_IN_BOUNCE, EASE_OUT_SINE, EASE_OUT_CIRCLE, EASE_OUT_QUAD, EASE_OUT_CUBIC, EASE_OUT_QUART, EASE_OUT_QUINT, EASE_OUT_EXPO, EASE_OUT_BACK, EASE_OUT_ELASTIC, EASE_OUT_BOUNCE, EASE_IN_OUT_SINE, EASE_IN_OUT_CIRCLE, EASE_IN_OUT_QUAD, EASE_IN_OUT_CUBIC, EASE_IN_OUT_QUART, EASE_IN_OUT_QUINT, EASE_IN_OUT_EXPO, EASE_IN_OUT_BACK, EASE_IN_OUT_ELASTIC, EASE_IN_OUT_BOUNCE, EASE_OUT_IN_SINE, EASE_OUT_IN_CIRCLE, EASE_OUT_IN_QUAD, EASE_OUT_IN_CUBIC, EASE_OUT_IN_QUART, EASE_OUT_IN_QUINT, EASE_OUT_IN_EXPO, EASE_OUT_IN_BACK, EASE_OUT_IN_ELASTIC, EASE_OUT_IN_BOUNCE
+	pulse_ease_out = "EASE_OUT_ELASTIC"
+	enable_ray_glow = true
+
+[tracking]
+	track_item_pickups = false
+	track_xp_pickups = false
+	enable_player_filtering = false
+	player_whitelist = []
+
+[sounds]
+	enable_custom_sound = false
+	sound_id = "minecraft:entity.item.pickup"
+	# Default: 0.2
+	# Range: 0.0 ~ 2.0
+	sound_volume = 0.2
+	# Default: 2.0
+	# Range: 0.0 ~ 2.0
+	sound_pitch = 2.0
+	# Default: 0.7
+	# Range: 0.0 ~ 2.0
+	sound_pitch_variance = 0.7
+
+[filtering]
+	enable_filtering = false
+	hide_your_common_items = false
+	hide_other_common_items = false
+	#Allowed Values: ALLOW_ALL, DENY_ALL
+	default_filter_rule = "ALLOW_ALL"
+	item_id_blacklist = []
+	item_id_whitelist = []
+	item_tag_blacklist = []
+	item_tag_whitelist = []
+	mod_id_blacklist = []
+	mod_id_whitelist = []

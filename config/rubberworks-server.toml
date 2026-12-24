@@ -14,3 +14,26 @@
 			[kinetics.stressValues.v2.impact]
 				compressor = 4.0
 				sapper = 4.0
+
+#.
+#Compressor heat handling and heat based speed bonus
+[compressor]
+	#.
+	#.
+	#Treat FADING heat as SMOULDERING so the Compressor does not stall between heat levels
+	fadingAsSmouldering = true
+	#.
+	#Compressor processing speed multiplier with SMOULDERING heat below it
+	# Default: 1.0
+	# Range: 0.10000000149011612 ~ 8.0
+	smoulderingSpeedMultiplier = 1.0
+	#.
+	#Compressor processing speed multiplier with KINDLED heat below it
+	# Default: 1.0
+	# Range: 0.10000000149011612 ~ 8.0
+	kindledSpeedMultiplier = 1.0
+	#.
+	#Compressor processing speed multiplier with SEETHING heat below it
+	# Default: 1.5
+	# Range: 0.10000000149011612 ~ 8.0
+	seethingSpeedMultiplier = 1.5

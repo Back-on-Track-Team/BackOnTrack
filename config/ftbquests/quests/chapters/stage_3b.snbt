@@ -40,11 +40,8 @@
 					count: 5
 					id: "22E52BC773E30D49"
 					item: {
-						components: {
-							"ftbquests:missing_item": "thermal:enderium_ingot"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "kubejs:enderium_ingot"
 					}
 					type: "item"
 				}
@@ -70,13 +67,13 @@
 		{
 			dependencies: ["3D02415BDBC492AA"]
 			icon: {
-				id: "minecraft:barrier"
+				id: "kubejs:enderium_ingot"
 			}
 			id: "2924B038389DFE3D"
 			tasks: [
 				{
 					id: "13221A4CD05B24F7"
-					item: { components: { "ftbquests:missing_item": "thermal:enderium_ingot" }, count: 1, id: "ftbquests:missing_item" }
+					item: { count: 1, id: "kubejs:enderium_ingot" }
 					type: "item"
 				}
 				{
@@ -179,13 +176,13 @@
 		{
 			dependencies: ["2924B038389DFE3D"]
 			icon: {
-				id: "minecraft:barrier"
+				id: "kubejs:enderium_gear"
 			}
 			id: "171B8663C68FA3A5"
 			tasks: [
 				{
 					id: "7875CFA87CCC1045"
-					item: { components: { "ftbquests:missing_item": "thermal:enderium_gear" }, count: 1, id: "ftbquests:missing_item" }
+					item: { count: 1, id: "kubejs:enderium_gear" }
 					type: "item"
 				}
 				{

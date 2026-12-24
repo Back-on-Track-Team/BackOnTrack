@@ -33,6 +33,9 @@
 			id: "0E98B4D2BBF55308"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:rotation_mechanism"
+				}
 				id: "591DCE5124A2C4C6"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -46,6 +49,7 @@
 				"1E263994D4883A08"
 				"19715EBCBBA1B4AD"
 			]
+			disable_toast: true
 			hide_until_deps_visible: true
 			icon: {
 				id: "create:precision_mechanism"
@@ -53,6 +57,9 @@
 			id: "69275ECFC147E15B"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "create:precision_mechanism"
+				}
 				id: "0FF38BBE3B19D9C2"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -66,6 +73,7 @@
 				"7D872F933F45809B"
 				"4DA3164A6CED529B"
 			]
+			disable_toast: true
 			hide_until_deps_visible: true
 			icon: {
 				id: "kubejs:pressure_mechanism"
@@ -74,6 +82,9 @@
 			shape: "diamond"
 			tasks: [{
 				disable_toast: true
+				icon: {
+					id: "kubejs:pressure_mechanism"
+				}
 				id: "27B07858A6018539"
 				stat: "minecraft:total_world_time"
 				type: "stat"
@@ -83,7 +94,10 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["7888F9129E9FE517"]
+			dependencies: [
+				"7888F9129E9FE517"
+				"19B36C589AFFBA16"
+			]
 			disable_toast: true
 			hide_until_deps_visible: true
 			icon: {
@@ -92,6 +106,9 @@
 			id: "2DC3AA8A89005C42"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:scorch_mechanism"
+				}
 				id: "12CFC84D3F01F49F"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -109,6 +126,9 @@
 			shape: "diamond"
 			size: 2.0d
 			tasks: [{
+				icon: {
+					id: "minecraft:oak_log"
+				}
 				id: "44831176CB3C26D6"
 				observation_type: "block_tag"
 				observe_type: 1
@@ -278,7 +298,11 @@
 			y: 7.0d
 		}
 		{
-			dependencies: ["466B6AA648B23C3A"]
+			dependencies: [
+				"466B6AA648B23C3A"
+				"5FFB68365F2E821B"
+			]
+			disable_toast: true
 			hide_until_deps_visible: true
 			icon: {
 				id: "kubejs:explosive_mechanism"
@@ -286,6 +310,9 @@
 			id: "0BAA1B60B372E283"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:explosive_mechanism"
+				}
 				id: "25D9F75B44333CD1"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -299,6 +326,7 @@
 				"0B2683CCC179B93F"
 				"57EF36B592C45D2C"
 			]
+			disable_toast: true
 			hide_until_deps_visible: true
 			icon: {
 				id: "kubejs:train_mechanism"
@@ -306,6 +334,9 @@
 			id: "1DDA0F521F4C0290"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:train_mechanism"
+				}
 				id: "3BDB6D2A6AC3776E"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -331,6 +362,7 @@
 		}
 		{
 			dependencies: ["0BAA1B60B372E283"]
+			disable_toast: true
 			hide_until_deps_visible: true
 			icon: {
 				id: "create:bar_of_chocolate"
@@ -356,6 +388,9 @@
 			id: "73CF11A2C0D4A9E5"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:power_mechanism"
+				}
 				id: "4B3947CAC6E1D82E"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -382,8 +417,9 @@
 		{
 			dependencies: [
 				"141CF17F211E6268"
-				"43C6E5ADE52CE877"
+				"7A80B449DD525F7D"
 			]
+			disable_toast: true
 			hide_until_deps_visible: true
 			icon: {
 				id: "kubejs:candy_mechanism"
@@ -391,6 +427,9 @@
 			id: "3B414CD7A815A774"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:candy_mechanism"
+				}
 				id: "43C6E5ADE52CE877"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -418,7 +457,7 @@
 			dependencies: ["0BAA1B60B372E283"]
 			hide_until_deps_visible: true
 			icon: {
-				id: "minecraft:barrier"
+				id: "kubejs:enderium_ingot"
 			}
 			id: "51F030004DBA106F"
 			shape: "diamond"
@@ -434,10 +473,17 @@
 				"51F030004DBA106F"
 				"54C5900FA1D351E9"
 			]
+			disable_toast: true
 			hide_until_deps_visible: true
+			icon: {
+				id: "kubejs:ender_mechanism"
+			}
 			id: "5A58143EF3AB6555"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:ender_mechanism"
+				}
 				id: "6D9D56D78CF6651A"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -451,6 +497,7 @@
 				"6C5432493CB78405"
 				"0199FF6088F9DE83"
 			]
+			hide_dependent_lines: true
 			hide_until_deps_visible: true
 			icon: {
 				id: "kubejs:high_power_mechanism"
@@ -458,6 +505,9 @@
 			id: "26002D6E3B0F08BC"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "kubejs:high_power_mechanism"
+				}
 				id: "5A66577A02B6A237"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -481,13 +531,21 @@
 			y: 12.5d
 		}
 		{
-			dependencies: ["4595F825A8A21E53"]
+			dependencies: [
+				"4595F825A8A21E53"
+				"0EDCA4434591E1B0"
+			]
+			hide_dependent_lines: true
+			hide_until_deps_visible: true
 			icon: {
 				id: "ae2:engineering_processor"
 			}
 			id: "4A2CAFA05FF9F099"
 			shape: "diamond"
 			tasks: [{
+				icon: {
+					id: "ae2:engineering_processor"
+				}
 				id: "65EEE10FDB6FDB97"
 				stat: "minecraft:play_time"
 				type: "stat"
@@ -502,6 +560,8 @@
 				"4A2CAFA05FF9F099"
 				"26002D6E3B0F08BC"
 			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
 			id: "730771BF0E2F329D"
 			size: 2.0d
 			tasks: [{
@@ -514,6 +574,7 @@
 		}
 		{
 			dependencies: ["69275ECFC147E15B"]
+			hide_until_deps_visible: true
 			icon: {
 				id: "create:cardboard"
 			}
@@ -528,9 +589,10 @@
 		{
 			dependencies: [
 				"072F6BA76ABDAC10"
-				"2F4948D507C18B70"
+				"66107B39B6257697"
 			]
 			disable_toast: true
+			hide_until_deps_visible: true
 			icon: {
 				id: "kubejs:logistic_mechanism"
 			}

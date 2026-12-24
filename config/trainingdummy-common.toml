@@ -1,12 +1,12 @@
 #How far (in blocks) mobs are pulled from to attack a dummy holding the lure bait in its main hand.
-# Default: 128.0
+# Default: 32.0
 # Range: 1.0 ~ 128.0
 baitRadius = 128.0
 #Identifies this server's modpack to the scoreboard dummy's leaderboard worker. Every server meant to share the same leaderboard must use the same value here. Leave blank to use the mod's built-in default shared leaderboard instead of a dedicated one.
 modpackId = ""
 #Friendly name shown in the global leaderboard's title (e.g. "ATM 11"). Purely cosmetic - has no effect on which leaderboard is used, that's still modpackId. Leave blank to just show a generic title.
 modpackDisplayName = ""
-#Minimum time between re-fetching the global leaderboard from the worker. The server only fetches it on demand, when a player opens the scoreboard dummy's screen and the cached copy is older than this - with nobody opening the screen, no fetch ever happens. Only used while globalLeaderboardEnabled is on.
+#Minimum time between re-fetching the global leaderboard from the worker. The server only fetches it on demand, when a player opens the scoreboard dummy's screen or a record is hit before the leaderboard was loaded, and only if the cached copy is older than this. Only used while globalLeaderboardEnabled is on.
 # Default: 600
 # Range: 10 ~ 86400
 leaderboardRefreshSeconds = 600
@@ -22,3 +22,7 @@ workerApiKey = ""
 globalLeaderboardEnabled = true
 #Extra item IDs that can never score a leaderboard hit, ADDED ON TOP of the mod's own built-in blacklist (mahoutsukai:morgan, occultism_extra_spirits:forbidden_butcher_knife, every Avaritia and Modern Industrialization item, and anything with "infinity" or "quantum" in its ID). A hit dealt with a blacklisted item in the player's main hand is ignored entirely, both locally and globally, as if it never happened. Three formats: an exact item ID ("minecraft:netherite_sword"), a whole mod's namespace with "modid:*" ("avaritia:*" blocks every Avaritia item), or - for anything with no ":" at all, a case-insensitive substring match against every item's ID, so "sword" blocks any item from any mod whose ID contains "sword". Leave empty to add nothing beyond the built-in blacklist.
 weaponBlacklist = []
+#Item IDs whose pages are always hidden from the Training Dummy Guidebook. A page that declares an item (like the Lure Bait chapter) is already hidden on its own when no recipe makes that item or when the item is in the c:hidden_from_recipe_viewers tag; use this to hide it anyway.
+guideHiddenItems = []
+#Item IDs whose pages are always shown in the Training Dummy Guidebook, even with no recipe or with the c:hidden_from_recipe_viewers tag (for example an item given by quests). guideHiddenItems wins if an ID is in both lists.
+guideShownItems = []

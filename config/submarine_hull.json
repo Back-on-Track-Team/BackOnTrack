@@ -2489,6 +2489,10 @@
     "maxWaterDepth": 29,
     "implosionChance": 0.4806853
   },
+  "amendments:supplementaries/wall_redstone_lantern": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
+  },
   "amendments:tool_hook": {
     "maxWaterDepth": 20,
     "implosionChance": 0.6
@@ -48161,12 +48165,40 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "createcasing:zinc_adjustable_chain_gearshift": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_automatic_clutch": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createcasing:zinc_casing": {
     "maxWaterDepth": 47,
     "implosionChance": 0.330409
   },
+  "createcasing:zinc_chain_conveyor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_clutch": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createcasing:zinc_cogwheel": {
     "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_configurable_gearbox": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_deployer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_depot": {
+    "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
   "createcasing:zinc_encased_acacia_cogwheel": {
@@ -48233,6 +48265,10 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "createcasing:zinc_encased_chain_drive": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createcasing:zinc_encased_cherry_cogwheel": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
@@ -48282,6 +48318,10 @@
     "implosionChance": 0.330409
   },
   "createcasing:zinc_encased_dark_oak_shaft": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_encased_fan": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
@@ -48385,6 +48425,14 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "createcasing:zinc_gearbox": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_gearshift": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createcasing:zinc_glass_fluid_pipe": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
@@ -48401,17 +48449,53 @@
     "maxWaterDepth": 47,
     "implosionChance": 0.330409
   },
+  "createcasing:zinc_mechanical_drill": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_mechanical_harvester": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_mechanical_plough": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createcasing:zinc_mechanical_pump": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
+  },
+  "createcasing:zinc_mechanical_roller": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_mechanical_saw": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_mixer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
   },
   "createcasing:zinc_portable_fluid_interface": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "createcasing:zinc_portable_storage_interface": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createcasing:zinc_press": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createcasing:zinc_shaft": {
     "maxWaterDepth": 41,
     "implosionChance": 0.39013878
+  },
+  "createcasing:zinc_slicer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
   },
   "createcasing:zinc_smart_fluid_pipe": {
     "maxWaterDepth": 85,
@@ -49993,6 +50077,10 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.36513877
   },
+  "createpropulsion:barred_platinum_casing": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
   "createpropulsion:cable": {
     "maxWaterDepth": 62,
     "implosionChance": 0.40263876
@@ -50037,9 +50125,25 @@
     "maxWaterDepth": 83,
     "implosionChance": 0.23637056
   },
+  "createpropulsion:glass_platinum_pipe": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createpropulsion:hydrazine": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createpropulsion:hydropump": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36513877
+  },
   "createpropulsion:ion_thruster": {
     "maxWaterDepth": 100,
     "implosionChance": 0.16405621
+  },
+  "createpropulsion:lidar": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
   },
   "createpropulsion:liquid_burner": {
     "maxWaterDepth": 70,
@@ -50073,9 +50177,17 @@
     "maxWaterDepth": 71,
     "implosionChance": 0.31137055
   },
+  "createpropulsion:platinum_pipe": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "createpropulsion:raw_platinum_block": {
     "maxWaterDepth": 96,
     "implosionChance": 0.15540898
+  },
+  "createpropulsion:rcs_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
   },
   "createpropulsion:redstone_converter": {
     "maxWaterDepth": 30,
@@ -50084,6 +50196,14 @@
   "createpropulsion:redstone_transmission": {
     "maxWaterDepth": 68,
     "implosionChance": 0.36513877
+  },
+  "createpropulsion:reinforced_platinum_casing": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:single_rcs_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
   },
   "createpropulsion:solid_burner": {
     "maxWaterDepth": 68,
@@ -50096,6 +50216,26 @@
   "createpropulsion:stirling_engine": {
     "maxWaterDepth": 68,
     "implosionChance": 0.36513877
+  },
+  "createpropulsion:striped_platinum_casing": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:symmetric_copycat_wing": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:symmetric_copycat_wing_12": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:symmetric_copycat_wing_8": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:symmetric_wing": {
+    "maxWaterDepth": 60,
+    "implosionChance": 0.41513878
   },
   "createpropulsion:tempered_wing": {
     "maxWaterDepth": 60,
@@ -52989,6 +53129,14 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "hephaestus:molten_certus_quartz_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_chromium_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "hephaestus:molten_cobalt_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
@@ -53005,6 +53153,10 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "hephaestus:molten_dimensional_shard_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "hephaestus:molten_electrum_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
@@ -53018,6 +53170,18 @@
     "implosionChance": 0.05
   },
   "hephaestus:molten_enderium_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_entro_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_fluix_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_garnet_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
@@ -53069,6 +53233,10 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "hephaestus:molten_moonstone_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "hephaestus:molten_netherite_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
@@ -53081,11 +53249,27 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "hephaestus:molten_olivine_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_onyx_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "hephaestus:molten_osmium_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "hephaestus:molten_peridot_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "hephaestus:molten_platinum_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_prismarine_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
@@ -53102,6 +53286,14 @@
     "implosionChance": 0.05
   },
   "hephaestus:molten_refined_obsidian_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_ruby_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_sapphire_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
@@ -53137,11 +53329,23 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "hephaestus:molten_titanium_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_topaz_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "hephaestus:molten_uranium_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
   "hephaestus:molten_wax_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "hephaestus:molten_wrought_iron_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
@@ -58037,6 +58241,10 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "petrochem:alkylate": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "petrochem:asphalt": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
@@ -58216,6 +58424,10 @@
   "petrochem:steam": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
+  },
+  "petrochem:steam_output": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
   },
   "petrochem:steel_block": {
     "maxWaterDepth": 101,
@@ -65369,6 +65581,246 @@
     "maxWaterDepth": 86,
     "implosionChance": 0.2197415
   },
+  "rechiseled:exposed_copper_block_bars": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_bars_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_bars_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_bars_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_bars_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_bars_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_circles": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_circles_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_circles_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_circles_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_circles_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_circles_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_cone": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_cone_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_cone_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_gears": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_gears_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_gears_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_gears_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_gears_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_gears_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_lines": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_lines_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_lines_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_lines_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_lines_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_lines_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pattern": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pattern_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pattern_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pattern_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pattern_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pattern_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pillar": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pillar_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pillar_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pillar_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pillar_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_pillar_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_polished": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_polished_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_polished_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_polished_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_polished_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_polished_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_shafts": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_shafts_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_shafts_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_shafts_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_shafts_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_shafts_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_small_bricks": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_small_bricks_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_small_bricks_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_small_bricks_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_small_bricks_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_small_bricks_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_smooth": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_smooth_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:exposed_copper_block_smooth_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "rechiseled:glowstone_brick_pattern": {
     "maxWaterDepth": 28,
     "implosionChance": 0.55876356
@@ -69413,6 +69865,246 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "rechiseled:oxidized_copper_block_bars": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_bars_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_bars_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_bars_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_bars_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_bars_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_circles": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_circles_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_circles_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_circles_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_circles_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_circles_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_cone": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_cone_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_cone_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_gears": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_gears_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_gears_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_gears_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_gears_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_gears_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_lines": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_lines_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_lines_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_lines_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_lines_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_lines_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pattern": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pattern_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pattern_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pattern_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pattern_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pattern_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pillar": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pillar_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pillar_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pillar_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pillar_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_pillar_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_polished": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_polished_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_polished_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_polished_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_polished_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_polished_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_shafts": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_shafts_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_shafts_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_shafts_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_shafts_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_shafts_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_small_bricks": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_small_bricks_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_small_bricks_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_small_bricks_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_small_bricks_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_small_bricks_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_smooth": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_smooth_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:oxidized_copper_block_smooth_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "rechiseled:prismarine_bricks_beams": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
@@ -72941,6 +73633,1206 @@
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
   },
+  "rechiseled:waxed_copper_block_bars": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_bars_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_bars_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_bars_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_bars_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_bars_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_circles": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_circles_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_circles_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_circles_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_circles_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_circles_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_cone": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_cone_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_cone_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_gears": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_gears_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_gears_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_gears_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_gears_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_gears_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_lines": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_lines_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_lines_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_lines_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_lines_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_lines_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pattern": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pattern_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pattern_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pattern_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pattern_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pattern_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pillar": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pillar_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pillar_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pillar_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pillar_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_pillar_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_polished": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_polished_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_polished_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_polished_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_polished_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_polished_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_shafts": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_shafts_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_shafts_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_shafts_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_shafts_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_shafts_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_small_bricks": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_small_bricks_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_small_bricks_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_small_bricks_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_small_bricks_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_small_bricks_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_smooth": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_smooth_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_copper_block_smooth_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_bars": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_bars_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_bars_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_bars_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_bars_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_bars_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_circles": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_circles_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_circles_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_circles_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_circles_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_circles_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_cone": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_cone_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_cone_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_gears": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_gears_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_gears_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_gears_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_gears_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_gears_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_lines": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_lines_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_lines_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_lines_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_lines_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_lines_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pattern": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pattern_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pattern_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pattern_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pattern_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pattern_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pillar": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pillar_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pillar_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pillar_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pillar_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_pillar_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_polished": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_polished_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_polished_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_polished_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_polished_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_polished_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_shafts": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_shafts_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_shafts_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_shafts_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_shafts_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_shafts_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_small_bricks": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_small_bricks_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_small_bricks_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_small_bricks_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_small_bricks_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_smooth": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_smooth_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_exposed_copper_block_smooth_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_bars": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_bars_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_bars_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_bars_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_bars_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_circles": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_circles_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_circles_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_circles_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_circles_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_circles_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_cone": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_cone_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_cone_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_gears": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_gears_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_gears_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_gears_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_gears_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_gears_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_lines": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_lines_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_lines_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_lines_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_lines_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_lines_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pattern": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pattern_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pattern_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pattern_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pattern_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pattern_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pillar": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pillar_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pillar_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pillar_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pillar_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_pillar_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_polished": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_polished_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_polished_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_polished_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_polished_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_polished_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_shafts": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_shafts_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_shafts_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_shafts_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_shafts_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_shafts_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_small_bricks": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_small_bricks_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_small_bricks_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_smooth": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_smooth_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_oxidized_copper_block_smooth_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_bars": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_bars_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_bars_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_bars_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_bars_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_bars_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_circles": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_circles_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_circles_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_circles_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_circles_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_circles_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_cone": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_cone_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_cone_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_gears": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_gears_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_gears_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_gears_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_gears_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_gears_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_lines": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_lines_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_lines_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_lines_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_lines_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_lines_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pattern": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pattern_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pattern_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pattern_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pattern_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pattern_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pillar": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pillar_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pillar_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pillar_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pillar_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_pillar_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_polished": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_polished_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_polished_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_polished_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_polished_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_polished_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_shafts": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_shafts_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_shafts_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_shafts_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_shafts_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_shafts_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_small_bricks": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_small_bricks_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_small_bricks_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_small_bricks_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_smooth": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_smooth_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:waxed_weathered_copper_block_smooth_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_bars": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_bars_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_bars_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_bars_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_bars_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_bars_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_circles": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_circles_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_circles_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_circles_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_circles_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_circles_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_cone": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_cone_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_cone_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_gears": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_gears_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_gears_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_gears_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_gears_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_gears_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_lines": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_lines_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_lines_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_lines_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_lines_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_lines_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pattern": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pattern_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pattern_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pattern_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pattern_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pattern_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pillar": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pillar_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pillar_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pillar_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pillar_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_pillar_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_polished": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_polished_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_polished_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_polished_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_polished_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_polished_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_shafts": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_shafts_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_shafts_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_shafts_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_shafts_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_shafts_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_small_bricks": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_small_bricks_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_small_bricks_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_small_bricks_slab_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_small_bricks_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_small_bricks_stairs_connecting": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_smooth": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_smooth_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "rechiseled:weathered_copper_block_smooth_stairs": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "rubberworks:compressor": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
@@ -73397,6 +75289,10 @@
     "maxWaterDepth": 105,
     "implosionChance": 0.05
   },
+  "sophisticatedbackpacks:sleeping_bag": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
   "sophisticatedstorage:acacia_storage_connector": {
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
@@ -73437,6 +75333,10 @@
     "maxWaterDepth": 59,
     "implosionChance": 0.39013878
   },
+  "sophisticatedstorage:copper_tank": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
   "sophisticatedstorage:crimson_storage_connector": {
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
@@ -73461,6 +75361,10 @@
     "maxWaterDepth": 59,
     "implosionChance": 0.39013878
   },
+  "sophisticatedstorage:diamond_tank": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
   "sophisticatedstorage:gold_barrel": {
     "maxWaterDepth": 33,
     "implosionChance": 0.475
@@ -73473,6 +75377,10 @@
     "maxWaterDepth": 59,
     "implosionChance": 0.39013878
   },
+  "sophisticatedstorage:gold_tank": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
   "sophisticatedstorage:iron_barrel": {
     "maxWaterDepth": 33,
     "implosionChance": 0.475
@@ -73484,6 +75392,10 @@
   "sophisticatedstorage:iron_shulker_box": {
     "maxWaterDepth": 59,
     "implosionChance": 0.39013878
+  },
+  "sophisticatedstorage:iron_tank": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
   },
   "sophisticatedstorage:jungle_storage_connector": {
     "maxWaterDepth": 45,
@@ -73601,6 +75513,10 @@
     "maxWaterDepth": 154,
     "implosionChance": 0.05
   },
+  "sophisticatedstorage:netherite_tank": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
+  },
   "sophisticatedstorage:oak_storage_connector": {
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
@@ -73628,6 +75544,10 @@
   "sophisticatedstorage:storage_output": {
     "maxWaterDepth": 80,
     "implosionChance": 0.25540897
+  },
+  "sophisticatedstorage:tank": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
   },
   "sophisticatedstorage:warped_storage_connector": {
     "maxWaterDepth": 45,
@@ -74780,6 +76700,10 @@
   "supplementaries:redstone_illuminator": {
     "maxWaterDepth": 28,
     "implosionChance": 0.55876356
+  },
+  "supplementaries:redstone_lantern": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
   },
   "supplementaries:relayer": {
     "maxWaterDepth": 71,

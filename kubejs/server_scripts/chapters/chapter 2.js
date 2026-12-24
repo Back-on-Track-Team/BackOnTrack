@@ -216,13 +216,3 @@ ServerEvents.recipes((bot) => {
 	})
 
 })
-
-ServerEvents.recipes((bot) => {
-
-	bot.custom({
-		type: 'ae2:charger',
-		ingredient: { item: AE2('certus_quartz_crystal') },
-		result: { id: AE2('charged_certus_quartz_crystal'), count: 1 }
-	})
-
-})

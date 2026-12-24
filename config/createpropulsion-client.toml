@@ -1,16 +1,79 @@
-["Stirling Engine"]
-	#Revolution period of the simulated shaft (affects only piston movement).
-	"Revolution period" = 0.2
-	#Radius of the simulated crank.
-	"Crank radius" = 0.125
-	#Length of the simulated conrod.
-	"Conrod length" = 0.5
-
-[Debug]
-	#Render thruster debug overlays (plume ray, obstruction hits, damage zones).
-	Thruster = false
-
-["Thruster Plumes"]
-	#How every thruster plume is rendered. Particle uses normal particle effects; Shader uses the procedural plume shader.
-	#Allowed Values: PARTICLE, SHADER
+#Thruster plume rendering.
+[thrusterPlumes]
+	#How every thruster plume is rendered. Particle uses normal particle effects; Shader uses the procedural plume shader; Shader 2.0 uses the blocky voxel plume with a dynamic light.
+	#Allowed Values: PARTICLE, SHADER, SHADER_2
 	renderMode = "PARTICLE"
+	#Shader 2.0 only: thrusters cast a dynamic Veil light.
+	veilLight = true
+	#Particle mode only: disable plume particle collisions.
+	disableParticlePhysics = false
+	#Particle mode only: disable plume particles curving with the thruster's motion.
+	disableParticlePlumeCurving = false
+	#Particle mode only: maximum particles per tick per active thruster.
+	# Default: 4
+	# Range: 0 ~ 64
+	particlesPerTick = 4
+	#Particle mode only: scales exhaust particle count for solid fuel thrusters.
+	# Default: 0.35
+	# Range: 0.0 ~ 32.0
+	solidFuelParticleCountMultiplier = 0.35
+	#Particle mode only: scales exhaust particle velocity for solid fuel thrusters.
+	# Default: 0.4
+	# Range: 0.0 ~ 32.0
+	solidFuelParticleVelocityMultiplier = 0.4
+
+#Plume color overrides when a dye is applied to a thruster. Values are RRGGBB hex strings.
+[thrusterDyeColors]
+	white = "FFFFFF"
+	orange = "FF8000"
+	magenta = "FF00FF"
+	light_blue = "00BFFF"
+	yellow = "FFFF00"
+	lime = "7FFF00"
+	pink = "FF69B4"
+	gray = "808080"
+	light_gray = "C0C0C0"
+	cyan = "00FFFF"
+	purple = "BF00FF"
+	blue = "5555FF"
+	brown = "C86400"
+	green = "00C800"
+	red = "FF0000"
+	black = "2A2A2A"
+
+#RCS thruster visuals and sound.
+[rcsThruster]
+	#Scale of the RCS flame.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	flameScale = 1.0
+	#Volume of the RCS sound.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	soundVolume = 1.0
+	#Distance in blocks at which the RCS sound fades out.
+	# Default: 32
+	# Range: 1 ~ 256
+	soundRangeBlocks = 32
+
+#Stirling engine animation. Affects only the look of the pistons.
+[stirlingEngine]
+	#Revolution period of the simulated shaft.
+	# Default: 0.2
+	# Range: 0.001 ~ 100.0
+	revolutionPeriod = 0.2
+	#Radius of the simulated crank.
+	# Default: 0.125
+	# Range: 0.001 ~ 10.0
+	crankRadius = 0.125
+	#Length of the simulated conrod.
+	# Default: 0.5
+	# Range: 0.001 ~ 10.0
+	conrodLength = 0.5
+
+#Debug overlays.
+[debug]
+	#Render thruster debug overlays (plume ray, obstruction hits, damage zones).
+	thruster = false
+	#Render lidar rays. Red: block, magenta: ship, yellow: entity, cyan: nothing hit.
+	lidar = false

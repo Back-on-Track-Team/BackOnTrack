@@ -7,6 +7,7 @@ let GB = (id, x) => MOD("gearbox", id, x)
 let HP = (id, x) => MOD("hephaestus", id, x)
 let KJ = (id, x) => MOD("kubejs", id, x)
 let MC = (id, x) => MOD("minecraft", id, x)
+let MT = (id, x) => MOD("ftbmaterials", id, x)
 let PC = (id, x) => MOD("petrochem", id, x)
 
 ServerEvents.recipes((bot) => {
@@ -42,7 +43,9 @@ ServerEvents.recipes((bot) => {
 	})
 
 	bot.recipes.createMixing(BC('cast_iron_ingot'), [Fluid.of(HP('molten_iron'), 90), MC('charcoal', 1)]).heated()
+	bot.recipes.gearboxPyroprocessing(MT('coal_coke_gem'), MC('coal'))
 	bot.recipes.createMixing(Fluid.of(BC('molten_steel'), 90), [Fluid.of(HP('molten_iron'), 90), PC('petroleum_coke')]).heated()
+	bot.recipes.createMixing(Fluid.of(BC('molten_steel'), 90), [Fluid.of(HP('molten_iron'), 90), MT('coal_coke_gem')]).heated()
 
 	bot.custom({
 		type: 'createbigcannons:melting',

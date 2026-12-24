@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "kubejs:nickel_ore",
+    "kubejs:lead_ore",
+    "kubejs:tin_ore",
+    "kubejs:sulfur_ore",
+    "kubejs:niter_ore",
+    "kubejs:apatite_ore",
+    "kubejs:cinnabar_ore"
+  ],
+  "step": "underground_ores"
+}

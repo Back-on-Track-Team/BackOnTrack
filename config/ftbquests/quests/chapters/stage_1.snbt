@@ -416,7 +416,7 @@
 			dependencies: ["5799D55BB26BA52C"]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:barrier"
+				id: "gearbox:kinetic_machine"
 			}
 			id: "718B4AEA38DD5EEB"
 			rewards: [{
@@ -433,13 +433,10 @@
 				consume_items: true
 				count: 8L
 				icon: {
-					components: {
-						"ftbquests:missing_item": "8x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "0F58372CBE6CC0C0"
-				item: { components: { "ftbquests:missing_item": "thermal:silver_coin" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "createdeco:iron_coin" }
 				type: "item"
 			}]
 			x: -4.5d
@@ -449,7 +446,7 @@
 			dependencies: ["718B4AEA38DD5EEB"]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:barrier"
+				id: "gearbox:kinetic_machine"
 			}
 			id: "05092C227E729611"
 			rewards: [{
@@ -466,13 +463,10 @@
 				consume_items: true
 				count: 16L
 				icon: {
-					components: {
-						"ftbquests:missing_item": "16x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "3D623D6AC2A7DA95"
-				item: { components: { "ftbquests:missing_item": "thermal:silver_coin" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "createdeco:iron_coin" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -482,7 +476,7 @@
 			dependencies: ["05092C227E729611"]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:barrier"
+				id: "gearbox:kinetic_machine"
 			}
 			id: "6090224FB9CF8269"
 			rewards: [{
@@ -499,13 +493,10 @@
 				consume_items: true
 				count: 24L
 				icon: {
-					components: {
-						"ftbquests:missing_item": "24x thermal:silver_coin"
-					}
-					id: "ftbquests:missing_item"
+					id: "createdeco:iron_coin"
 				}
 				id: "7AEDDACF12DF0CF9"
-				item: { components: { "ftbquests:missing_item": "thermal:silver_coin" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "createdeco:iron_coin" }
 				type: "item"
 			}]
 			x: -1.5d

@@ -31,6 +31,9 @@
 	#Accepted formats: #AARRGGBB, 0xAARRGGBB, AARRGGBB, or RGB variants that keep the default alpha.
 	expandedGroupBorderColor = "#66FFFFFF"
 	showCategorySidebar = true
+	#When collapsed groups show their ingredient preview grid.
+	#Allowed Values: ALWAYS, SHIFT, NEVER
+	tooltipPreviewMode = "ALWAYS"
 
 [debug]
 	#Show Collapsible Groups timing logs in the game log.

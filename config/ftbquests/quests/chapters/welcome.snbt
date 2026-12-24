@@ -113,6 +113,11 @@
 									-2089290051
 								]
 								name: "MitinhoPlayer"
+								properties: [{
+									name: "textures"
+									signature: "sxK8I+lJqvoR6kBE5V9AKx63yPbatm3jcYCIlumWzF/6V/7n1kEb8yeWSNyBuVgNnlDbjQfTaIHCF/VNmyLL1IxYzXKLaJLqn9K75aNAx7kN3rPlIGFB+2XeuBdqHTEYGh3TxtbvEpWurCNnU/FKaf1DDW6Rg2A3sIKggIjnAynM5wnyRx9dPXRkL0zcccNpRCYybqZVMGrxDwDkv0WJjzF10EbWPxaz8FoAoAEyCfvckK82j0CoHpXAjvXhLZSjZ5tKh1xzur/8oLbCVML7FgSHOUOvXiK+AKCc/DRknbfJNRI7INNPm/rM2WjbTfo2PFVyNaTjlauZFBQtnqnHT2nQ+80JG7ULG5AetJtH4QZao9pyzPsaMVYwLFSQJMOMor+eUdwc9s93Szr4zX/pUPb5wpWfcCLP04ciD7tLiPFquPKhp2xjxU56l20DNDLkrQvvPVY890e8gobRW3N5mbNvRBfC/DBbUAYXITrTaZa637H8aUmVOhWR165o4NPWZv8QOkxo42nkaiSWhjRcc4dX0gnlhIkM/Bk13aOCJwvYj972sUeLSELR0xom4LMINtM38OPbOKUuywC2sxE7M7ox/ZmJtcl7x1yDNZKtcXxn4mFzYFohrryAYoP5hssSjGyTLLC7s4uy0JfFVKhGJ/Chivx8F7VsLQY3oQdqf1w="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTc5Nzg5MDA1NTA5MiwKICAicHJvZmlsZUlkIiA6ICIxNjY2MDRhNmY5ODc0ZmQxYjg3ZDc3NjQ4Mzc3ZjZiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaXRpbmhvUGxheWVyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU3ODI1MGIzMWZjMzljOGE2ZmNiMDI4NjNmNmE0MDgxNzg2ZDdjZGVmY2I1OWE5N2YxYTNkOTc5ODA3M2ZkMGUiCiAgICB9CiAgfQp9"
+								}]
 							}
 						}
 						count: 1
@@ -280,11 +285,8 @@
 					count: 3
 					id: "40C039DDFFD080E4"
 					item: {
-						components: {
-							"ftbquests:missing_item": "thermal:silver_coin"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "createdeco:iron_coin"
 					}
 					random_bonus: 2
 					team_reward: false

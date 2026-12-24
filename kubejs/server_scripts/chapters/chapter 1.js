@@ -174,7 +174,7 @@ ServerEvents.recipes((bot) => {
 
 ServerEvents.recipes((bot) => {
 
-	bot.shapeless(RW('rubber', 3), [MC('slime_ball'), MT('sulfur_dust')])
+	bot.shapeless(RW('rubber', 3), [MC('slime_ball'), MT('sulfur_gem')])
 
 	let sapTree = (mod, fluid, type) => {
 		bot.recipes.rubberworksSapping(fluid, [`${mod}:${type}_log`, `${mod}:${type}_leaves`])
@@ -229,6 +229,80 @@ ServerEvents.recipes((bot) => {
 			bot.stonecutting(full, trim)
 			bot.stonecutting(Item.of(half, 2), trim)
 		})
+	})
+
+})
+
+ServerEvents.recipes((bot) => {
+
+	let AP = (id, x) => MOD("architects_palette", id, x)
+	let FD = (id, x) => MOD("farmersdelight", id, x)
+
+	bot.remove({ output: CR('andesite_casing') })
+	bot.custom({
+		type: 'create:item_application',
+		ingredients: [{ tag: 'minecraft:logs' }, { item: CR('andesite_alloy') }],
+		results: [{ id: CR('andesite_casing') }]
+	})
+
+	bot.shapeless(CR('sail_frame'), [CR('white_sail')])
+	bot.shapeless(CR('white_sail'), [CR('sail_frame')])
+	bot.shaped(CR('white_sail', 2), [
+		'SSS',
+		'NAN',
+		'SSS'
+	], { A: MC('white_wool'), N: CR('zinc_nugget'), S: MC('stick') })
+
+	bot.shaped(CR('belt_connector', 3), [
+		'SSS',
+		'SSS'
+	], { S: RW('rubber_sheet') })
+
+	bot.recipes.createMilling(MT('sulfur_dust'), MT('sulfur_gem')).processingTime(500)
+	bot.recipes.createMilling(MT('niter_dust'), MT('niter_gem')).processingTime(500)
+	bot.recipes.createMixing(MC('gunpowder', 6), [MC('charcoal', 2), MT('sulfur_dust'), MT('niter_dust', 3)]).processingTime(1)
+	bot.recipes.createSplashing([CreateItem.of(MC('clay_ball'), 0.65)], MC('sand'))
+	bot.recipes.createMilling(KJ('zinc_dust'), CR('zinc_ingot'))
+
+	let knife = (id, material) => {
+		bot.shaped(FD(id), ['S ', ' M'], { M: material, S: '#c:rods/wooden' })
+	}
+
+	knife('flint_knife', MC('flint'))
+	knife('iron_knife', MC('iron_ingot'))
+	knife('golden_knife', MC('gold_ingot'))
+	knife('diamond_knife', MC('diamond'))
+
+	bot.shaped('decorative_blocks:lattice', [
+		'SS',
+		'SS'
+	], { S: '#c:rods/wooden' })
+
+	bot.shaped('trashcans:item_trash_can', [
+		'SSS',
+		'AEA',
+		'AAA'
+	], { S: CR('iron_sheet'), A: CR('andesite_alloy'), E: MC('ender_pearl') })
+
+	bot.replaceInput({ id: CR('crafting/kinetics/rope_pulley') }, '#minecraft:wool', '#supplementaries:ropes')
+	bot.replaceInput({ output: CR('adjustable_chain_gearshift') }, CR('electron_tube'), MC('redstone'))
+
+	bot.shaped(AP('plating_block', 8), [
+		'SSS',
+		'SCS',
+		'SSS'
+	], { C: CR('iron_sheet'), S: MC('stone') })
+
+	bot.stonecutting(AP('charcoal_block'), MC('charcoal'))
+	bot.stonecutting('2x biomesoplenty:rose_quartz_block', CR('rose_quartz'))
+
+	bot.recipes.createCutting(AP('stripped_twisted_log'), AP('twisted_log')).processingTime(50)
+	bot.recipes.createCutting(AP('twisted_planks', 6), AP('stripped_twisted_log')).processingTime(50)
+	bot.recipes.createCutting(AP('twisted_slab', 2), AP('twisted_planks')).processingTime(50)
+
+	let sands = ['black_sand', 'white_sand', 'orange_sand']
+	sands.forEach(sand => {
+		bot.recipes.createSplashing([CreateItem.of(MC('clay_ball'), 0.25)], `biomesoplenty:${sand}`)
 	})
 
 })

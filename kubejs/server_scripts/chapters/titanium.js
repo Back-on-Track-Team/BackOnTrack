@@ -28,6 +28,7 @@ ServerEvents.recipes((bot) => {
 ServerEvents.recipes((bot) => {
 
 	bot.recipes.gearboxIrradiating([Fluid.of(GB('chlorine'), 250), KJ('sodium_powder', 2)], Fluid.of(KJ('tnt6'), 250), 0xf005fe, 2)
+	bot.recipes.gearboxIrradiating(Fluid.of(KJ('tnt1'), 250), [Fluid.of(GB('chlorine'), 250), KJ('limenite'), MT('coal_coke_gem')], 0x22fe28, 4)
 	bot.recipes.gearboxIrradiating([KJ('titanium_sponge'), KJ('magnesium_chloride')], [Fluid.of(KJ('tnt2'), 375), KJ('magnesium_ingot'), Fluid.of(KJ('tnt5'), 125)], 0x22fe28, 8)
 	bot.recipes.gearboxIrradiating(KJ('titanium_blend'), KJ('titanium_dust'), 0x85affe, 6)
 
@@ -41,5 +42,11 @@ ServerEvents.recipes((bot) => {
 	bot.recipes.gearboxTransmuting(MC('netherite_ingot'), MC('gold_ingot'), 0xff6db6, 40)
 	bot.recipes.gearboxTransmuting(GB('geld_ingot'), MT('silver_ingot'), 0x62ffaa, 4)
 	bot.recipes.gearboxTransmuting(KJ('limenite'), GB('geld_ingot'), 0x5bffa5, 6)
+
+})
+
+ServerEvents.recipes((bot) => {
+
+	bot.recipes.createMilling(KJ('titanium_dust'), KJ('titanium_sponge'))
 
 })

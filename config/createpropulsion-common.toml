@@ -1,215 +1,352 @@
+#Standard fuel thruster.
 [thruster]
-	#Base thrust at redstone 15 and full obstruction efficiency for the standard thruster.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	#Effective thrust uses: baseThrust * fuel_thrust_percent / 100.
-	# Default: 533.333333333
+	#Thrust (pN) at redstone 15 and no obstruction, before fuel multipliers.
+	# Default: 800.0
 	# Range: 1.0 ~ 1.0E7
 	baseThrust = 533.333333333
+	#Internal fuel tank capacity in millibuckets.
+	# Default: 1000
+	# Range: 250 ~ 10000000
+	fuelTankCapacityMb = 1000
+	#Fuel consumption in millibuckets per tick at full throttle.
+	# Default: 1.0
+	# Range: 1.0E-4 ~ 1000.0
+	fuelMbPerTickAtFullThrottle = 1.0
+
+#Ion thruster.
+[ionThruster]
+	#Thrust (pN) at redstone 15 and no obstruction.
+	# Default: 1000.0
+	# Range: 1.0 ~ 1.0E7
+	baseThrust = 1000.0
+	#Internal FE capacity.
+	# Default: 4000
+	# Range: 1 ~ 100000000
+	energyCapacityFe = 4000
+	#Energy consumption in FE per tick at full throttle.
+	# Default: 40.0
+	# Range: 1.0E-4 ~ 1000000.0
+	fePerTickAtFullThrottle = 40.0
+	#Thrust multiplier for a 2x2x2 cube (1.30 = +30%).
+	# Default: 1.3
+	# Range: 0.01 ~ 10.0
+	thrustMultiplier2x = 1.3
+	#Thrust multiplier for a 3x3x3 cube (1.40 = +40%).
+	# Default: 1.4
+	# Range: 0.01 ~ 10.0
+	thrustMultiplier3x = 1.4
+
+#Vector thruster (ion powered).
+[vectorThruster]
+	#Thrust (pN) at redstone 15 and no obstruction.
+	# Default: 1000.0
+	# Range: 1.0 ~ 1.0E7
+	baseThrust = 1000.0
+	#Maximum nozzle deflection in degrees.
+	# Default: 30.0
+	# Range: 0.0 ~ 90.0
+	maxAngleDegrees = 30.0
+	#How fast the nozzle turns, in degrees per second.
+	# Default: 120.0
+	# Range: 0.0 ~ 3600.0
+	maxAngularVelocityDegreesPerSecond = 120.0
+	#Use a more precise but more expensive obstruction check for vector thrusters.
+	preciseObstructionRaycast = false
+
+#Liquid fuel vector thruster.
+[liquidVectorThruster]
+	#Thrust (pN) at redstone 15 and no obstruction, before fuel multipliers.
+	# Default: 800.0
+	# Range: 1.0 ~ 1.0E7
+	baseThrust = 800.0
+	#Internal fuel tank capacity in millibuckets.
+	# Default: 1000
+	# Range: 250 ~ 10000000
+	fuelTankCapacityMb = 1000
+	#Fuel consumption in millibuckets per tick at full throttle.
+	# Default: 1.0
+	# Range: 1.0E-4 ~ 1000.0
+	fuelMbPerTickAtFullThrottle = 1.0
+
+#Solid fuel thruster.
+[solidFuelThruster]
+	#Thrust (pN) at redstone 15 and no obstruction, before fuel multipliers.
+	# Default: 400.0
+	# Range: 1.0 ~ 1.0E7
+	baseThrust = 400.0
+	#Offset from the block center where force is applied.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.5
+	nozzleOffset = 0.75
+
+#Bonuses for assembled fuel thruster cubes. Cost multipliers below 1.0 make fuel or oxidizer cheaper.
+[multiblockThruster]
+	#Thrust multiplier for a 2x2x2 cube (1.25 = +25%).
+	# Default: 1.25
+	# Range: 0.01 ~ 10.0
+	thrustMultiplier2x = 1.25
+	#Thrust multiplier for a 3x3x3 cube (1.5 = +50%).
+	# Default: 1.5
+	# Range: 0.01 ~ 10.0
+	thrustMultiplier3x = 1.5
+	#Fuel cost multiplier for a 2x2x2 cube (0.6 = 40% cheaper).
+	# Default: 0.6
+	# Range: 0.01 ~ 10.0
+	fuelCostMultiplier2x = 0.6
+	#Fuel cost multiplier for a 3x3x3 cube (0.4 = 60% cheaper).
+	# Default: 0.4
+	# Range: 0.01 ~ 10.0
+	fuelCostMultiplier3x = 0.4
+	#Oxidizer cost multiplier for a 2x2x2 cube (0.85 = 15% cheaper).
+	# Default: 0.85
+	# Range: 0.01 ~ 10.0
+	oxidizerCostMultiplier2x = 0.85
+	#Oxidizer cost multiplier for a 3x3x3 cube (0.75 = 25% cheaper).
+	# Default: 0.75
+	# Range: 0.01 ~ 10.0
+	oxidizerCostMultiplier3x = 0.75
+
+#Creative vector thruster. Thrust values are in pN.
+[creativeVectorThruster]
+	#Starting thrust when a creative vector thruster is placed.
+	# Default: 1000.0
+	# Range: 1.0 ~ 1000000.0
+	baseThrust = 1000.0
+	#Maximum thrust the scroll can reach.
+	# Default: 10000.0
+	# Range: 10.0 ~ 1000000.0
+	maxThrust = 10000.0
+
+#Settings shared by all thrusters. All thrust values are in pN, the unit shown on goggles tooltips.
+[thrusterGeneral]
+	#How many internal physics thrust units equal 1 pN of displayed thrust.
+	# Default: 1000.0
+	# Range: 1.0 ~ 1000000.0
+	thrustUnitsPerPn = 1000.0
+	#OutputPN in the Vector Core durability drain per tick: (thrustPN / OutputPN)^0.7 / 20.
+	# Default: 1000.0
+	# Range: 1.0 ~ 1.0E9
+	vectorCoreOutputPn = 1000.0
+	#Offset from the block center where force is applied.
+	# Default: 0.45
+	# Range: 0.0 ~ 1.5
+	nozzleOffsetFromCenter = 0.45
 	#How many blocks behind the nozzle are checked for obstruction.
 	# Default: 10
 	# Range: 1 ~ 64
 	obstructionScanLength = 10
 	#Ignore non-sublevel blocks when checking for obstruction.
 	obstructionIgnoreOtherSubLevels = true
-	#Internal fuel tank capacity in millibuckets.
-	# Default: 1000
-	# Range: 250 ~ 10000000
-	fuelTankCapacityMb = 1000
-	#Fuel consumption in millibuckets per tick at full redstone throttle.
-	# Default: 1.0
-	# Range: 1.0E-4 ~ 1000.0
-	fuelMbPerTickAtFullThrottle = 1.0
-	#If true, entities inside active thruster plume are damaged.
+	#If true, entities inside an active thruster plume are damaged.
 	damageEntities = true
-	#Max client particles per tick while active.
-	# Default: 4
-	# Range: 0 ~ 64
-	clientParticlesPerTick = 4
-
-[ionThruster]
-	#Ion thruster internal FE capacity.
-	# Default: 4000
-	# Range: 1 ~ 100000000
-	ionThrusterEnergyCapacityFe = 4000
-	#Ion thruster energy consumption in FE per tick at full redstone throttle.
-	# Default: 40.0
-	# Range: 1.0E-4 ~ 1000000.0
-	ionThrusterFePerTickAtFullThrottle = 40.0
-	#Ion thruster base thrust at redstone 15 and full obstruction efficiency.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	# Default: 800.0
-	# Range: 1.0 ~ 1.0E7
-	ionThrusterBaseThrust = 800.0
-	#Ion thruster thrust multiplier for 2x2x2 multiblock (1.30 = +30%).
-	# Default: 1.3
-	# Range: 0.01 ~ 10.0
-	ionMultiblock2xThrustMultiplier = 1.3
-	#Ion thruster thrust multiplier for 3x3x3 multiblock (1.40 = +40%).
-	# Default: 1.4
-	# Range: 0.01 ~ 10.0
-	ionMultiblock3xThrustMultiplier = 1.4
-
-["Creative Thruster"]
-	#Starting thrust value (kN) when a creative thruster is placed.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	# Default: 666.666666667
-	# Range: 1.0 ~ 1000000.0
-	creativeThrusterBaseThrust = 666.666666667
-	#Maximum thrust (kN) the scroll can reach on a creative thruster.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	# Default: 10000.0
-	# Range: 10.0 ~ 1000000.0
-	creativeThrusterMaxThrust = 10000.0
-	#Maximum thrust (kN) the scroll can reach on a 2x2x2 creative thruster multiblock.
-	# Default: 100000.0
-	# Range: 10.0 ~ 1.0E8
-	creativeThrusterMultiblock2x2x2MaxThrust = 100000.0
-	#Maximum thrust (kN) the scroll can reach on a 3x3x3 creative thruster multiblock.
-	# Default: 5000000.0
-	# Range: 10.0 ~ 1.0E8
-	creativeThrusterMultiblock3x3x3MaxThrust = 5000000.0
-
-[vectorThruster]
-	#Vector thruster base thrust at redstone 15 and full obstruction efficiency.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	# Default: 733.333333333
-	# Range: 1.0 ~ 1.0E7
-	vectorThrusterBaseThrust = 733.333333333
-
-[liquidVectorThruster]
-	#Liquid vector thruster base thrust at redstone 15 and full obstruction efficiency.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	# Default: 733.333333333
-	# Range: 1.0 ~ 1.0E7
-	liquidVectorThrusterBaseThrust = 733.333333333
-	#Liquid vector thruster internal fuel tank capacity in millibuckets.
-	# Default: 1000
-	# Range: 250 ~ 10000000
-	liquidVectorThrusterFuelTankCapacityMb = 1000
-	#Liquid vector thruster fuel consumption in millibuckets per tick at full redstone throttle.
-	# Default: 1.0
-	# Range: 1.0E-4 ~ 1000.0
-	liquidVectorThrusterFuelMbPerTickAtFullThrottle = 1.0
-
-[solidFuelThruster]
-	#Solid fuel thruster base thrust at redstone 15 and full obstruction efficiency.
-	#Defaults lower than liquid thrusters for a compact solid-fuel engine.
-	# Default: 200.0
-	# Range: 1.0 ~ 1.0E7
-	solidFuelThrusterBaseThrust = 200.0
-	#Nozzle offset from block center for solid fuel thruster force application.
-	# Default: 0.75
-	# Range: 0.0 ~ 1.5
-	solidFuelThrusterNozzleOffset = 0.75
-	#Scales exhaust particle count for solid fuel thrusters (0 disables extra scaling below base emit logic).
-	# Default: 0.35
-	# Range: 0.0 ~ 32.0
-	solidFuelThrusterParticleCountMultiplier = 0.35
-	#Scales exhaust particle velocity for solid fuel thrusters.
-	# Default: 0.4
-	# Range: 0.0 ~ 32.0
-	solidFuelThrusterParticleVelocityMultiplier = 0.4
-
-[multiblockThruster]
-	#Thrust multiplier for a 2x2x2 multiblock thruster (e.g. 1.10 = 10% bonus).
-	# Default: 1.25
-	# Range: 0.01 ~ 10.0
-	multiblock2xThrustMultiplier = 1.25
-	#Thrust multiplier for a 3x3x3 multiblock thruster (e.g. 1.25 = 25% bonus).
-	# Default: 1.5
-	# Range: 0.01 ~ 10.0
-	multiblock3xThrustMultiplier = 1.5
-	#Fuel cost multiplier for a 2x2x2 multiblock thruster (e.g. 1.0 = no reduction, 0.8 = 20% cheaper).
-	# Default: 0.6
-	# Range: 0.01 ~ 10.0
-	multiblock2xFuelEfficiency = 0.6
-	#Fuel cost multiplier for a 3x3x3 multiblock thruster (e.g. 0.95 = 5% cheaper).
-	# Default: 0.4
-	# Range: 0.01 ~ 10.0
-	multiblock3xFuelEfficiency = 0.4
-	#Oxidizer cost multiplier for a 2x2x2 multiblock thruster. 0.85 = 15% savings.
-	# Default: 0.85
-	# Range: 0.01 ~ 10.0
-	multiblock2xOxidizerEfficiency = 0.85
-	#Oxidizer cost multiplier for a 3x3x3 multiblock thruster. 0.75 = 25% savings.
-	# Default: 0.75
-	# Range: 0.01 ~ 10.0
-	multiblock3xOxidizerEfficiency = 0.75
-
-[creativeVectorThruster]
-	#Starting thrust value (kN) when a creative vector thruster is placed.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	# Default: 666.666666667
-	# Range: 1.0 ~ 1000000.0
-	creativeVectorThrusterBaseThrust = 666.666666667
-	#Maximum thrust (kN) the scroll can reach on a creative vector thruster.
-	#Default tuned for 1000-unit thrust scale parity with Sable physics.
-	# Default: 6666.666666667
-	# Range: 10.0 ~ 1000000.0
-	creativeVectorThrusterMaxThrust = 6666.666666667
-
-[physics]
-	#Offset from the block center where force is applied.
-	# Default: 0.45
-	# Range: 0.0 ~ 1.5
-	nozzleOffsetFromCenter = 0.45
 	#If true, atmospheric pressure affects thruster output at altitude.
 	useAtmosphericPressure = false
 	#Strength of atmospheric pressure influence. 1.0 = full effect, 0.0 = no effect.
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
 	atmosphericPressureAmount = 1.0
-	#Shared thrust unit scale: how many internal thrust units correspond to 1 kN.
-	#Used by physics conversion, tooltip display, and ComputerCraft kN helpers.
+	# Default: 0.0
+	# Range: 0.0 ~ 100000.0
+	maxPropulsionSpeed = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0E7
+	propulsionDrag = 0.0
+
+#RCS thrusters. Thrust is per nozzle.
+[rcsThruster]
+	#Full thrust (pN) of the single RCS thruster.
+	# Default: 120.0
+	# Range: 0.0 ~ 1.0E7
+	singleThrust = 120.0
+	#Full thrust (pN) of each nozzle on the quad RCS thruster.
+	# Default: 120.0
+	# Range: 0.0 ~ 1.0E7
+	fullThrustPerNozzle = 120.0
+	#Thrust multiplier while the thruster is boosted with hydrazine.
+	# Default: 2.0
+	# Range: 1.0 ~ 1000.0
+	hydrazineThrustMultiplier = 2.0
+	#Hydrazine used in millibuckets per tick at full power on all nozzles. Scales with power.
+	# Default: 2
+	# Range: 0 ~ 1000
+	hydrazineDrainPerTick = 2
+
+#Creative thruster. Thrust values are in pN.
+[creativeThruster]
+	#Starting thrust when a creative thruster is placed.
 	# Default: 1000.0
 	# Range: 1.0 ~ 1000000.0
-	thrustUnitsPerKn = 1000.0
+	baseThrust = 1000.0
+	#Maximum thrust the scroll can reach.
+	# Default: 10000.0
+	# Range: 10.0 ~ 1000000.0
+	maxThrust = 10000.0
+	#Maximum thrust the scroll can reach on a 2x2x2 cube.
+	# Default: 100000.0
+	# Range: 10.0 ~ 1.0E8
+	multiblockMaxThrust2x = 100000.0
+	#Maximum thrust the scroll can reach on a 3x3x3 cube.
+	# Default: 5000000.0
+	# Range: 10.0 ~ 1.0E8
+	multiblockMaxThrust3x = 5000000.0
 
-["Stirling Engine"]
-	#Change this value to modify the amount of stress units produced by stirling engine. Value of 16 corresponds to 4096 SU.
+#Hydropump.
+[hydropump]
+	#Internal FE capacity.
+	# Default: 1000
+	# Range: 1 ~ 100000000
+	energyCapacityFe = 1000
+	#Energy consumption in FE per tick at maximum pumping speed.
+	# Default: 20
+	# Range: 1 ~ 1000000
+	fePerTickAtMaxSpeed = 20
+	#Maximum pumping speed in millibuckets per 20 ticks.
+	# Default: 2000
+	# Range: 2 ~ 1000000
+	maxPumpingSpeedMbPer20Ticks = 2000
+
+#Stirling engine.
+[stirlingEngine]
+	#Stress units produced by the stirling engine. A value of 16 corresponds to 4096 SU.
 	# Default: 16.0
 	# Range: 1.0 ~ 64.0
-	"Generated stress units" = 16.0
+	generatedStressUnits = 16.0
 
-["Tilt Adapter"]
-	#Maximum absolute output angle in degrees, reached at full redstone differential.
-	# Default: 45.0
-	# Range: 0.0 ~ 180.0
-	"Maximum angle range" = 45.0
-	#Maximum configurable angle per side for the Advanced Tilt Adapter.
-	# Default: 90
-	# Range: 1 ~ 180
-	"Advanced maximum angle" = 90
-
-[Burners]
-	#If true - both solid and liquid burners can provide heat to heated mixers allowing for pre-nether brass.
-	"Burners power heated mixers" = true
+#Burners.
+[burners]
+	#If true, solid and liquid burners can heat mixers, allowing pre-nether brass.
+	powerHeatedMixers = true
 	#Allow propulsion burners to heat Create steam engines.
-	"Burners heat steam engines" = true
+	heatSteamEngines = true
 	#Allow seething burners to count as superheated for steam engines.
-	"Burners superheat steam engines" = true
+	superheatSteamEngines = true
 	#Allow vanilla blaze burners under stirling engines to provide heat.
-	"Blaze burners heat stirling engines" = true
+	blazeBurnersHeatStirlingEngines = true
 	#Fuel consumption multiplier for solid burners. Higher values make inserted items burn faster.
 	# Default: 1.0
 	# Range: 0.01 ~ 100.0
-	"Solid burner fuel consumption multiplier" = 1.0
+	solidBurnerFuelConsumptionMultiplier = 1.0
 
-[Cable]
-	#Maximum FE moved per tick by a single cable block.
+#Energy cables.
+[cable]
+	#Maximum total FE moved per tick by each connected cable network, shared by all sources and consumers. Adding cables does not increase this limit.
 	# Default: 1000
 	# Range: 1 ~ 100000000
-	"Energy transfer" = 1000
+	energyTransferPerTick = 1000
 
-["Fuel Configuration"]
-	#Additional thruster fuel lines (same format as defaults: fluid_id=efficiencyPercent,burnRatePercent).
+#Creative tools.
+[creativeTools]
+	#Maximum connected blocks Auto Glue may scan before aborting.
+	#Higher values can increase server load when processing very large structures.
+	# Default: 8192
+	# Range: > 1
+	autoGlueMaxBlocks = 8192
+	#Maximum connected blocks the Contraption Mover may capture.
+	#Higher values increase schematic size and server processing cost.
+	# Default: 16384
+	# Range: > 1
+	contraptionMoverMaxBlocks = 16384
+	#Maximum connected blocks the Contraption Cloner may capture.
+	#Higher values increase schematic size and server processing cost.
+	# Default: 16384
+	# Range: > 1
+	contraptionClonerMaxBlocks = 16384
+	#Maximum connected blocks the Contraption Remover may delete.
+	#Higher values can increase server load when removing very large structures.
+	# Default: 16384
+	# Range: > 1
+	contraptionRemoverMaxBlocks = 16384
+
+#Worldgen.
+[worldgen]
+	#If true, platinum ore does not generate. Applies to newly generated chunks after a world restart.
+	disableWorldgen = false
+
+#Item toggles. Set an item to false to hide it from the creative tab and disable every recipe that produces it.
+#Recipe changes apply on world load or /reload.
+[items]
+	platinum_pipe = true
+	hydropump = true
+	rcs_thruster = true
+	single_rcs_thruster = true
+	thruster = true
+	creative_thruster = true
+	ion_thruster = true
+	vector_thruster = true
+	liquid_vector_thruster = true
+	solid_fuel_thruster = true
+	creative_vector_thruster = true
+	redstone_converter = true
+	redstone_transmission = true
+	solid_burner = true
+	liquid_burner = true
+	stirling_engine = true
+	wing = true
+	symmetric_wing = true
+	symmetric_copycat_wing = true
+	symmetric_copycat_wing_8 = true
+	symmetric_copycat_wing_12 = true
+	tempered_wing = true
+	copycat_wing = true
+	copycat_wing_8 = true
+	copycat_wing_12 = true
+	platinum_ore = true
+	deepslate_platinum_ore = true
+	platinum_block = true
+	raw_platinum_block = true
+	platinum_casing = true
+	striped_platinum_casing = true
+	barred_platinum_casing = true
+	reinforced_platinum_casing = true
+	platinum_fluid_tank = true
+	platinum_fluid_vessel = true
+	coral_generator = true
+	cable = true
+	cable_hub = true
+	cable_relay = true
+	lidar = true
+	pine_resin = true
+	turpentine_bucket = true
+	coral_bucket = true
+	oxidizer_bucket = true
+	hydrazine_bucket = true
+	platinum_ingot = true
+	vector_core = true
+	platinum_nugget = true
+	platinum_sheet = true
+	raw_platinum = true
+	crushed_raw_platinum = true
+	hush_kit = true
+	super_bucket = true
+	assembler_stick = true
+	auto_glue = true
+	glued_contraption_mover = true
+	glued_contraption_cloner = true
+	contraption_remover = true
+
+#Fuel tables.
+[fuels]
+	#Additional thruster fuels separated by ';' (fluid_id=efficiencyPercent,burnRatePercent), for example: mod:fuel=100,100;mod:other=80,120.
 	#Use for fluids that do not have a fuelProperties subsection. Entries here override matching fluids from the table above.
-	additionalThrusterFuelLines = []
+	additionalThrusterFuelLines = ""
 
-	#Fuel properties by fluid id. Configure efficiency and burn rate separately as percentages.
-	["Fuel Configuration".fuelProperties]
+	#Lava as a fluid fuel for thrusters and liquid burners.
+	[fuels.lava]
+		#If false, lava cannot be used as fuel, even if a datapack, script or additionalThrusterFuelLines defines it.
+		enabled = true
+		#Fuel efficiency percentage for lava.
+		# Default: 75
+		# Range: 0 ~ 10000
+		efficiency = 75
+		#Fuel burn rate percentage for lava.
+		# Default: 100
+		# Range: 0 ~ 10000
+		burnRate = 100
 
-		["Fuel Configuration".fuelProperties.createpropulsion_turpentine]
+	#Thruster fuel properties by fluid id. Efficiency and burn rate are percentages.
+	[fuels.fuelProperties]
+
+		[fuels.fuelProperties.createpropulsion_turpentine]
 			#Fuel efficiency percentage for createpropulsion:turpentine.
 			# Default: 100
 			# Range: 0 ~ 10000
@@ -219,217 +356,37 @@
 			# Range: 0 ~ 10000
 			burnRate = 150
 
-		["Fuel Configuration".fuelProperties.minecraft_lava]
-			#Fuel efficiency percentage for minecraft:lava.
-			# Default: 75
-			# Range: 0 ~ 10000
-			efficiency = 75
-			#Fuel burn rate percentage for minecraft:lava.
-			# Default: 100
-			# Range: 0 ~ 10000
-			burnRate = 100
-
-		["Fuel Configuration".fuelProperties.createdieselgenerators_plant_oil]
-			#Fuel efficiency percentage for createdieselgenerators:plant_oil.
-			# Default: 55
-			# Range: 0 ~ 10000
-			efficiency = 55
-			#Fuel burn rate percentage for createdieselgenerators:plant_oil.
-			# Default: 170
-			# Range: 0 ~ 10000
-			burnRate = 170
-
-		["Fuel Configuration".fuelProperties.immersiveengineering_plantoil]
-			#Fuel efficiency percentage for immersiveengineering:plantoil.
-			# Default: 55
-			# Range: 0 ~ 10000
-			efficiency = 55
-			#Fuel burn rate percentage for immersiveengineering:plantoil.
-			# Default: 170
-			# Range: 0 ~ 10000
-			burnRate = 170
-
-		["Fuel Configuration".fuelProperties.createdieselgenerators_ethanol]
-			#Fuel efficiency percentage for createdieselgenerators:ethanol.
-			# Default: 70
-			# Range: 0 ~ 10000
-			efficiency = 70
-			#Fuel burn rate percentage for createdieselgenerators:ethanol.
-			# Default: 140
-			# Range: 0 ~ 10000
-			burnRate = 140
-
-		["Fuel Configuration".fuelProperties.immersiveengineering_ethanol]
-			#Fuel efficiency percentage for immersiveengineering:ethanol.
-			# Default: 70
-			# Range: 0 ~ 10000
-			efficiency = 70
-			#Fuel burn rate percentage for immersiveengineering:ethanol.
-			# Default: 140
-			# Range: 0 ~ 10000
-			burnRate = 140
-
-		["Fuel Configuration".fuelProperties.mekanismgenerators_bioethanol]
-			#Fuel efficiency percentage for mekanismgenerators:bioethanol.
-			# Default: 75
-			# Range: 0 ~ 10000
-			efficiency = 75
-			#Fuel burn rate percentage for mekanismgenerators:bioethanol.
-			# Default: 135
-			# Range: 0 ~ 10000
-			burnRate = 135
-
-		["Fuel Configuration".fuelProperties.northstar_biofuel]
-			#Fuel efficiency percentage for northstar:biofuel.
-			# Default: 80
-			# Range: 0 ~ 10000
-			efficiency = 80
-			#Fuel burn rate percentage for northstar:biofuel.
-			# Default: 125
-			# Range: 0 ~ 10000
-			burnRate = 125
-
-		["Fuel Configuration".fuelProperties.createdieselgenerators_biodiesel]
-			#Fuel efficiency percentage for createdieselgenerators:biodiesel.
-			# Default: 90
-			# Range: 0 ~ 10000
-			efficiency = 90
-			#Fuel burn rate percentage for createdieselgenerators:biodiesel.
-			# Default: 110
-			# Range: 0 ~ 10000
-			burnRate = 110
-
-		["Fuel Configuration".fuelProperties.immersiveengineering_biodiesel]
-			#Fuel efficiency percentage for immersiveengineering:biodiesel.
-			# Default: 90
-			# Range: 0 ~ 10000
-			efficiency = 90
-			#Fuel burn rate percentage for immersiveengineering:biodiesel.
-			# Default: 110
-			# Range: 0 ~ 10000
-			burnRate = 110
-
-		["Fuel Configuration".fuelProperties.immersiveengineering_high_power_biodiesel]
-			#Fuel efficiency percentage for immersiveengineering:high_power_biodiesel.
-			# Default: 105
-			# Range: 0 ~ 10000
-			efficiency = 105
-			#Fuel burn rate percentage for immersiveengineering:high_power_biodiesel.
-			# Default: 95
-			# Range: 0 ~ 10000
-			burnRate = 95
-
-		["Fuel Configuration".fuelProperties.createdieselgenerators_diesel]
-			#Fuel efficiency percentage for createdieselgenerators:diesel.
-			# Default: 100
-			# Range: 0 ~ 10000
-			efficiency = 100
-			#Fuel burn rate percentage for createdieselgenerators:diesel.
-			# Default: 100
-			# Range: 0 ~ 10000
-			burnRate = 100
-
-		["Fuel Configuration".fuelProperties.tfmg_diesel]
-			#Fuel efficiency percentage for tfmg:diesel.
-			# Default: 100
-			# Range: 0 ~ 10000
-			efficiency = 100
-			#Fuel burn rate percentage for tfmg:diesel.
-			# Default: 100
-			# Range: 0 ~ 10000
-			burnRate = 100
-
-		["Fuel Configuration".fuelProperties.stellaris_diesel]
-			#Fuel efficiency percentage for stellaris:diesel.
-			# Default: 100
-			# Range: 0 ~ 10000
-			efficiency = 100
-			#Fuel burn rate percentage for stellaris:diesel.
-			# Default: 100
-			# Range: 0 ~ 10000
-			burnRate = 100
-
-		["Fuel Configuration".fuelProperties.tfmg_naphtha]
-			#Fuel efficiency percentage for tfmg:naphtha.
-			# Default: 95
-			# Range: 0 ~ 10000
-			efficiency = 95
-			#Fuel burn rate percentage for tfmg:naphtha.
-			# Default: 105
-			# Range: 0 ~ 10000
-			burnRate = 105
-
-		["Fuel Configuration".fuelProperties.tfmg_kerosene]
-			#Fuel efficiency percentage for tfmg:kerosene.
+		[fuels.fuelProperties.ad_astra_cryo_fuel]
+			#Fuel efficiency percentage for ad_astra:cryo_fuel.
 			# Default: 230
 			# Range: 0 ~ 10000
 			efficiency = 230
-			#Fuel burn rate percentage for tfmg:kerosene.
-			# Default: 90
+			#Fuel burn rate percentage for ad_astra:cryo_fuel.
+			# Default: 60
 			# Range: 0 ~ 10000
-			burnRate = 90
+			burnRate = 60
 
-		["Fuel Configuration".fuelProperties.createdieselgenerators_gasoline]
-			#Fuel efficiency percentage for createdieselgenerators:gasoline.
-			# Default: 125
-			# Range: 0 ~ 10000
-			efficiency = 125
-			#Fuel burn rate percentage for createdieselgenerators:gasoline.
-			# Default: 80
-			# Range: 0 ~ 10000
-			burnRate = 80
-
-		["Fuel Configuration".fuelProperties.tfmg_gasoline]
-			#Fuel efficiency percentage for tfmg:gasoline.
-			# Default: 125
-			# Range: 0 ~ 10000
-			efficiency = 125
-			#Fuel burn rate percentage for tfmg:gasoline.
-			# Default: 80
-			# Range: 0 ~ 10000
-			burnRate = 80
-
-		["Fuel Configuration".fuelProperties.tfmg_lpg]
-			#Fuel efficiency percentage for tfmg:lpg.
-			# Default: 120
-			# Range: 0 ~ 10000
-			efficiency = 120
-			#Fuel burn rate percentage for tfmg:lpg.
-			# Default: 85
-			# Range: 0 ~ 10000
-			burnRate = 85
-
-		["Fuel Configuration".fuelProperties.northstar_hydrocarbon]
-			#Fuel efficiency percentage for northstar:hydrocarbon.
-			# Default: 130
-			# Range: 0 ~ 10000
-			efficiency = 130
-			#Fuel burn rate percentage for northstar:hydrocarbon.
-			# Default: 75
-			# Range: 0 ~ 10000
-			burnRate = 75
-
-		["Fuel Configuration".fuelProperties.stellaris_fuel]
-			#Fuel efficiency percentage for stellaris:fuel.
+		[fuels.fuelProperties.ad_astra_fuel]
+			#Fuel efficiency percentage for ad_astra:fuel.
 			# Default: 115
 			# Range: 0 ~ 10000
 			efficiency = 115
-			#Fuel burn rate percentage for stellaris:fuel.
+			#Fuel burn rate percentage for ad_astra:fuel.
 			# Default: 100
 			# Range: 0 ~ 10000
 			burnRate = 100
 
-		["Fuel Configuration".fuelProperties.mekanism_hydrogen]
-			#Fuel efficiency percentage for mekanism:hydrogen.
+		[fuels.fuelProperties.ad_astra_hydrogen]
+			#Fuel efficiency percentage for ad_astra:hydrogen.
 			# Default: 230
 			# Range: 0 ~ 10000
 			efficiency = 230
-			#Fuel burn rate percentage for mekanism:hydrogen.
+			#Fuel burn rate percentage for ad_astra:hydrogen.
 			# Default: 90
 			# Range: 0 ~ 10000
 			burnRate = 90
 
-		["Fuel Configuration".fuelProperties.createaddition_bioethanol]
+		[fuels.fuelProperties.createaddition_bioethanol]
 			#Fuel efficiency percentage for createaddition:bioethanol.
 			# Default: 75
 			# Range: 0 ~ 10000
@@ -439,7 +396,7 @@
 			# Range: 0 ~ 10000
 			burnRate = 135
 
-		["Fuel Configuration".fuelProperties.createaddition_seed_oil]
+		[fuels.fuelProperties.createaddition_seed_oil]
 			#Fuel efficiency percentage for createaddition:seed_oil.
 			# Default: 55
 			# Range: 0 ~ 10000
@@ -449,27 +406,857 @@
 			# Range: 0 ~ 10000
 			burnRate = 170
 
-		["Fuel Configuration".fuelProperties.northstar_methane]
-			#Fuel efficiency percentage for northstar:methane.
-			# Default: 105
+		[fuels.fuelProperties.createdieselgenerators_biodiesel]
+			#Fuel efficiency percentage for createdieselgenerators:biodiesel.
+			# Default: 90
 			# Range: 0 ~ 10000
-			efficiency = 105
-			#Fuel burn rate percentage for northstar:methane.
-			# Default: 95
+			efficiency = 90
+			#Fuel burn rate percentage for createdieselgenerators:biodiesel.
+			# Default: 110
 			# Range: 0 ~ 10000
-			burnRate = 95
+			burnRate = 110
 
-		["Fuel Configuration".fuelProperties.northstar_liquid_hydrogen]
-			#Fuel efficiency percentage for northstar:liquid_hydrogen.
-			# Default: 230
+		[fuels.fuelProperties.createdieselgenerators_diesel]
+			#Fuel efficiency percentage for createdieselgenerators:diesel.
+			# Default: 100
 			# Range: 0 ~ 10000
-			efficiency = 230
-			#Fuel burn rate percentage for northstar:liquid_hydrogen.
+			efficiency = 100
+			#Fuel burn rate percentage for createdieselgenerators:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.createdieselgenerators_ethanol]
+			#Fuel efficiency percentage for createdieselgenerators:ethanol.
+			# Default: 70
+			# Range: 0 ~ 10000
+			efficiency = 70
+			#Fuel burn rate percentage for createdieselgenerators:ethanol.
+			# Default: 140
+			# Range: 0 ~ 10000
+			burnRate = 140
+
+		[fuels.fuelProperties.createdieselgenerators_gasoline]
+			#Fuel efficiency percentage for createdieselgenerators:gasoline.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for createdieselgenerators:gasoline.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.createdieselgenerators_plant_oil]
+			#Fuel efficiency percentage for createdieselgenerators:plant_oil.
+			# Default: 55
+			# Range: 0 ~ 10000
+			efficiency = 55
+			#Fuel burn rate percentage for createdieselgenerators:plant_oil.
+			# Default: 170
+			# Range: 0 ~ 10000
+			burnRate = 170
+
+		[fuels.fuelProperties.gtceu_benzene]
+			#Fuel efficiency percentage for gtceu:benzene.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for gtceu:benzene.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.gtceu_bio_diesel]
+			#Fuel efficiency percentage for gtceu:bio_diesel.
+			# Default: 90
+			# Range: 0 ~ 10000
+			efficiency = 90
+			#Fuel burn rate percentage for gtceu:bio_diesel.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.gtceu_butadiene]
+			#Fuel efficiency percentage for gtceu:butadiene.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for gtceu:butadiene.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.gtceu_butane]
+			#Fuel efficiency percentage for gtceu:butane.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for gtceu:butane.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.gtceu_butene]
+			#Fuel efficiency percentage for gtceu:butene.
+			# Default: 115
+			# Range: 0 ~ 10000
+			efficiency = 115
+			#Fuel burn rate percentage for gtceu:butene.
 			# Default: 90
 			# Range: 0 ~ 10000
 			burnRate = 90
 
-		["Fuel Configuration".fuelProperties.immersivepetroleum_diesel_sulfur]
+		[fuels.fuelProperties.gtceu_cetane_boosted_diesel]
+			#Fuel efficiency percentage for gtceu:cetane_boosted_diesel.
+			# Default: 150
+			# Range: 0 ~ 10000
+			efficiency = 150
+			#Fuel burn rate percentage for gtceu:cetane_boosted_diesel.
+			# Default: 75
+			# Range: 0 ~ 10000
+			burnRate = 75
+
+		[fuels.fuelProperties.gtceu_coal_gas]
+			#Fuel efficiency percentage for gtceu:coal_gas.
+			# Default: 70
+			# Range: 0 ~ 10000
+			efficiency = 70
+			#Fuel burn rate percentage for gtceu:coal_gas.
+			# Default: 145
+			# Range: 0 ~ 10000
+			burnRate = 145
+
+		[fuels.fuelProperties.gtceu_diesel]
+			#Fuel efficiency percentage for gtceu:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for gtceu:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.gtceu_ethane]
+			#Fuel efficiency percentage for gtceu:ethane.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for gtceu:ethane.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.gtceu_ethanol]
+			#Fuel efficiency percentage for gtceu:ethanol.
+			# Default: 70
+			# Range: 0 ~ 10000
+			efficiency = 70
+			#Fuel burn rate percentage for gtceu:ethanol.
+			# Default: 140
+			# Range: 0 ~ 10000
+			burnRate = 140
+
+		[fuels.fuelProperties.gtceu_ethylene]
+			#Fuel efficiency percentage for gtceu:ethylene.
+			# Default: 105
+			# Range: 0 ~ 10000
+			efficiency = 105
+			#Fuel burn rate percentage for gtceu:ethylene.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.gtceu_gasoline]
+			#Fuel efficiency percentage for gtceu:gasoline.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for gtceu:gasoline.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.gtceu_high_octane_gasoline]
+			#Fuel efficiency percentage for gtceu:high_octane_gasoline.
+			# Default: 175
+			# Range: 0 ~ 10000
+			efficiency = 175
+			#Fuel burn rate percentage for gtceu:high_octane_gasoline.
+			# Default: 60
+			# Range: 0 ~ 10000
+			burnRate = 60
+
+		[fuels.fuelProperties.gtceu_light_fuel]
+			#Fuel efficiency percentage for gtceu:light_fuel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for gtceu:light_fuel.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.gtceu_lpg]
+			#Fuel efficiency percentage for gtceu:lpg.
+			# Default: 120
+			# Range: 0 ~ 10000
+			efficiency = 120
+			#Fuel burn rate percentage for gtceu:lpg.
+			# Default: 85
+			# Range: 0 ~ 10000
+			burnRate = 85
+
+		[fuels.fuelProperties.gtceu_methane]
+			#Fuel efficiency percentage for gtceu:methane.
+			# Default: 105
+			# Range: 0 ~ 10000
+			efficiency = 105
+			#Fuel burn rate percentage for gtceu:methane.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.gtceu_methanol]
+			#Fuel efficiency percentage for gtceu:methanol.
+			# Default: 60
+			# Range: 0 ~ 10000
+			efficiency = 60
+			#Fuel burn rate percentage for gtceu:methanol.
+			# Default: 155
+			# Range: 0 ~ 10000
+			burnRate = 155
+
+		[fuels.fuelProperties.gtceu_naphtha]
+			#Fuel efficiency percentage for gtceu:naphtha.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for gtceu:naphtha.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.gtceu_natural_gas]
+			#Fuel efficiency percentage for gtceu:natural_gas.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for gtceu:natural_gas.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.gtceu_nitrobenzene]
+			#Fuel efficiency percentage for gtceu:nitrobenzene.
+			# Default: 150
+			# Range: 0 ~ 10000
+			efficiency = 150
+			#Fuel burn rate percentage for gtceu:nitrobenzene.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.gtceu_octane]
+			#Fuel efficiency percentage for gtceu:octane.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for gtceu:octane.
+			# Default: 85
+			# Range: 0 ~ 10000
+			burnRate = 85
+
+		[fuels.fuelProperties.gtceu_phenol]
+			#Fuel efficiency percentage for gtceu:phenol.
+			# Default: 85
+			# Range: 0 ~ 10000
+			efficiency = 85
+			#Fuel burn rate percentage for gtceu:phenol.
+			# Default: 125
+			# Range: 0 ~ 10000
+			burnRate = 125
+
+		[fuels.fuelProperties.gtceu_propane]
+			#Fuel efficiency percentage for gtceu:propane.
+			# Default: 115
+			# Range: 0 ~ 10000
+			efficiency = 115
+			#Fuel burn rate percentage for gtceu:propane.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.gtceu_propene]
+			#Fuel efficiency percentage for gtceu:propene.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for gtceu:propene.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.gtceu_refinery_gas]
+			#Fuel efficiency percentage for gtceu:refinery_gas.
+			# Default: 105
+			# Range: 0 ~ 10000
+			efficiency = 105
+			#Fuel burn rate percentage for gtceu:refinery_gas.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.gtceu_rocket_fuel]
+			#Fuel efficiency percentage for gtceu:rocket_fuel.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for gtceu:rocket_fuel.
+			# Default: 85
+			# Range: 0 ~ 10000
+			burnRate = 85
+
+		[fuels.fuelProperties.gtceu_sulfuric_gas]
+			#Fuel efficiency percentage for gtceu:sulfuric_gas.
+			# Default: 80
+			# Range: 0 ~ 10000
+			efficiency = 80
+			#Fuel burn rate percentage for gtceu:sulfuric_gas.
+			# Default: 135
+			# Range: 0 ~ 10000
+			burnRate = 135
+
+		[fuels.fuelProperties.gtceu_sulfuric_light_fuel]
+			#Fuel efficiency percentage for gtceu:sulfuric_light_fuel.
+			# Default: 80
+			# Range: 0 ~ 10000
+			efficiency = 80
+			#Fuel burn rate percentage for gtceu:sulfuric_light_fuel.
+			# Default: 135
+			# Range: 0 ~ 10000
+			burnRate = 135
+
+		[fuels.fuelProperties.gtceu_sulfuric_naphtha]
+			#Fuel efficiency percentage for gtceu:sulfuric_naphtha.
+			# Default: 75
+			# Range: 0 ~ 10000
+			efficiency = 75
+			#Fuel burn rate percentage for gtceu:sulfuric_naphtha.
+			# Default: 140
+			# Range: 0 ~ 10000
+			burnRate = 140
+
+		[fuels.fuelProperties.gtceu_toluene]
+			#Fuel efficiency percentage for gtceu:toluene.
+			# Default: 105
+			# Range: 0 ~ 10000
+			efficiency = 105
+			#Fuel burn rate percentage for gtceu:toluene.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.gtceu_uu_matter]
+			#Fuel efficiency percentage for gtceu:uu_matter.
+			# Default: 1000
+			# Range: 0 ~ 10000
+			efficiency = 1000
+			#Fuel burn rate percentage for gtceu:uu_matter.
+			# Default: 25
+			# Range: 0 ~ 10000
+			burnRate = 25
+
+		[fuels.fuelProperties.gtceu_wood_gas]
+			#Fuel efficiency percentage for gtceu:wood_gas.
+			# Default: 60
+			# Range: 0 ~ 10000
+			efficiency = 60
+			#Fuel burn rate percentage for gtceu:wood_gas.
+			# Default: 160
+			# Range: 0 ~ 10000
+			burnRate = 160
+
+		[fuels.fuelProperties.hbm_balefire]
+			#Fuel efficiency percentage for hbm:balefire.
+			# Default: 750
+			# Range: 0 ~ 10000
+			efficiency = 750
+			#Fuel burn rate percentage for hbm:balefire.
+			# Default: 5
+			# Range: 0 ~ 10000
+			burnRate = 5
+
+		[fuels.fuelProperties.hbm_biofuel]
+			#Fuel efficiency percentage for hbm:biofuel.
+			# Default: 90
+			# Range: 0 ~ 10000
+			efficiency = 90
+			#Fuel burn rate percentage for hbm:biofuel.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.hbm_biogas]
+			#Fuel efficiency percentage for hbm:biogas.
+			# Default: 65
+			# Range: 0 ~ 10000
+			efficiency = 65
+			#Fuel burn rate percentage for hbm:biogas.
+			# Default: 165
+			# Range: 0 ~ 10000
+			burnRate = 165
+
+		[fuels.fuelProperties.hbm_coalgas]
+			#Fuel efficiency percentage for hbm:coalgas.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for hbm:coalgas.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.hbm_coalgas_leaded]
+			#Fuel efficiency percentage for hbm:coalgas_leaded.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for hbm:coalgas_leaded.
+			# Default: 85
+			# Range: 0 ~ 10000
+			burnRate = 85
+
+		[fuels.fuelProperties.hbm_deuterium]
+			#Fuel efficiency percentage for hbm:deuterium.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for hbm:deuterium.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.hbm_diesel]
+			#Fuel efficiency percentage for hbm:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for hbm:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.hbm_diesel_crack]
+			#Fuel efficiency percentage for hbm:diesel_crack.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for hbm:diesel_crack.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.hbm_diesel_crack_reform]
+			#Fuel efficiency percentage for hbm:diesel_crack_reform.
+			# Default: 140
+			# Range: 0 ~ 10000
+			efficiency = 140
+			#Fuel burn rate percentage for hbm:diesel_crack_reform.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.hbm_diesel_reform]
+			#Fuel efficiency percentage for hbm:diesel_reform.
+			# Default: 150
+			# Range: 0 ~ 10000
+			efficiency = 150
+			#Fuel burn rate percentage for hbm:diesel_reform.
+			# Default: 75
+			# Range: 0 ~ 10000
+			burnRate = 75
+
+		[fuels.fuelProperties.hbm_ethanol]
+			#Fuel efficiency percentage for hbm:ethanol.
+			# Default: 70
+			# Range: 0 ~ 10000
+			efficiency = 70
+			#Fuel burn rate percentage for hbm:ethanol.
+			# Default: 140
+			# Range: 0 ~ 10000
+			burnRate = 140
+
+		[fuels.fuelProperties.hbm_gas]
+			#Fuel efficiency percentage for hbm:gas.
+			# Default: 80
+			# Range: 0 ~ 10000
+			efficiency = 80
+			#Fuel burn rate percentage for hbm:gas.
+			# Default: 125
+			# Range: 0 ~ 10000
+			burnRate = 125
+
+		[fuels.fuelProperties.hbm_gas_coker]
+			#Fuel efficiency percentage for hbm:gas_coker.
+			# Default: 85
+			# Range: 0 ~ 10000
+			efficiency = 85
+			#Fuel burn rate percentage for hbm:gas_coker.
+			# Default: 115
+			# Range: 0 ~ 10000
+			burnRate = 115
+
+		[fuels.fuelProperties.hbm_gasoline]
+			#Fuel efficiency percentage for hbm:gasoline.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for hbm:gasoline.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.hbm_gasoline_leaded]
+			#Fuel efficiency percentage for hbm:gasoline_leaded.
+			# Default: 150
+			# Range: 0 ~ 10000
+			efficiency = 150
+			#Fuel burn rate percentage for hbm:gasoline_leaded.
+			# Default: 65
+			# Range: 0 ~ 10000
+			burnRate = 65
+
+		[fuels.fuelProperties.hbm_heatingoil]
+			#Fuel efficiency percentage for hbm:heatingoil.
+			# Default: 75
+			# Range: 0 ~ 10000
+			efficiency = 75
+			#Fuel burn rate percentage for hbm:heatingoil.
+			# Default: 145
+			# Range: 0 ~ 10000
+			burnRate = 145
+
+		[fuels.fuelProperties.hbm_heatingoil_vacuum]
+			#Fuel efficiency percentage for hbm:heatingoil_vacuum.
+			# Default: 90
+			# Range: 0 ~ 10000
+			efficiency = 90
+			#Fuel burn rate percentage for hbm:heatingoil_vacuum.
+			# Default: 120
+			# Range: 0 ~ 10000
+			burnRate = 120
+
+		[fuels.fuelProperties.hbm_heavyoil]
+			#Fuel efficiency percentage for hbm:heavyoil.
+			# Default: 60
+			# Range: 0 ~ 10000
+			efficiency = 60
+			#Fuel burn rate percentage for hbm:heavyoil.
+			# Default: 170
+			# Range: 0 ~ 10000
+			burnRate = 170
+
+		[fuels.fuelProperties.hbm_heavyoil_vacuum]
+			#Fuel efficiency percentage for hbm:heavyoil_vacuum.
+			# Default: 75
+			# Range: 0 ~ 10000
+			efficiency = 75
+			#Fuel burn rate percentage for hbm:heavyoil_vacuum.
+			# Default: 140
+			# Range: 0 ~ 10000
+			burnRate = 140
+
+		[fuels.fuelProperties.hbm_hydrogen]
+			#Fuel efficiency percentage for hbm:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for hbm:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.hbm_kerosene]
+			#Fuel efficiency percentage for hbm:kerosene.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for hbm:kerosene.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.hbm_kerosene_reform]
+			#Fuel efficiency percentage for hbm:kerosene_reform.
+			# Default: 280
+			# Range: 0 ~ 10000
+			efficiency = 280
+			#Fuel burn rate percentage for hbm:kerosene_reform.
+			# Default: 60
+			# Range: 0 ~ 10000
+			burnRate = 60
+
+		[fuels.fuelProperties.hbm_lightoil]
+			#Fuel efficiency percentage for hbm:lightoil.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for hbm:lightoil.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.hbm_lightoil_crack]
+			#Fuel efficiency percentage for hbm:lightoil_crack.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for hbm:lightoil_crack.
+			# Default: 115
+			# Range: 0 ~ 10000
+			burnRate = 115
+
+		[fuels.fuelProperties.hbm_lightoil_ds]
+			#Fuel efficiency percentage for hbm:lightoil_ds.
+			# Default: 115
+			# Range: 0 ~ 10000
+			efficiency = 115
+			#Fuel burn rate percentage for hbm:lightoil_ds.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.hbm_lightoil_vacuum]
+			#Fuel efficiency percentage for hbm:lightoil_vacuum.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for hbm:lightoil_vacuum.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.hbm_lpg]
+			#Fuel efficiency percentage for hbm:lpg.
+			# Default: 120
+			# Range: 0 ~ 10000
+			efficiency = 120
+			#Fuel burn rate percentage for hbm:lpg.
+			# Default: 85
+			# Range: 0 ~ 10000
+			burnRate = 85
+
+		[fuels.fuelProperties.hbm_naphtha]
+			#Fuel efficiency percentage for hbm:naphtha.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for hbm:naphtha.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.hbm_naphtha_coker]
+			#Fuel efficiency percentage for hbm:naphtha_coker.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for hbm:naphtha_coker.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.hbm_naphtha_crack]
+			#Fuel efficiency percentage for hbm:naphtha_crack.
+			# Default: 90
+			# Range: 0 ~ 10000
+			efficiency = 90
+			#Fuel burn rate percentage for hbm:naphtha_crack.
+			# Default: 115
+			# Range: 0 ~ 10000
+			burnRate = 115
+
+		[fuels.fuelProperties.hbm_naphtha_ds]
+			#Fuel efficiency percentage for hbm:naphtha_ds.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for hbm:naphtha_ds.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.hbm_nitan]
+			#Fuel efficiency percentage for hbm:nitan.
+			# Default: 500
+			# Range: 0 ~ 10000
+			efficiency = 500
+			#Fuel burn rate percentage for hbm:nitan.
+			# Default: 15
+			# Range: 0 ~ 10000
+			burnRate = 15
+
+		[fuels.fuelProperties.hbm_oxyhydrogen]
+			#Fuel efficiency percentage for hbm:oxyhydrogen.
+			# Default: 180
+			# Range: 0 ~ 10000
+			efficiency = 180
+			#Fuel burn rate percentage for hbm:oxyhydrogen.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.hbm_petroil]
+			#Fuel efficiency percentage for hbm:petroil.
+			# Default: 80
+			# Range: 0 ~ 10000
+			efficiency = 80
+			#Fuel burn rate percentage for hbm:petroil.
+			# Default: 135
+			# Range: 0 ~ 10000
+			burnRate = 135
+
+		[fuels.fuelProperties.hbm_petroil_leaded]
+			#Fuel efficiency percentage for hbm:petroil_leaded.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for hbm:petroil_leaded.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.hbm_petroleum]
+			#Fuel efficiency percentage for hbm:petroleum.
+			# Default: 110
+			# Range: 0 ~ 10000
+			efficiency = 110
+			#Fuel burn rate percentage for hbm:petroleum.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.hbm_reclaimed]
+			#Fuel efficiency percentage for hbm:reclaimed.
+			# Default: 70
+			# Range: 0 ~ 10000
+			efficiency = 70
+			#Fuel burn rate percentage for hbm:reclaimed.
+			# Default: 155
+			# Range: 0 ~ 10000
+			burnRate = 155
+
+		[fuels.fuelProperties.hbm_reformate]
+			#Fuel efficiency percentage for hbm:reformate.
+			# Default: 150
+			# Range: 0 ~ 10000
+			efficiency = 150
+			#Fuel burn rate percentage for hbm:reformate.
+			# Default: 70
+			# Range: 0 ~ 10000
+			burnRate = 70
+
+		[fuels.fuelProperties.hbm_reformgas]
+			#Fuel efficiency percentage for hbm:reformgas.
+			# Default: 150
+			# Range: 0 ~ 10000
+			efficiency = 150
+			#Fuel burn rate percentage for hbm:reformgas.
+			# Default: 65
+			# Range: 0 ~ 10000
+			burnRate = 65
+
+		[fuels.fuelProperties.hbm_smear]
+			#Fuel efficiency percentage for hbm:smear.
+			# Default: 60
+			# Range: 0 ~ 10000
+			efficiency = 60
+			#Fuel burn rate percentage for hbm:smear.
+			# Default: 175
+			# Range: 0 ~ 10000
+			burnRate = 175
+
+		[fuels.fuelProperties.hbm_syngas]
+			#Fuel efficiency percentage for hbm:syngas.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for hbm:syngas.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.hbm_tritium]
+			#Fuel efficiency percentage for hbm:tritium.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for hbm:tritium.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.hbm_xylene]
+			#Fuel efficiency percentage for hbm:xylene.
+			# Default: 140
+			# Range: 0 ~ 10000
+			efficiency = 140
+			#Fuel burn rate percentage for hbm:xylene.
+			# Default: 75
+			# Range: 0 ~ 10000
+			burnRate = 75
+
+		[fuels.fuelProperties.immersiveengineering_biodiesel]
+			#Fuel efficiency percentage for immersiveengineering:biodiesel.
+			# Default: 90
+			# Range: 0 ~ 10000
+			efficiency = 90
+			#Fuel burn rate percentage for immersiveengineering:biodiesel.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.immersiveengineering_creosote]
+			#Fuel efficiency percentage for immersiveengineering:creosote.
+			# Default: 50
+			# Range: 0 ~ 10000
+			efficiency = 50
+			#Fuel burn rate percentage for immersiveengineering:creosote.
+			# Default: 180
+			# Range: 0 ~ 10000
+			burnRate = 180
+
+		[fuels.fuelProperties.immersiveengineering_ethanol]
+			#Fuel efficiency percentage for immersiveengineering:ethanol.
+			# Default: 70
+			# Range: 0 ~ 10000
+			efficiency = 70
+			#Fuel burn rate percentage for immersiveengineering:ethanol.
+			# Default: 140
+			# Range: 0 ~ 10000
+			burnRate = 140
+
+		[fuels.fuelProperties.immersiveengineering_high_power_biodiesel]
+			#Fuel efficiency percentage for immersiveengineering:high_power_biodiesel.
+			# Default: 105
+			# Range: 0 ~ 10000
+			efficiency = 105
+			#Fuel burn rate percentage for immersiveengineering:high_power_biodiesel.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.immersiveengineering_plantoil]
+			#Fuel efficiency percentage for immersiveengineering:plantoil.
+			# Default: 55
+			# Range: 0 ~ 10000
+			efficiency = 55
+			#Fuel burn rate percentage for immersiveengineering:plantoil.
+			# Default: 170
+			# Range: 0 ~ 10000
+			burnRate = 170
+
+		[fuels.fuelProperties.immersivepetroleum_diesel_sulfur]
 			#Fuel efficiency percentage for immersivepetroleum:diesel_sulfur.
 			# Default: 100
 			# Range: 0 ~ 10000
@@ -479,26 +1266,456 @@
 			# Range: 0 ~ 10000
 			burnRate = 100
 
-	#Coral conversion entries. Each key is a fluid id and each value is '<fe_per_mb>'.
-	#Example value: 16
-	["Fuel Configuration".coralFuelConversionRates]
-		createpropulsion_coral = "500"
+		[fuels.fuelProperties.mekanism_hydrogen]
+			#Fuel efficiency percentage for mekanism:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for mekanism:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
 
-[thrusterDyeColors]
-	#Particle color overrides when a dye is applied to a thruster. Values are RRGGBB hex strings.
-	white = "FFFFFF"
-	orange = "FF8000"
-	magenta = "FF00FF"
-	light_blue = "00BFFF"
-	yellow = "FFFF00"
-	lime = "7FFF00"
-	pink = "FF69B4"
-	gray = "808080"
-	light_gray = "C0C0C0"
-	cyan = "00FFFF"
-	purple = "BF00FF"
-	blue = "5555FF"
-	brown = "C86400"
-	green = "00C800"
-	red = "FF0000"
-	black = "2A2A2A"
+		[fuels.fuelProperties.mekanismdieselgenerators_biodiesel]
+			#Fuel efficiency percentage for mekanismdieselgenerators:biodiesel.
+			# Default: 90
+			# Range: 0 ~ 10000
+			efficiency = 90
+			#Fuel burn rate percentage for mekanismdieselgenerators:biodiesel.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.mekanismdieselgenerators_diesel]
+			#Fuel efficiency percentage for mekanismdieselgenerators:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for mekanismdieselgenerators:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.mekanismdieselgenerators_gasoline]
+			#Fuel efficiency percentage for mekanismdieselgenerators:gasoline.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for mekanismdieselgenerators:gasoline.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.mekanismdieselgenerators_heavy_fuel]
+			#Fuel efficiency percentage for mekanismdieselgenerators:heavy_fuel.
+			# Default: 85
+			# Range: 0 ~ 10000
+			efficiency = 85
+			#Fuel burn rate percentage for mekanismdieselgenerators:heavy_fuel.
+			# Default: 125
+			# Range: 0 ~ 10000
+			burnRate = 125
+
+		[fuels.fuelProperties.mekanismdieselgenerators_hydrogen]
+			#Fuel efficiency percentage for mekanismdieselgenerators:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for mekanismdieselgenerators:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.mekanismdieselgenerators_kerosene]
+			#Fuel efficiency percentage for mekanismdieselgenerators:kerosene.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for mekanismdieselgenerators:kerosene.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.mekanismdieselgenerators_methane]
+			#Fuel efficiency percentage for mekanismdieselgenerators:methane.
+			# Default: 105
+			# Range: 0 ~ 10000
+			efficiency = 105
+			#Fuel burn rate percentage for mekanismdieselgenerators:methane.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.mekanismdieselgenerators_naphtha]
+			#Fuel efficiency percentage for mekanismdieselgenerators:naphtha.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for mekanismdieselgenerators:naphtha.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.mekanismgenerators_bioethanol]
+			#Fuel efficiency percentage for mekanismgenerators:bioethanol.
+			# Default: 75
+			# Range: 0 ~ 10000
+			efficiency = 75
+			#Fuel burn rate percentage for mekanismgenerators:bioethanol.
+			# Default: 135
+			# Range: 0 ~ 10000
+			burnRate = 135
+
+		[fuels.fuelProperties.modern_industrialization_biodiesel]
+			#Fuel efficiency percentage for modern_industrialization:biodiesel.
+			# Default: 90
+			# Range: 0 ~ 10000
+			efficiency = 90
+			#Fuel burn rate percentage for modern_industrialization:biodiesel.
+			# Default: 110
+			# Range: 0 ~ 10000
+			burnRate = 110
+
+		[fuels.fuelProperties.modern_industrialization_boosted_diesel]
+			#Fuel efficiency percentage for modern_industrialization:boosted_diesel.
+			# Default: 150
+			# Range: 0 ~ 10000
+			efficiency = 150
+			#Fuel burn rate percentage for modern_industrialization:boosted_diesel.
+			# Default: 75
+			# Range: 0 ~ 10000
+			burnRate = 75
+
+		[fuels.fuelProperties.modern_industrialization_creosote]
+			#Fuel efficiency percentage for modern_industrialization:creosote.
+			# Default: 50
+			# Range: 0 ~ 10000
+			efficiency = 50
+			#Fuel burn rate percentage for modern_industrialization:creosote.
+			# Default: 180
+			# Range: 0 ~ 10000
+			burnRate = 180
+
+		[fuels.fuelProperties.modern_industrialization_diesel]
+			#Fuel efficiency percentage for modern_industrialization:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for modern_industrialization:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.modern_industrialization_heavy_fuel]
+			#Fuel efficiency percentage for modern_industrialization:heavy_fuel.
+			# Default: 85
+			# Range: 0 ~ 10000
+			efficiency = 85
+			#Fuel burn rate percentage for modern_industrialization:heavy_fuel.
+			# Default: 125
+			# Range: 0 ~ 10000
+			burnRate = 125
+
+		[fuels.fuelProperties.modern_industrialization_hydrogen]
+			#Fuel efficiency percentage for modern_industrialization:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for modern_industrialization:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.modern_industrialization_light_fuel]
+			#Fuel efficiency percentage for modern_industrialization:light_fuel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for modern_industrialization:light_fuel.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.modern_industrialization_naphtha]
+			#Fuel efficiency percentage for modern_industrialization:naphtha.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for modern_industrialization:naphtha.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.modern_industrialization_raw_biodiesel]
+			#Fuel efficiency percentage for modern_industrialization:raw_biodiesel.
+			# Default: 70
+			# Range: 0 ~ 10000
+			efficiency = 70
+			#Fuel burn rate percentage for modern_industrialization:raw_biodiesel.
+			# Default: 145
+			# Range: 0 ~ 10000
+			burnRate = 145
+
+		[fuels.fuelProperties.modern_industrialization_synthetic_oil]
+			#Fuel efficiency percentage for modern_industrialization:synthetic_oil.
+			# Default: 75
+			# Range: 0 ~ 10000
+			efficiency = 75
+			#Fuel burn rate percentage for modern_industrialization:synthetic_oil.
+			# Default: 140
+			# Range: 0 ~ 10000
+			burnRate = 140
+
+		[fuels.fuelProperties.modern_industrialization_uu_matter]
+			#Fuel efficiency percentage for modern_industrialization:uu_matter.
+			# Default: 1000
+			# Range: 0 ~ 10000
+			efficiency = 1000
+			#Fuel burn rate percentage for modern_industrialization:uu_matter.
+			# Default: 25
+			# Range: 0 ~ 10000
+			burnRate = 25
+
+		[fuels.fuelProperties.northstar_biofuel]
+			#Fuel efficiency percentage for northstar:biofuel.
+			# Default: 80
+			# Range: 0 ~ 10000
+			efficiency = 80
+			#Fuel burn rate percentage for northstar:biofuel.
+			# Default: 125
+			# Range: 0 ~ 10000
+			burnRate = 125
+
+		[fuels.fuelProperties.northstar_hydrocarbon]
+			#Fuel efficiency percentage for northstar:hydrocarbon.
+			# Default: 130
+			# Range: 0 ~ 10000
+			efficiency = 130
+			#Fuel burn rate percentage for northstar:hydrocarbon.
+			# Default: 75
+			# Range: 0 ~ 10000
+			burnRate = 75
+
+		[fuels.fuelProperties.northstar_hydrogen]
+			#Fuel efficiency percentage for northstar:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for northstar:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.northstar_liquid_hydrogen]
+			#Fuel efficiency percentage for northstar:liquid_hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for northstar:liquid_hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.northstar_methane]
+			#Fuel efficiency percentage for northstar:methane.
+			# Default: 105
+			# Range: 0 ~ 10000
+			efficiency = 105
+			#Fuel burn rate percentage for northstar:methane.
+			# Default: 95
+			# Range: 0 ~ 10000
+			burnRate = 95
+
+		[fuels.fuelProperties.petrochem_diesel]
+			#Fuel efficiency percentage for petrochem:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for petrochem:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.petrochem_fuel_oil]
+			#Fuel efficiency percentage for petrochem:fuel_oil.
+			# Default: 85
+			# Range: 0 ~ 10000
+			efficiency = 85
+			#Fuel burn rate percentage for petrochem:fuel_oil.
+			# Default: 125
+			# Range: 0 ~ 10000
+			burnRate = 125
+
+		[fuels.fuelProperties.petrochem_gasoline]
+			#Fuel efficiency percentage for petrochem:gasoline.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for petrochem:gasoline.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.petrochem_hydrogen]
+			#Fuel efficiency percentage for petrochem:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for petrochem:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.petrochem_kerosene]
+			#Fuel efficiency percentage for petrochem:kerosene.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for petrochem:kerosene.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.petrochem_lpg]
+			#Fuel efficiency percentage for petrochem:lpg.
+			# Default: 120
+			# Range: 0 ~ 10000
+			efficiency = 120
+			#Fuel burn rate percentage for petrochem:lpg.
+			# Default: 85
+			# Range: 0 ~ 10000
+			burnRate = 85
+
+		[fuels.fuelProperties.stellaris_diesel]
+			#Fuel efficiency percentage for stellaris:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for stellaris:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.stellaris_fuel]
+			#Fuel efficiency percentage for stellaris:fuel.
+			# Default: 115
+			# Range: 0 ~ 10000
+			efficiency = 115
+			#Fuel burn rate percentage for stellaris:fuel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.stellaris_hydrogen]
+			#Fuel efficiency percentage for stellaris:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for stellaris:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.tfmg_butane]
+			#Fuel efficiency percentage for tfmg:butane.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for tfmg:butane.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.tfmg_creosote]
+			#Fuel efficiency percentage for tfmg:creosote.
+			# Default: 50
+			# Range: 0 ~ 10000
+			efficiency = 50
+			#Fuel burn rate percentage for tfmg:creosote.
+			# Default: 180
+			# Range: 0 ~ 10000
+			burnRate = 180
+
+		[fuels.fuelProperties.tfmg_diesel]
+			#Fuel efficiency percentage for tfmg:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			efficiency = 100
+			#Fuel burn rate percentage for tfmg:diesel.
+			# Default: 100
+			# Range: 0 ~ 10000
+			burnRate = 100
+
+		[fuels.fuelProperties.tfmg_furnace_gas]
+			#Fuel efficiency percentage for tfmg:furnace_gas.
+			# Default: 45
+			# Range: 0 ~ 10000
+			efficiency = 45
+			#Fuel burn rate percentage for tfmg:furnace_gas.
+			# Default: 190
+			# Range: 0 ~ 10000
+			burnRate = 190
+
+		[fuels.fuelProperties.tfmg_gasoline]
+			#Fuel efficiency percentage for tfmg:gasoline.
+			# Default: 125
+			# Range: 0 ~ 10000
+			efficiency = 125
+			#Fuel burn rate percentage for tfmg:gasoline.
+			# Default: 80
+			# Range: 0 ~ 10000
+			burnRate = 80
+
+		[fuels.fuelProperties.tfmg_hydrogen]
+			#Fuel efficiency percentage for tfmg:hydrogen.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for tfmg:hydrogen.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.tfmg_kerosene]
+			#Fuel efficiency percentage for tfmg:kerosene.
+			# Default: 230
+			# Range: 0 ~ 10000
+			efficiency = 230
+			#Fuel burn rate percentage for tfmg:kerosene.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+		[fuels.fuelProperties.tfmg_lpg]
+			#Fuel efficiency percentage for tfmg:lpg.
+			# Default: 120
+			# Range: 0 ~ 10000
+			efficiency = 120
+			#Fuel burn rate percentage for tfmg:lpg.
+			# Default: 85
+			# Range: 0 ~ 10000
+			burnRate = 85
+
+		[fuels.fuelProperties.tfmg_naphtha]
+			#Fuel efficiency percentage for tfmg:naphtha.
+			# Default: 95
+			# Range: 0 ~ 10000
+			efficiency = 95
+			#Fuel burn rate percentage for tfmg:naphtha.
+			# Default: 105
+			# Range: 0 ~ 10000
+			burnRate = 105
+
+		[fuels.fuelProperties.tfmg_propane]
+			#Fuel efficiency percentage for tfmg:propane.
+			# Default: 115
+			# Range: 0 ~ 10000
+			efficiency = 115
+			#Fuel burn rate percentage for tfmg:propane.
+			# Default: 90
+			# Range: 0 ~ 10000
+			burnRate = 90
+
+	#Coral generator fuels. Each key is a fluid id and each value is the FE produced per millibucket.
+	[fuels.coralFuelConversionRates]
+		createpropulsion_coral = "500"

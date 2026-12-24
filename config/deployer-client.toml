@@ -1,0 +1,2 @@
+#Shows Deployer supporter capes. When enabled, the UUID of each player whose cape is drawn is sent once per game session to api.liukrast.net
+capes = true

@@ -200,13 +200,13 @@
 		{
 			dependencies: ["711E78390CD71082"]
 			icon: {
-				id: "minecraft:barrier"
+				id: "ftbmaterials:coal_coke_gem"
 			}
 			id: "59D37D0BF8D94515"
 			tasks: [
 				{
 					id: "71AA18CC15C643B2"
-					item: { components: { "ftbquests:missing_item": "thermal:coal_coke" }, count: 1, id: "ftbquests:missing_item" }
+					item: { count: 1, id: "ftbmaterials:coal_coke_gem" }
 					type: "item"
 				}
 				{

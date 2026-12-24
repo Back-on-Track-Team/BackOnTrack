@@ -1135,12 +1135,12 @@
 				"186B8DF57B64DE26"
 			]
 			icon: {
-				id: "minecraft:barrier"
+				id: "kubejs:alkylate_bucket"
 			}
 			id: "181C011F97355031"
 			tasks: [{
 				id: "07CE4ED526F054E1"
-				item: { components: { "ftbquests:missing_item": "kubejs:alkylate_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "kubejs:alkylate_bucket" }
 				type: "item"
 			}]
 			x: -4.5d

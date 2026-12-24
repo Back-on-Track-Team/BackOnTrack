@@ -40,11 +40,17 @@ const removeByMod = [
   'gearbox',
   'toms_storage',
   'tfmg',
-  "ae2",
   'create_factory_logistics', //voce quer re-colocar o factory logistics, eu nao botei esse mod pq ele esta bugado, ou seja, voce e um idiota se apagar isso.
 ];
 
 const recipeIdsToRemove = [
+  'extendedae:assembler/logic_processor',
+  'extendedae:assembler/calculation_processor',
+  'extendedae:assembler/engineering_processor',
+  'extendedae:assembler/concurrent_processor',
+  'advanced_ae:quantum_processor_eae',
+  'createdeco:pressing/coins/iron_coin',
+  'createdeco:pressing/coins/gold_coin',
   RW('compressing/obsidian'),
   RW('compacting/rubber'),
   CR('crafting/materials/cardboard_from_bound_block'),
@@ -80,7 +86,7 @@ const recipeIdsToRemove = [
   CR('splashing/sand'),
   CR('compat/ae2/milling/sky_stone_block'),
   CR('crushing/diorite'),
-  CR('compat/ae2/milling/certus_quartz'),
+  CR('milling/compat/ae2/certus_quartz'),
   CR('crafting/materials/electron_tube'),
   CR('crafting/materials/rose_quartz'),
   TC('smeltery/casting/obsidian/block'),

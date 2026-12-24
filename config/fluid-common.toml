@@ -11,8 +11,12 @@
 
 #Copper Sink settings
 [copper_sink]
-	#Whether the Copper Sink provides infinite water (if false, it's just a normal 2000mB tank)
+	#Whether the Copper Sink provides infinite water (if false, it is a configurable water tank)
 	infiniteWater = true
+	#Capacity in mB when infinite water is disabled; excess water is discarded when reduced
+	# Default: 2000
+	# Range: 1 ~ 1000000
+	capacity = 2000
 
 #Centrifugal Pump settings
 [centrifugal_pump]
@@ -68,3 +72,12 @@
 	# Default: 5
 	# Range: > 1
 	linkRange = 5
+
+#Fluid Atomizer settings
+[fluid_atomizer]
+	#Minimum mB of fluid required for fan processing
+	# Default: 250
+	# Range: 1 ~ 1000
+	minimumProcessingFluid = 250
+	#Whether potion fluid in a Fluid Atomizer applies potion effects to entities
+	potionEffects = true

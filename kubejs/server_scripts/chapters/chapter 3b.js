@@ -58,3 +58,39 @@ ServerEvents.recipes((bot) => {
 	bot.recipes.createCrushing([AE2('ender_dust', 6)], ED('ender_shard')).processingTime(400)
 
 })
+
+ServerEvents.recipes((bot) => {
+
+	bot.recipes.gearboxPyroprocessing(KJ('enderium_ingot'), AE2('ender_dust'))
+	bot.recipes.gearboxTransmuting(KJ('enderium_ingot'), MC('diamond'), 0x13fe8e, 40)
+	bot.recipes.gearboxMechanizing(KJ('enderium_gear'), KJ('enderium_ingot'))
+	bot.recipes.createPressing([KJ('enderium_plate')], KJ('enderium_ingot'))
+
+	bot.custom({
+		type: 'createbigcannons:melting',
+		heat_requirement: 'heated',
+		ingredients: [{ item: KJ('enderium_ingot') }],
+		processing_time: 180,
+		results: [{ id: HP('molten_enderium'), amount: 90 }]
+	})
+
+	bot.custom({
+		type: 'create:item_application',
+		ingredients: [{ tag: 'minecraft:logs' }, { item: KJ('enderium_plate') }],
+		results: [{ id: KJ('enderium_casing') }]
+	})
+
+	let incompleteEnder = KJ('incomplete_ender_mechanism')
+	bot.recipes.createSequencedAssembly([
+		KJ('ender_mechanism'),
+	], KJ('explosive_mechanism'), [
+		bot.recipes.createDeploying(incompleteEnder, [incompleteEnder, KJ('coal_ring')]),
+		bot.recipes.createDeploying(incompleteEnder, [incompleteEnder, KJ('enderium_gear')]),
+		bot.recipes.createDeploying(incompleteEnder, [incompleteEnder, KJ('enderium_gear')]),
+		bot.recipes.createFilling(incompleteEnder, [incompleteEnder, Fluid.of(KJ('endstone_fluid'), 50)]),
+		bot.recipes.gearboxMechanizing(incompleteEnder, incompleteEnder)
+	]).transitionalItem(incompleteEnder)
+		.loops(1)
+		.id('kubejs:ender_mechanism')
+
+})

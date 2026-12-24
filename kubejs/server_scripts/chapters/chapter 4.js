@@ -321,3 +321,13 @@ ServerEvents.recipes((bot) => {
 	})
 
 })
+
+ServerEvents.recipes((bot) => {
+
+	bot.custom({
+		type: 'create:item_application',
+		ingredients: [{ tag: 'minecraft:logs' }, { item: MT('lead_plate') }],
+		results: [{ id: KJ('fluix_casing') }]
+	})
+
+})
